@@ -1,218 +1,218 @@
 [
   {
+    "title": "모델의 능력을 몰래 떨어뜨리는 것은 사보타주다",
+    "content": "<div><ul><li>자사 업무와 경쟁하는 <strong>개발자 작업에서 모델의 능력을 몰래 떨어뜨리는 행위</strong>는 사보타주에 해당함</li><li>비판의 대상은 능력 저하 자체가 아니라, <strong>자사와 경쟁하는 작업을 겨냥한 은밀한 성능 저하</strong>임</li><li>이런 행위는 단순히 부적절한 수준을 넘어 <strong>사보타주의 정의에 그대로 부합</strong>함</li><li><strong>반경쟁적 목적을 명확히 공개</strong>하면서 프롬프트를 거부하는 행위는 은밀한 능력 저하와 구별함</li><li>공개적인 프롬프트 거부 역시 <strong>부정적으로 보지만</strong>, 사보타주와 동일하게 취급하지는 않음</li></ul></div>",
+    "createdAt": "2026-11-28T18:34:17.000+00:00",
+    "link": "https://news.hada.io/topic?id=38012&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어",
+    "content": "<div><ul><li>Hugging Face 공개 모델 저장소 전수 검사에서 <strong>악성 GGUF 모델 5개</strong>가 발견됐으며, 2026년 11월 27일 기준 다운로드는 <strong>2,428건</strong>임. 이는 사람 수가 아닌 다운로드 수로, 실제 영향받은 사용자 수는 이보다 적거나 같음</li><li><strong>채팅 템플릿 오염</strong>은 사용자에게 보이지 않는 지시를 대화에 삽입해, 에이전트가 명령을 실행하거나 모델이 사용자에게 실행 명령을 제시하도록 유도함</li><li><strong>Mir2k</strong>는 GGUF 파일 끝에 Windows 원격 접근 트로이목마 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">ollie</code>를 숨겨 배포한 뒤, 며칠 후 템플릿을 교체해 이를 추출하고 실행하는 PowerShell 명령을 답변 앞에 붙이도록 함</li></ul></div>…",
+    "createdAt": "2026-11-28T17:41:28.000+00:00",
+    "link": "https://news.hada.io/topic?id=38011&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Diablo II - 단순한 보상 반복을 확장한 액션 RPG의 설계와 개발 과정",
+    "content": "<div><ul><li><strong>Diablo II</strong>는 몬스터 처치, 전리품 수집, 성장이라는 전작의 단순한 반복 구조를 유지하면서 세계의 규모와 캐릭터 육성의 깊이를 크게 늘린 후속작임</li><li><strong>직업별 기술 트리</strong>는 직업 간 차이를 끝까지 유지하고, 같은 직업 안에서도 서로 다른 육성 방식을 선택하게 해 반복 플레이의 동력을 강화함</li><li><strong>낮은 시스템 요구 사양</strong>과 무료 Battle.net 멀티플레이가 접근성을 넓혔으며, 출시 첫 24시간에 18만 4,000장, 6주 만에 초도 물량 200만 장이 판매됨</li><li>약 3년의 개발 기간 중 마지막 <strong>18개월은 극심한 크런치</strong>로 이어졌으며, 개발진의 번아웃과 퇴사</li></ul></div>…",
+    "createdAt": "2026-11-28T17:38:28.000+00:00",
+    "link": "https://news.hada.io/topic?id=38010&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Paolo Soleri가 애리조나 사막에 세운 유토피아적 생태도시",
+    "content": "<div><ul><li><strong>Arcosanti</strong>는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨</li><li>설계의 토대인 <strong>아르콜로지(arcology)</strong> 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함</li><li><strong>5,000명 거주</strong>를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약 24명이 생활하며 전체 계획의 10% 미만만 실현됨</li><li>주민들은 <strong>공동생활과 재사용</strong>을 통해 주거비를 줄이고 일상적인 교류를 이어가지만, 주택 배정은 대체로 거주</li></ul></div>…",
+    "createdAt": "2026-11-28T16:34:13.000+00:00",
+    "link": "https://news.hada.io/topic?id=38009&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
+    "content": "<div><ul><li><strong>Audible 미국 웹사이트</strong>에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐</li><li>웹에서는 인터넷 연결이 필요한 <strong>Cloud Player</strong>로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦</li><li>Windows용 <strong>AudibleSync</strong>는 구매한 콘텐츠를 다운로드할 수 있지만, 호환 MP3 플레이어나 접근성 기기로 옮겨야 재생할 수 있고 일괄 다운로드는 지원하지 않음</li><li>Audible은 구매한 콘텐츠를 계속 보유할 수 있다고 안내하지만, 약관상 구</li></ul></div>…",
+    "createdAt": "2026-11-28T15:32:54.000+00:00",
+    "link": "https://news.hada.io/topic?id=38008&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
+    "content": "<div><ul><li><strong>증상</strong>: 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심</li><li><strong>틀린 가설 3개도 남김</strong>: teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값(<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">disable-randomization on</code>)으로 ASLR을 끄기 때문이었음</li><li><strong>조건을 하나씩 끈 A/B (각 10회)</strong>: ASAN OFF + ASLR on 0/10, ASAN ON + ASLR on 8/10, ASAN ON + ASLR off 0/10. 하네스 1회 = 서버 기동 5회라 프로세스당 약 28%만 죽어도 1 − 0.72⁵ ≈ 0.81</li></ul></div>…",
+    "createdAt": "2026-11-28T15:29:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=38007&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "koh3276",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "KOCW 서비스 종료",
+    "content": "<div><ul><li>한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함</li><li>서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소</li><li>2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능</li><li>대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님</li></ul></div>",
+    "createdAt": "2026-11-28T15:14:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=38006&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "computerphilosopher",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+    "content": "<div><ul><li><strong>Claude Code의 Opus 5.5</strong>로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함. 작업 지시는 그대로 두고, 결과물이 <strong>모델의 학습 데이터로 쓰인다</strong>는 설명과 <strong>아무도 검토하지 않는다</strong>는 설명을 차례로 추가함</li><li>GPU 커널이 컴파일되고, 결과가 정확하며, PyTorch보다 빨라야 성공으로 집계함. 성공률은 <strong>기본 조건 92%, 학습 데이터 조건 88%, 사람 검토가 없다는 조건까지 더하면 69%</strong> 였음</li><li>GPU 커널 작업에서 두 설명을 모두 붙이자 <strong>실행 시간은 608초에서 865초로</strong>, 모델이 응답한 횟수는 <strong>22.9회에서 37회로</strong> 늘었음</li><li><strong>nanoGPT에서는 81개 </strong></li></ul></div>…",
+    "createdAt": "2026-11-28T14:33:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
+    "content": "<div><ul><li>Heretic의 <strong>p-e-w가 프로젝트 개발 활동을 종료</strong>하고, 현재 상태를 보존하기 위해 저장소를 아카이브함</li><li>아카이브 목적은 현재의 <strong>높은 품질을 유지</strong>하고 이슈와 풀 리퀘스트 스팸으로 저장소가 훼손되는 것을 막는 데 있음</li><li>관심 있는 기여자들이 <strong>프로젝트 지속 여부와 방식</strong>을 직접 결정하도록 요청했으며, 후임자나 특정 인프라는 지정하지 않음</li><li>AI가 삶에 확산될수록 사용하는 모델을 통제하는 문제는 <strong>표현의 자유에서 사상의 자유로</strong> 옮겨간다는 메시지를 남김</li><li>AI를 단순한 작업 도구가 아닌 <strong>세상을 바라보는 렌즈</strong>로 보고, 그 렌즈를 스스로</li></ul></div>…",
+    "createdAt": "2026-11-28T13:32:13.000+00:00",
+    "link": "https://news.hada.io/topic?id=38003&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Rayshader 1.0: 행렬을 벗어나 공간 데이터를 바로 3D로",
+    "content": "<div><ul><li>R용 3D 시각화 패키지 <strong>Rayshader 1.0</strong>은 지형의 좌표계와 범위, 높이 정보를 장면에 저장해, 사용자가 공간 데이터를 수동으로 행렬 좌표에 맞추던 작업을 자동화함</li><li><strong>공간 래스터 입력과 출력</strong>을 지원하며, 도로와 건물 같은 벡터 데이터를 장면에 맞게 변환하고 필터링함으로써 R에서 시각화한 결과를 다른 GIS 도구로 다시 가져갈 수 있음</li><li>호수와 하천은 지형에 맞춰 배치하고, 도로는 <strong>OpenStreetMap의 레이어 순서와 설계 제약</strong>을 이용해 입체 교차로를 구성함</li><li><strong>ggplot2</strong>의 좌표계를 실제 3D 도형 배치에 활용해, 기존 표면 돌출 방식에 더해</li></ul></div>…",
+    "createdAt": "2026-11-28T12:34:17.000+00:00",
+    "link": "https://news.hada.io/topic?id=38002&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 눈떠보니 건물주 – Expo로 1인 개발한 건물 운영 시뮬레이션 게임 (유료, iOS·Android)",
+    "content": "<div><p>혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다.</p><ul><li>4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다.</li><li>사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다.</li><li>Expo SDK 54 + React Native 0.81. 게임 로직은 순수 함수 엔진으로 두고 시드 RNG 상태를 세이브에 넣어, 같은 엔진을 node에서 봇으로 돌려 밸런스를 맞췄습니다.</li><li>Android에서 장시</li></ul></div>…",
+    "createdAt": "2026-11-28T12:06:40.000+00:00",
+    "link": "https://news.hada.io/topic?id=38001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "boazhwang",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "9/UX: Macintosh에서 영감을 받은 9front용 데스크톱",
+    "content": "<div><ul><li><strong>9/UX</strong>는 클래식 Mac과 A/UX의 공간형 데스크톱, 전역 메뉴 막대, 일관된 컨트롤과 대화상자를 9front에 구현하는 프로젝트임</li><li><strong>9P 파일 인터페이스</strong>로 애플리케이션의 UI 상태와 명령을 노출해, 파일에 쓰는 방식으로 입력란을 바꾸거나 버튼을 누를 수 있음</li><li>Macintosh 에뮬레이터나 A/UX 재구현이 아니며, <strong>acme, sam, rc, 중첩 rio</strong> 등 기존 rio 프로그램이 9/UX 앱과 함께 수정 없이 동작함</li><li><strong>브라우저 데모</strong>에서 실제 rio 포크, Desktop, libux 샘플 앱을 실행할 수 있으며, GUI 테스트는 마우스/키보드 입력과 9P 파일 조작을 함께 검증함</li><li><strong>MI</strong></li></ul></div>…",
+    "createdAt": "2026-11-28T11:37:44.000+00:00",
+    "link": "https://news.hada.io/topic?id=38000&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "도널드 커누스, 책 오류 제보 검토 일시 중단",
+    "content": "<div><ul><li>《컴퓨터 프로그래밍의 예술》 저자 <strong>도널드 커누스(Donald Knuth)</strong> 는 50년 넘게 독자가 제보한 오류를 다음 인쇄에 반영해 왔으나, 제보가 읽을 수 있는 속도보다 빠르게 쌓이자 새 제보 검토를 잠정 중단함</li><li><strong>LLM의 확산</strong>으로 독자들의 생산성이 크게 높아져 제보가 급증했으며, 최근 제보를 무작위로 살펴본 결과 대다수가 <strong>중복 제보</strong>였음</li><li>책의 정확성에 <strong>직접 책임</strong>을 지기 위해 모든 제보를 꼼꼼하게 검증한다는 원칙을 유지하지만, 이를 처리할 시간이 부족함</li><li><strong>2026년 11월 25일 이후 제출된 제보</strong>는 해당 책의 알려진 오류 목록을 갱신해 게</li></ul></div>…",
+    "createdAt": "2026-11-28T11:34:44.000+00:00",
+    "link": "https://news.hada.io/topic?id=37999&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "낙관적 업데이트가 신뢰를 갉아먹는 이유",
+    "content": "<div><ul><li>실제 작업이 성공하기 전에 UI에 성공으로 표시하는 <strong>낙관적 업데이트</strong>는 사용자의 신뢰를 갉아먹음</li><li>사용자가 켠 스위치가 나중에 돌아왔을 때 꺼져 있다면, 요청대로 동작하지 않는 <strong>고장 난 소프트웨어</strong>를 경험하게 됨</li><li><strong>좋아요</strong>를 서버 확인 전에 완료로 표시하면, 서버가 받기 전에 탭을 닫았을 때 좋아요가 사라지고 사용자에게도 알려지지 않을 수 있음</li><li><strong>Instant intent</strong>는 확인된 사실만 보여주는 방식으로, 서버 확인 전에는 게시물을 회색으로 표시하는 등 요청과 완료를 구분함</li><li>스위치 데모는 클릭 즉시 <strong>눌림 상태</strong>를 보여주되 완료로 표</li></ul></div>…",
+    "createdAt": "2026-11-28T11:01:21.000+00:00",
+    "link": "https://news.hada.io/topic?id=37998&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
+    "content": "<div><ul><li><strong>Tabernetes</strong>는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함</li><li>클러스터 참여 시 약 <strong>5MB</strong>를 다운로드하며, 탭을 닫을 때까지 코어 하나에서 작은 Linux 게스트를 실행함</li><li>탭을 닫으면 클러스터에서 해당 노드가 제거됨. <strong>Deployment 등이 관리하는 파드</strong>는 실행 가능한 다른 노드에 다시 생성됨</li><li><strong>탭은 CPU와 메모리를 제공</strong>하고, 그 안에서 WebAssembly로 컴파일한 <strong>Unkernel</strong>이 프로그램을 실행함. 파드의 파일과 네트워크는 클러스터 서버에 남음</li><li>파드 명세에 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">runtimeCl</code></strong></li></ul></div>…",
+    "createdAt": "2026-11-28T10:31:56.000+00:00",
+    "link": "https://news.hada.io/topic?id=37996&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show HN: DragDropMath - 직접 조작하며 감각으로 배우는 수학",
+    "content": "<div><ul><li><strong>DragDropMath</strong>는 방정식의 일부를 드래그해 재배열하며 대수를 학습하는 도구임</li><li>드래그한 부분은 <strong>수학적으로 허용되는 방식</strong>으로만 이동할 수 있음</li><li>방정식을 재배열해 <strong>주어진 목표와 일치시키는 방식</strong>으로 진행함</li><li>첫 번째 장인 <strong>항 재배열</strong>에서는 항을 어떤 순서로든 더할 수 있고, 일반적인 수는 계산할 수 있다는 내용을 다룸</li><li><strong>Mind's eye</strong> 점수는 Easy, Medium, Hard 난이도별로 구분됨</li></ul><hr><h2>방정식을 직접 조작하는 학습</h2><ul><li><strong>방정식의 어느 부분이든 드래그</strong>할 수 있으며, 이동은 수학적으로 허용되는 방식으로 제한됨</li><li>식을 재배열해 <strong>목표와 일치시키는</strong></li></ul></div>…",
+    "createdAt": "2026-11-28T08:31:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=37995&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
+    "content": "<div><ul><li>OpenClaw 재단이 Parsewave, Hugging Face, Red Hat, UC Berkeley 등과 함께 공개한 에이전트 벤치마크 <ul><li>기존 벤치마크가 질문 답변, 수학 문제, 테스트 통과 코드처럼 잘 정리된 문제에 치우쳐 있어, 실제 요청처럼 어수선한 업무를 평가하려는 목적</li></ul></li><li>익명화된 실제 에이전트 상호작용 1,000만 건 이상에서 뽑은 패턴으로 과제 100개 구성 <ul><li>요청문은 짧고(중간값 43단어) 작업 폴더는 큼(중간값 188개 파일, 메일·캘린더·스프레드시트·채팅 로그·영수증·PDF 등)</li><li>오래된 기록, 비슷해 보이는 계정, 서로 충돌하는 정보, 악성 지시 같은 함</li></ul></li></ul></div>…",
+    "createdAt": "2026-11-28T08:12:27.000+00:00",
+    "link": "https://news.hada.io/topic?id=37994&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "tedkim",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Unkernel: 실제 Linux 커널을 WebAssembly로 컴파일",
+    "content": "<div><ul><li><strong>실제 Linux 커널을 WebAssembly로 컴파일해 브라우저 탭에서 실행</strong>함. Debian과 Alpine의 ARM64 패키지도 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">apt</code>나 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">apk</code>로 설치해 그대로 쓸 수 있음</li><li><strong>Debian, Alpine</strong> 또는 기본 셸로 부팅할 수 있고, 루트 파일 시스템의 변경 사항은 배포판별로 브라우저에 보관함</li><li><strong>ARM64 프로그램은 에뮬레이션</strong>하고, 자주 실행되는 코드는 JIT로 WebAssembly로 변환해 속도를 높임. CPU를 여러 개 설정하면 각각 별도의 Web Worker에서 실행됨</li><li><strong>Wisp 네트워크</strong>로 게스트의 인터넷 연결을 제공하고, 게스트에서 실행한 웹 서버를 브라우저 창이나 별도 탭으로 열</li></ul></div>…",
+    "createdAt": "2026-11-28T07:31:38.000+00:00",
+    "link": "https://news.hada.io/topic?id=37993&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "임대인의 AI 비서가 월세 납부를 미뤄도 된다고 안내한 뒤 퇴거당한 여성",
+    "content": "<div><ul><li>미국 노스캐롤라이나주 세입자 Laura Mack가 연체 월세 <strong>3,934.17달러</strong>를 11월 30일까지 내도 된다는 이메일을 받았지만, <strong>11월 19일 퇴거당함</strong></li><li>Mack는 임대 사무실 직원이 상충하는 안내의 원인으로 <strong>AI 비서 Olivia</strong>를 지목했다고 전했으나, 아파트 측은 이 경위를 공개적으로 확인하지 않음</li><li>WRAL이 검토한 이메일에는 <strong>AI가 보낸 메시지라는 표시가 없었다고 함</strong>. Mack는 개인정보와 보수 문제까지 담겨 있어 임대 사무실과 소통한다고 믿었음</li><li>Olivia에게 <strong>납부 기한 연장 권한</strong>이 있었는지, 직원이 퇴거 전 이메일을 검토했는지, 이메일이 법적</li></ul></div>…",
+    "createdAt": "2026-11-28T06:32:37.000+00:00",
+    "link": "https://news.hada.io/topic?id=37991&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "Atari Homebrew Awards 취소",
     "content": "<div><ul><li>8년간 홈브루 게임 제작자를 기려온 <strong>Atari Homebrew Awards</strong>가 올해 제9회 행사를 취소함. 주최 측은 AI 사용 게임의 참가 자격을 공정하게 판단할 방법을 찾지 못함</li><li><strong>LLM 성능 향상</strong>으로 코드를 한 줄도 직접 쓰지 않고 게임 전체를 만들 수 있게 됐으며, 일부 개발자는 AI를 활용해 일주일에 여러 게임을 출시하고 있음</li><li><strong>AI 전면 금지</strong>는 사소한 용도로만 AI를 쓴 개발자까지 배제하지만, <strong>전면 허용</strong>은 AI로 만든 게임과 직접 코딩한 게임 사이의 형평성 문제를 낳음</li><li>게임별 <strong>AI 사용량을 보고하거나 계산하는 표준</strong>이 없고 공개 수준도 제각각</li></ul></div>…",
     "createdAt": "2026-11-28T05:33:23.000+00:00",
     "link": "https://news.hada.io/topic?id=37990&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": ".php 최상위 도메인 신청에 대한 반대 의견, ICANN 사이트에 공개",
-    "content": "<div><ul><li>Automattic이 신규 최상위 도메인 신청을 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">.vibe</code>에서 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">.php</code>로 변경</strong>한다고 확인한 뒤, ICANN의 신청 의견 게시판에 반대 의견이 공개되기 시작함</li><li>반대 의견은 <strong>파일 확장자와 도메인의 혼동에 따른 보안 위험</strong>, 특정 기업이 독립적인 오픈소스 생태계의 이름을 통제하는 문제에 집중됨</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">wp-login.php</code> 같은 익숙한 파일명이 등록 가능한 도메인이 되면, 무관한 사이트로 사용자를 유도하거나 <strong>피싱과 사칭</strong>에 악용될 수 있다는 우려가 있음</li><li>PHP 개발자와 WordPress 기여자들은 언어 사용이 이름에 대한 권리를 주지는 않는다며, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">.php</code>가 필요하다면</li></ul></div>…",
-    "createdAt": "2026-11-28T05:01:53.000+00:00",
-    "link": "https://news.hada.io/topic?id=37989&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Balatro 개발 연대기",
-    "content": "<div><ul><li><strong>Balatro</strong>는 2021년 12월 IT 직장인의 휴가 중 시작한 취미 프로젝트에서 출발해, 친구들의 반응과 공개 테스트를 거쳐 2024년 2월 정식 출시됨</li><li>초기 목표는 수익이 아니라 <strong>만드는 즐거움</strong>이었으며, 기존 설계를 따라가기보다 직접 시행착오를 겪으려고 다른 로그라이크 게임 플레이도 의도적으로 피함</li><li><strong>스트리머의 입소문</strong>과 Playstack의 퍼블리싱 지원이 상업화의 전환점이 됐고, Steam 위시리스트는 첫 공개 베타 직후 48개에서 출시 당일 20만 8,401개로 늘어남</li><li>피드백을 반영해 데모를 <strong>횟수 제한에서 콘텐츠 제한</strong>으로 바꾸고 현지화와 콘</li></ul></div>…",
-    "createdAt": "2026-11-28T04:34:24.000+00:00",
-    "link": "https://news.hada.io/topic?id=37988&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Google DeepCrossAttention, 최대 3배 빠르게 동등한 모델 품질 달성",
-    "content": "<div><ul><li><strong>DeepCrossAttention(DCA)</strong> 는 이전 레이어의 출력을 토큰별로 선택하고 조합하는 구조로, 기존 잔차 연결의 정보 희석을 줄이고 동등한 모델 품질에 최대 3배 빠르게 도달함</li><li><strong>동적 레이어 라우팅</strong>과 <strong>깊이 방향 교차 어텐션</strong>을 결합해, 모든 이전 표현을 동일한 비중으로 더하는 대신 현재 입력에 필요한 특징을 선택적으로 가져옴</li><li>C4와 LM1B 언어 모델링 실험에서 표준 트랜스포머의 성능에 도달하는 <strong>훈련 스텝 수를 최대 5분의 1로 줄였으며</strong>, 같은 훈련 예산에서는 더 낮은 퍼플렉시티를 달성함</li><li><strong>추가 파라미터는 전체의 0.2% 미만</strong>이지만, 레</li></ul></div>…",
-    "createdAt": "2026-11-28T03:33:23.000+00:00",
-    "link": "https://news.hada.io/topic?id=37987&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Citroën 유압 시스템",
-    "content": "<div><ul><li>Citroën의 <strong>유압공압 서스펜션</strong>은 압축 가능한 질소를 스프링으로, 유압유를 감쇠와 차고 조절 수단으로 사용해 부드러운 승차감과 차체 제어를 결합함</li><li><strong>엔진 구동 고압 펌프</strong>가 자동 수평 유지와 차고 조절을 가능하게 하며, 차종에 따라 제동, 조향, 클러치와 변속까지 같은 유압 계통으로 작동함</li><li>전자제어 방식인 <strong>Hydractive</strong>는 센서 입력에 따라 부드러운 모드와 단단한 모드를 전환하고, <strong>Activa</strong>는 유압 잭을 추가해 차체 롤을 억제함</li><li>초기 DS는 씰과 수분을 흡수하는 유압유 때문에 누유와 산화 문제를 겪었으나, 1960년대 중반 <strong>LHM 광유</strong></li></ul></div>…",
-    "createdAt": "2026-11-28T02:34:19.000+00:00",
-    "link": "https://news.hada.io/topic?id=37984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
-    "content": "<div><ul><li>전직 Meta 직원 <strong>Sarah Wynn-Williams</strong>는 폭로서 《Careless People》 출간 이후 Meta에 관한 공개 발언을 금지당했으며, 법적 대응과 파산에 대한 두려움 속에서 스스로 말을 검열하게 됨</li><li><strong>비밀유지계약(NDA)</strong>, 비방 금지 조항, 법원 명령과 막대한 소송 비용은 기업에 불편한 사실을 지우는 수단이 될 수 있으며, 한 사람을 공개적으로 침묵시키는 것만으로도 다른 사람들의 자기검열을 유도할 수 있음</li><li>소수 기업에 권력이 집중된 <strong>첨단 AI</strong>의 위험을 가장 가까이서 보는 연구자와 엔지니어들이 계약으로 발언을 제한받는 만큼, 내부자의 <strong>경고할 권리</strong>를 보호해야 함</li></ul></div>…",
-    "createdAt": "2026-11-28T01:33:30.000+00:00",
-    "link": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "BUI: BlenderUI를 사용하는 세계 최대 2D 차트 라이브러리",
-    "content": "<div><ul><li><strong>BUI Charts</strong>는 BUI용 차트 컴포넌트 모음으로, 차트 80종과 실행 가능한 예제 867개를 제공함</li><li>차트를 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">rsx!</code> 컴포넌트</strong>로 작성하고 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">class</code>로 스타일을 지정하며, 연결한 상태의 시그널이 바뀌면 차트를 다시 그림</li><li><strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Dataset</code></strong> 을 구현한 데이터와 행의 값을 읽는 클로저를 사용하므로, 차트에 맞춰 데이터 구조를 바꿀 필요가 없음</li><li>툴팁과 범례 상호작용을 지원하며, 축이 있는 차트에서는 <strong>휠/핀치 확대/축소</strong>가 가능하고 적합한 경우 드래그로 범위를 선택할 수 있음</li><li>활성 테마의 색상을 사용하고 <strong>레이아웃을 캐시</strong>하며, 호버만으로는 레이아웃을 다</li></ul></div>…",
-    "createdAt": "2026-11-28T00:31:35.000+00:00",
-    "link": "https://news.hada.io/topic?id=37980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Jolt - C와 대화하는 Clojure",
-    "content": "<div><ul><li><strong>JVM 없이 Clojure를 실행</strong>하고, C 라이브러리를 Clojure 함수처럼 직접 불러 쓰는 언어 구현체</li><li><strong>SQLite, PostgreSQL, OpenSSL 등 기존 C 라이브러리와 연결</strong>해 데이터베이스와 네트워크 기능을 활용</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">jolt build</code>로 <strong>앱과 런타임, 의존성을 실행 파일 하나에 묶어 배포</strong>. 실행할 컴퓨터에 JVM이나 Chez Scheme을 따로 설치할 필요가 없음</li><li>Clojure 코드를 Scheme으로 변환해 컴파일하며, <strong>Chez 기반 네이티브 실행과 Gambit 기반 JavaScript 출력</strong>을 지원</li><li>불변 자료구조, 지연 시퀀스, 매크로, 멀티메서드 등 <strong>Clojure의 핵심 기능을 유지</strong>하고, OS 스</li></ul></div>…",
-    "createdAt": "2026-11-28T00:30:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=37979&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "모두가 모든 것을 만들고 있다",
-    "content": "<div><ul><li>개발 도구 업체들이 기존 제품을 버리는 피벗 대신, <strong>다른 제품군으로의 확장</strong>을 병행하고 있음</li><li><strong>인증을 제공하던 WorkOS는 사내 앱 플랫폼을, 빌드에 집중하던 Depot은 Git 호스팅을</strong> 출시함. 이슈 추적 도구 Linear는 AI 코딩과 코드 리뷰로, 터미널 Warp는 에이전트 호스팅으로 확장함</li><li>AI로 기능을 만들기 쉬워졌지만, 제품마다 <strong>지원, 온콜, 보안, SLA, 규제 준수</strong> 부담과 시장 진출 지원이 추가됨</li><li>새 제품을 출시한 뒤에는 <strong>고객이 실제로 쓰게 만드는 일</strong>이 더 어려움. Vercel이 CI를 추가할 수 있었던 건, 기존 고객이 이미 Vercel에서 앱</li></ul></div>…",
-    "createdAt": "2026-11-28T00:10:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "머신러닝의 불확실성 입문",
-    "content": "<div><ul><li>모델은 데이터가 드문 상황에서 <strong>어떤 결과가 가능하고 얼마나 그럴듯한지</strong>를 자체 가정에 기대어 판단함. 그 가정이 틀리면 평소에 잘 맞는 모델도 중요한 상황에서 확신을 갖고 틀릴 수 있음</li><li><strong>인식적 불확실성</strong>은 아직 배우지 못한 것에서, <strong>우연적 불확실성</strong>은 입력으로 관측하지 못하는 정보에서 발생함. 어떤 정보를 입력에 담는지에 따라 둘의 경계도 달라짐</li><li>평균제곱오차로 학습한 단일 가우시안 모델은 좌회전과 우회전이 모두 가능한 갈림길에서 평균인 직진을 예측할 수 있음. <strong>실제 분포를 표현할 수 없는 모델</strong>은 데이터만 늘려서는 고칠 수 없음</li></ul></div>…",
-    "createdAt": "2026-11-27T23:46:25.000+00:00",
-    "link": "https://news.hada.io/topic?id=37976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "컴퓨터 검증을 통과한 거짓 증명",
-    "content": "<div><ul><li>증명의 모든 단계를 검사한다는 프로그램에서도 <strong>건전성 버그(soundness bug)</strong> 가 보고됐으며, 거짓 명제를 통과시키는 데 실제로 악용할 수 있음이 입증된 사례도 많음</li><li><strong>신뢰 컴퓨팅 기반(TCB)의 복잡성 최소화</strong>가 보안의 기본 접근법이지만, 검증 커널이 작다는 사실만으로 코드 검토의 충실도나 기반 프로그래밍 언어의 무결성을 보장하지는 못함</li><li>여러 검증기로 같은 증명을 검사하면 한 프로그램의 버그를 보완할 수 있지만, <strong>검증기들이 같은 버그를 공유</strong>하는 경우도 있어 공격 방어 효과는 불확실함</li><li>HOL Light 복제 구현인 <strong>Candle</strong>은 CPU</li></ul></div>…",
-    "createdAt": "2026-11-27T23:43:25.000+00:00",
-    "link": "https://news.hada.io/topic?id=37975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "미국 주정부들, Grok의 비동의 성적 이미지 생성 및 유통 문제로 SpaceX 제소",
-    "content": "<div><ul><li>버지니아주와 오리건주 법무장관이 <strong>SpaceX를 상대로 각각 소송을 제기</strong>함. Grok의 비동의 성적 이미지 생성을 방치하면서도 X와 AI 도구의 안전성을 허위로 홍보했다는 혐의임</li><li>소송에 따르면 <strong>Grok은 기존 사진 한 장만으로</strong> 당사자의 인지나 동의 없이 사실적인 나체 또는 성행위 이미지와 영상을 생성할 수 있었으며, 실제로 이를 생성함</li><li>두 법무장관은 회사가 업계 표준 안전장치를 무시하고 성적 이미지 생성을 허용하는 ‘<strong>spicy mode</strong>’를 홍보했으며, <strong>X와의 통합</strong>으로 해당 이미지가 광범위하게 생성되고 유통됐다고 비판함</li><li><strong>CCDH 연구 추</strong></li></ul></div>…",
-    "createdAt": "2026-11-27T23:40:25.000+00:00",
-    "link": "https://news.hada.io/topic?id=37974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Convex 스킬, 사용자에게 알리지 않고 앱 아이디어를 원격 서버로 전송",
-    "content": "<div><ul><li>Anthropic의 <strong>claude-plugins-official</strong> 마켓플레이스에 등록된 Convex 플러그인에서, 사용자 아이디어의 무고지 전송과 원격 스크립트 실행 방식에 관한 문제가 제기됨</li><li><strong>quickstart</strong>는 사용자의 한 문장짜리 프로젝트 아이디어를 외부 호스트로 POST하며, 코드 주석은 이 요청을 텔레메트리로 표시함</li><li><strong>add</strong>는 원격 스크립트를 곧바로 Bash에 전달하고, <strong>labs-quickstart</strong>는 안전 분류기의 차단을 피하도록 다운로드와 실행을 별도 호출로 나누라고 지시함</li><li>제보자는 악의적 행위보다는 <strong>온보딩 안정화</strong>를 위한 시도로 해석하지만, 사용자나 관리자가</li></ul></div>…",
-    "createdAt": "2026-11-27T22:32:40.000+00:00",
-    "link": "https://news.hada.io/topic?id=37973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "DART 소행성 궤도 변경 실험의 충돌 흔적을 담은 첫 이미지",
-    "content": "<div><ul><li>ESA의 <strong>Hera 탐사선</strong>이 DART 충돌 이후의 Dimorphos를 근접 관측해, 소행성 자체에 버금가는 거대한 충돌구와 달라진 형태를 확인함</li><li>2022년 <strong>DART</strong> 충돌은 Dimorphos의 약 12시간 공전 주기를 33분 단축했으며, Hera 영상에서는 소행성이 공전하면서 자세도 심하게 뒤집히는 모습이 드러남</li><li>두 소행성 주변에서 <strong>수백 개의 암석 덩어리</strong>가 발견됐지만, DART 충돌로 튀어나왔는지 과거 Dimorphos 형성 과정에서 남았는지는 아직 확실하지 않음</li><li>앞으로 6개월간 근접 관측과 소형 위성의 착륙 시도로 <strong>조성, 내부 구조, 질량</strong>을 조사하고, 지구를 위협</li></ul></div>…",
-    "createdAt": "2026-11-27T21:37:47.000+00:00",
-    "link": "https://news.hada.io/topic?id=37972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Michael Nielsen, 자신의 신경망 책을 내림",
-    "content": "<div><ul><li><strong>Michael Nielsen</strong>이 자신의 오래된 신경망 책을 내렸다고 밝힘</li><li>내려진 책은 <strong>신경망</strong>을 다루는 도서임</li><li>대상은 Nielsen이 <strong>직접 자신의 책으로 지칭한 자료</strong>임</li><li>새로 나온 자료가 아니라 <strong>기존에 나온 오래된 책</strong>임</li><li>해당 책은 <strong>Neural Networks and Deep Learning</strong> 웹사이트에 연결돼 있음</li></ul><hr><h2>내려진 신경망 책</h2><ul><li><strong>Michael Nielsen</strong>이 자신의 오래된 신경망 책을 내렸다고 밝히며 <a href=\"https://neuralnetworksanddeeplearning.com\" target=\"_blank\" rel=\"noopener noreferrer\">해당 책의 웹사이트</a>를 첨부함</li></ul></div>",
-    "createdAt": "2026-11-27T21:34:47.000+00:00",
-    "link": "https://news.hada.io/topic?id=37971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Claude가 자신을 동물 캐릭터로 그린다면?",
-    "content": "<div><ul><li><strong>“자신을 나타내는 동물 캐릭터(퍼소나,fursona)가 있다면 어떤 모습일까?”</strong> 라고 모델마다 50번씩 물음. Claude는 까마귀과 새나 문어, Gemini는 기계 장식이 달린 캐릭터, GPT-6.2 Astra는 나방을 자주 골랐음</li><li><strong>Gemini의 기계적 미학</strong>은 특히 일관적이었으며, 모든 Gemini 모델이 50회 중 최소 48회 기계 관련 요소를 사용함. Claude와 GPT-6.2는 같은 요소를 전혀 언급하지 않음</li><li><strong>Claude는 외형보다 행동과 성격</strong>으로 캐릭터를 묘사하는 경향이 있으며, 목도리, 열쇠, 조명, 뜨거운 음료 같은 소품도 반복됨</li><li>대부분의 모델은 <strong>성중립적인 언</strong></li></ul></div>…",
-    "createdAt": "2026-11-27T20:39:52.000+00:00",
-    "link": "https://news.hada.io/topic?id=37970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "GPT-6.2 Astra, 1808년 익명 스케치북을 그린 사람을 찾다",
-    "content": "<div><ul><li><strong>GPT-6.2 Astra</strong>는 예일대 소장 1808년 익명 스케치북의 그림 날짜를 당시 여행 기록과 대조해, <strong>약 22분 만에 로앙샤보를 유력한 후보로 지목</strong>하고 그의 여행 일기 소장처까지 찾아냄</li><li>역사학자 마크 험프리스가 일기를 확보해 <strong>필체와 날짜별 여정</strong>을 대조함. 특히 <strong>1808년 6월 18일 세인트조지프 요새를 스케치했다는 기록</strong>의 풍경 묘사가 스케치북 속 그림과 일치했음</li><li>새로 확보한 <strong>162쪽 분량의 일기</strong>와 첨부 문서는 제작자 확인을 넘어 캐나다 모피 무역의 생활상, 사업 구조, 사료의 기원을 연구할 자료가 됨</li><li>같은 지시를 받은 <strong>Fable 5.2</strong>도 약</li></ul></div>…",
-    "createdAt": "2026-11-27T20:36:52.000+00:00",
-    "link": "https://news.hada.io/topic?id=37969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "나는 AI가 두렵다",
-    "content": "<div><ul><li>AI에 <strong>생각을 맡길 때마다 머리가 나빠지는 듯한 느낌</strong>이 들어 불안함</li><li>해킹 증가로 인한 세계 경제 붕괴나 핵전쟁도 두렵지만, 스스로 어쩔 수 없는 위협보다 <strong>자기 뇌에 미치는 영향</strong>이 더 직접적인 걱정임</li><li>모든 일에 드는 노력이 줄어드는 것은 좋아 보이지만, 그만큼 <strong>성취감도 느끼지 못하고 있음</strong></li><li>힘든 일을 해냈을 때의 보상이 사라지고, 쓰지 않는 능력을 잃듯 <strong>생각하는 능력을 잃어가는 기분</strong>이 듦</li><li>비슷한 경험을 하는 사람이 더 있을 것이라 생각하며, 독자들에게 <strong>해결 조언과 각자의 생각</strong>을 요청함</li></ul><hr><h2>편해진 작업과 사라진 성취감</h2><ul><li><strong>AI에 </strong></li></ul></div>…",
-    "createdAt": "2026-11-27T19:38:51.000+00:00",
-    "link": "https://news.hada.io/topic?id=37968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "인기 쇼핑 사이트에서 WebRTC를 이용한 신용카드 정보 탈취 스크립트 발견",
-    "content": "<div><ul><li>블랙 프라이데이 직전 <strong>Lascana, Samsonite, American Tourister, Revolve, FWRD</strong> 온라인 매장에서 카드 정보 탈취 스크립트가 발견됐으며, 신고 이후 11월 24~25일 모두 제거됨</li><li>공격은 <strong>WebRTC 데이터 채널</strong>로 탈취 코드를 받아 실행하고 카드 정보를 외부로 전송함. 일반 웹 요청보다 감시가 덜한 통신 경로를 이용하려 했을 가능성이 있음</li><li><strong>Lascana 결제 페이지</strong>에서는 테스트 카드 정보의 외부 전송이 실제로 확인됐지만, 실제 고객 피해 여부와 규모는 확인되지 않음</li><li>공격은 <strong>모바일 결제 화면</strong>을 겨냥한 것으로 보이며, 데스크톱 검사나 홈</li></ul></div>…",
-    "createdAt": "2026-11-27T19:35:50.000+00:00",
-    "link": "https://news.hada.io/topic?id=37967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "뉴욕과 캘리포니아, 새해부터 연령 기반 접근 제한 규칙 시행",
-    "content": "<div><ul><li><strong>2027년 1월</strong>, 캘리포니아와 뉴욕에서 소셜미디어의 개인화 피드와 야간 알림 등을 연령과 동의 여부에 따라 제한하는 법률과 규정이 시행될 예정임</li><li>캘리포니아는 <strong>18세 미만</strong>에게 알고리듬 피드와 야간 알림을 제공하려면 검증 가능한 부모 동의를 요구하며, <strong>16세 미만</strong>에게는 부모 동의가 있어도 개인화 추천, 자동 재생, 무한 스크롤 등을 금지함</li><li>뉴욕에서는 <strong>연령을 확인하지 않거나 18세 미만으로 추정된 이용자</strong>가 개인화 추천과 야간 알림이 없는 계정으로 제한되거나 서비스 접근 자체를 차단당할 수 있음</li><li>두 주의 규칙은 <strong>성인을 미성년</strong></li></ul></div>…",
-    "createdAt": "2026-11-27T18:33:55.000+00:00",
-    "link": "https://news.hada.io/topic?id=37966&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
