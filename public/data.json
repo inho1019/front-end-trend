@@ -1,5 +1,181 @@
 [
   {
+    "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
+    "content": "<div><ul><li>개요 <ul><li>우리는 수년 동안 AI 에이전트가 작성한 모든 라인을 검토하는 방식을 고수해왔다.</li><li>다만 에이전트가 사람이 읽는 속도보다 훨씬 빠르게 많은 양을 생성하는 현재에 와서는 다른 접근 방식이 필요하다.</li><li>사실 우리는 코드 읽기를 두번이나 멈췄었다.</li></ul></li><li>첫 읽기 멈춤 <ul><li>JVM이 처음 나왔을 때, c/c++ 개발자는 메모리 해제 타이밍을 모른 채 시스템 운영이 잘 되지 않을거라 생각했다.</li><li>하지만 지금은 대규모 시스템의 대부분이 JVM 위에서 작동하는 성공을 거뒀다.</li><li>이 때, 우리는 제어권을 잃은게 아니라 불투명한 부분을 관찰하는 도구들(</li></ul></li></ul></div>…",
+    "createdAt": "2026-11-30T05:31:51.000+00:00",
+    "link": "https://news.hada.io/topic?id=38109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "frogred8",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: Torsher - Docker 컨테이너 하나로 운영하는 TV 중심 셀프호스팅 미디어 센터",
+    "content": "<div><p>안녕하세요. 1인 개발로 만들고 있는 오픈소스(AGPL-3.0) 셀프호스팅 미디어 센터 Torsher를 소개합니다.</p><p>Intel N150 미니 PC에 홈 서버를 꾸려 Jellyfin, Sonarr, Radarr, Prowlarr, 토렌트 클라이언트를 함께 써 보신 분이라면 공감하실 텐데요. 앱마다 인터페이스와 DB가 따로 놀고, 컨테이너 간 저장 경로·권한·하드링크를 맞추는 데 손이 많이 갔습니다. 정작 가장 중요한 TV 시청 경험은 늘 뒷전이었습니다.</p><p>그래서 라이브러리, 다운로드 관리, 시리즈 자동화, TV 인터페이스를 Docker 컨테이너 하나로 합쳤습니다. 설치 전에 샘플 데이터로 동작하는 브라우저 데모를 바로 둘러보실 수 있습니다.</p></div>…",
+    "createdAt": "2026-11-30T05:01:57.000+00:00",
+    "link": "https://news.hada.io/topic?id=38108&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "saffian",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: Meshive - 에이전트로 GPU를 통한 ComfyUI, Task를 돌리는 GPU 클라우드",
+    "content": "<div><p>안녕하세요. GPU 클라우드 Meshive 를 만들고 있습니다.</p><p>요즘은 다들 개인 에이전트를 쓰고 있어서, GPU 도 바로 편하게 쓸 수 있도록 만들었습니다.</p><p>ChatGPT 나 Codex, Claude Code 에서 \"5090으로 ComfyUI 하나 띄워줘\" 하면 띄워주고, 파이썬 스크립트를 주면서 Task 로 돌려달라고 해도 됩니다. 다 쓰면 꺼달라고 하면 되고, 얼마 나갔는지도 물어볼 수 있습니다. 돈이 나가거나 뭔가 지워지는 요청은 먼저 내용을 보여주게 해뒀습니다.</p><p>ChatGPT 는 Plugins 에서 Meshive 를 찾으시면 되고, Claude Code 는 아래 한 줄이면 붙습니다.</p></div>…",
+    "createdAt": "2026-11-30T04:46:30.000+00:00",
+    "link": "https://news.hada.io/topic?id=38107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "hamoye1234",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "ICE, 이민자 체포 위한 Flock 카메라 사용 급증",
+    "content": "<div><ul><li>미국 이민세관단속국 <strong>ICE</strong>가 이민자를 추적하기 위해 Flock Safety의 AI 통합 감시 카메라 활용을 늘리고 있음</li><li>ACLU의 Chad Marlow에 따르면, ICE는 <strong>주정부와 지방 경찰을 통한 대리 조회</strong>로 전국 10만 대가 넘는 Flock 자동 번호판 인식 카메라망에서 수천 건을 검색함</li><li>‘immigration’ 같은 검색어를 제한하는 <strong>보호장치</strong>가 있지만, 수사 사유에 ‘investigation’, ‘hehehe’, ‘LOL’을 입력해 검색하는 등 실질적인 제약이 없다는 비판을 받음</li><li><strong>Flock</strong>은 연방정부와 협력하지 않는다는 입장을 유지하며, 주요 번호판 인식 장비 공급업체 </li></ul></div>…",
+    "createdAt": "2026-11-30T04:31:36.000+00:00",
+    "link": "https://news.hada.io/topic?id=38106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "양자내성 암호화 도입 현황",
+    "content": "<div><ul><li><strong>Cloudflare Radar</strong>가 전 세계 양자내성 암호화 도입 현황을 HTTPS 요청 트래픽과 고객 원본 서버 지원 비율로 보여줌</li><li>트래픽 지표는 <strong>HTTPS 요청 중 양자내성 암호화가 적용된 비율</strong>을 측정함</li><li>서버 지표는 스캔한 고객 원본 서버 중 <strong>양자내성 키 교환 알고리듬을 지원하는 비율</strong>을 측정함</li><li>사용 중인 <strong>브라우저의 양자내성 암호화 지원 여부</strong>를 확인할 수 있음</li><li>특정 <strong>호스트의 양자내성 TLS 키 교환 지원 여부</strong>도 확인할 수 있음</li></ul><hr><h2>도입 지표와 지원 확인</h2><ul><li><strong>트래픽 도입률</strong>은 HTTPS 요청 트래픽에서 양자내성 암호화가 차지하는 비율이며, <a href=\"https://developers.cloudflare.com/radar/glossary/#post-quantum-encryption-adoption\" target=\"_blank\" rel=\"noopener noreferrer\">지표 정의</a>를 </li></ul></div>…",
+    "createdAt": "2026-11-30T03:31:16.000+00:00",
+    "link": "https://news.hada.io/topic?id=38104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: AI 구독료 계산기 – 겹치는 AI 구독과 한 달에 줄일 수 있는 돈 (가입·저장 없음)",
+    "content": "<div><p>AI 코딩 에이전트(Claude Code)에게 '겹치는 AI 구독을 찾아 주는 계산기'를 맡겨 10월 25일에 올렸습니다. 9일 뒤 GA를 열어 보니 계산 이벤트가 40번 찍혀 있었는데, 실제로 계산한 사람은 5명이었습니다. 체크박스 하나, 금액 한 칸을 바꿀 때마다 '계산함'이 다시 찍히게 만들어져 있었습니다. 같은 기간 페이지를 연 사람은 13명, 결과 아래 버튼을 누른 사람은 0명이었습니다.</p><p>그 계산기를 소개합니다.</p><p><strong>무엇을 하나</strong></p><ul><li>ChatGPT Plus · Claude Pro · Google AI Pro(Gemini) · Perplexity Pro · Cursor Pro · GitHub Copilot Pro 중 쓰는</li></ul></div>…",
+    "createdAt": "2026-11-30T03:15:05.000+00:00",
+    "link": "https://news.hada.io/topic?id=38103&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "hiio420official",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude와 내가 왜소행성 후보를 발견했다",
+    "content": "<div><ul><li><strong>Claude와 함께 발견한 왜소행성 후보</strong>는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼</li><li>칠레 <strong>Rubin Observatory의 2025년 관측 자료</strong>에서 처음 흔적을 찾았으며, 분석 도중 출시된 Claude 모델 <strong>Fable 5.2</strong>가 궤도 코드의 버그를 찾아 과거 관측 자료와 연결할 수 있었음</li><li>과거 공개 망원경 영상에 약 <strong>500억 개 궤도</strong>를 대조해 관측과 맞는 하나를 찾았고, 2013~2019년 영상 13장과 2025년 관측을 잇는 <strong>12년 궤적</strong>을 확보함</li><li>지름의 최선 추정치는 <strong>약 590km</strong>이며 유력한 범위는</li></ul></div>…",
+    "createdAt": "2026-11-30T02:31:58.000+00:00",
+    "link": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "과소평가된 감사할 이유들 VI",
+    "content": "<div><ul><li>일상의 안전, 몸의 조절 기능, 의료와 기반 시설처럼 <strong>당연하게 여기기 쉬운 조건들</strong>이 감사할 이유가 됨</li><li><strong>지루한 표준 모범 사례</strong>를 찾아 합리적인 노력을 들여 따르는 것만으로도 많은 문제에서 좋은 결과를 얻을 수 있으며, 관계를 개선하는 기술도 여기에 속함</li><li>자동차 안전과 외상 치료는 크게 발전했으며, <strong>태양에너지와 전력 변환 기술</strong>은 인류가 에너지를 얻고 전달할 수 있는 여지를 넓혀 줌</li><li><strong>쾌락 적응</strong>은 즐거움을 무디게 할 뿐 아니라 건강한 음식에도 만족하게 해 주며, 삶의 목적이 걱정될 때는 더 기본적인 필요를 먼저 해결하는 것</li></ul></div>…",
+    "createdAt": "2026-11-30T01:33:18.000+00:00",
+    "link": "https://news.hada.io/topic?id=38099&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "집 안 먼지 속 미세플라스틱",
+    "content": "<div><ul><li>네덜란드 위트레흐트와 인근 <strong>105가구의 먼지 시료 208개</strong>를 분석한 결과, 도시화 정도와 관계없이 미세플라스틱과 나노플라스틱이 일관되게 높은 수준으로 검출됨</li><li><strong>PET</strong>는 시료의 99.5%에서 발견됐으며, 검출된 전체 플라스틱 질량의 <strong>80%</strong> 를 차지함</li><li>연구진은 4주간 자연적으로 내려앉은 먼지를 수집해 <strong>열분해 가스 크로마토그래피 질량분석법</strong>으로 분석했으며, 대부분 가구에서 3개월 후 다시 채취함</li><li>플라스틱 농도는 가구 구성원 수, 계절, 커튼 유무 등과 관련이 있었으며, <strong>잦은 진공청소기 사용</strong>은 예상과 달리 폴리카보네이트 농도 증가와</li></ul></div>…",
+    "createdAt": "2026-11-30T00:37:58.000+00:00",
+    "link": "https://news.hada.io/topic?id=38094&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Google 계정이 차단됐나요?",
+    "content": "<div><ul><li><strong>bannedfromgoogle</strong>은 Google 계정이 이미 차단됐거나 미리 대비하려는 사용자를 위해 Gmail, 로그인, 비밀번호, 사진 등 Google 서비스 의존성을 옮기는 단계별 가이드를 제공함</li><li><strong>이의신청</strong>은 해볼 가치가 있지만 서비스 이용을 계속하기 위한 대비책은 아니며, 단순히 대체 서비스를 찾는 것을 넘어 이전 계획이 필요함</li><li>가장 먼저 이메일, 로그인, 전화번호의 통제권에 영향을 주는 <strong>5가지 핵심 의존성</strong>부터 복구하도록 안내함</li><li><strong>Google 로그인과 계정 복구 수단</strong>에 다른 계정들이 연결돼 있으면, Google 계정 접근 상실이 다른 서비스의 접근 상</li></ul></div>…",
+    "createdAt": "2026-11-30T00:34:58.000+00:00",
+    "link": "https://news.hada.io/topic?id=38093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "AI가 바꾸는 일터에서 살아남기",
+    "content": "<div><ul><li><strong>AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음.</strong> 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함</li><li>AI 도입에 따른 격차는 기술 접근성뿐 아니라 <strong>실험할 시간과 자율성</strong>에서도 벌어짐. 납기 압박 속에서는 도구를 한 번 써 보고 결과가 미흡하면 학습을 포기하기 쉬움</li><li>앞으로는 인건비 절감에 따른 노동 조건 악화, 반복 업무와 신뢰 기반 업무의 양극화, 소규모 사업의 확산이라는 <strong>세 가지 미래</strong>가 가능하며, 직업과 처지에 따라 동시에 뒤섞일 수도 있음</li><li>AI로</li></ul></div>…",
+    "createdAt": "2026-11-30T00:31:01.000+00:00",
+    "link": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "[Korean FE Article] 에이전트 시대의 Pure UI",
+    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!HM4e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!HM4e!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 424w, https://substackcdn.com/image/fetch/$s_!HM4e!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 848w, https://substackcdn.com/image/fetch/$s_!HM4e!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 1272w, https://substackcdn.com/image/fetch/$s_!HM4e!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!HM4e!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!HM4e!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 424w, https://substackcdn.com/image/fetch/$s_!HM4e!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 848w, https://substackcdn.com/image/fetch/$s_!HM4e!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 1272w, https://substackcdn.com/image/fetch/$s_!HM4e!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c78d9e-95a0-4c52-ad79-c94851138128_1672x941.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><blockquote><p>글 링크: <a href=\"https://www.yeongseo-blog.site/blog/pure-ui-agentic-era\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.yeongseo-blog.site/blog/pure-ui-agentic-era</a></p></blockquote><h2><strong>소개</strong></h2><p>AI 에이전트가 화면 구현을 완료했다고 할 때, 실제로 어떤 상태까지 검증한 걸까요?</p><p>Matt Rothenberg는 UI를 애플리케이션 상태의 순수 함수로 바라보는 ‘Pure UI’를 통해 이 문제를 풀어갑니다. 화면을 결정하는 조건을 명시적인 입력으로 전달하면, 사람과 에이전트 모두 다양한 상태를 쉽게 재현하고 검증할 수 있습니다.</p><p>AI로 구현하는 속도는 빨라졌지만, 결과물을 어떻게 검증하고 신뢰할 수 있을지 고민하는 분들께 추천합니다.</p><h2><strong>팀원들의 의견</strong></h2><blockquote><ol><li><p>실제로 개발하면서 화면을 직접 확인하는 것만으로는 부족하고, 상태별로 테스트하기 쉬운 구조가 필요하다고 느낀 경험이 있으신가요?</p></li><li><p>저는 AI가 만든 화면을 확인할 때 pixel diff로 변경 전후를 비교하기도 하는데요. 단위 테스트나 통합 테스트 외에, AI가 놓친 UI 문제를 찾는 데 도움이 됐던 방법이 있으신가요?</p></li></ol></blockquote><p><strong>💬. 의견 1</strong></p><p>특정 API의 응답 조건에 따라 UI가 달라져야 하는 등 외부 인터페이스와 결합된 컴포넌트는 테스트 조건을 직접 설정하기 어려운 경우가 있습니다. 이런 경우 상태별로 UI를 확인할 수 있도록 구조를 잡는 편이 유리했던 경험이 있습니다.</p><p>픽셀 단위로 비교하는 것 외에도, 여러 해상도에서 UI가 틀어지는 부분은 없는지 확인하는 것도 AI가 참 잘하더라고요.</p><p><strong>💬. 의견 2</strong></p><p>권한, 요금제, 비동기 로딩·에러 상태처럼 여러 조건이 겹치는 화면을 다룰 때 특히 많이 느꼈어요. 로컬에서 로그인 계정이나 API 응답을 일일이 바꿔 가며 확인하다 보면 특정 엣지 케이스는 결국 빼먹게 되더라고요. 그래서 글에서 말하는 것처럼 상태를 훅이나 컨텍스트에서 바로 끌어쓰기보다, 뷰 계층은 가능한 한 명시적인 props로 받아 순수하게 두고 스토리북에서 조합별 상태를 한눈에 띄워 확인하는 구조가 훨씬 안정적이었습니다.</p><p>저도 에이전트가 작업한 UI를 볼 때 “이 화면에서 가능한 상태 조합을 전부 나열해 달라”고 먼저 요청하거나, Playwright로 권한·뷰포트·빈 데이터 같은 경계 시나리오를 돌리면서 스크린샷을 한꺼번에 모아서 확인하는 편이에요. 에이전트가 기본적인 정상 경로 하나만 보고 “완료”라고 하는 경우가 많아서, 테스트 케이스 자체보다 “어떤 상태를 확인했는지” 근거를 같이 요구하는 게 제일 효과가 좋았습니다.</p><p><strong>💬. 의견 3</strong></p><p>직접 확인하거나 재현하기에는 번거로운 경로이지만, 어긋나면 치명적인 경우에 필요성을 느꼈어요. 광고 같은 경우가 그 예인데요. 목 데이터로 확인할 수 있도록 코드를 작성하고 있습니다.</p><p>저도 pixel diff를 자주 쓰는 편인데, 웹뷰 개발을 하다 보니 요즘은 UI를 로컬 웹에서만 보지 않고 에뮬레이터나 시뮬레이터에서도 직접 확인하게 하고 있어요. 앱에서 지원하는 최소 버전과 하위 버전을 설정해 놓고 둘 다 보고 있습니다. Figma의 디자인이 디자인 시스템을 덮어쓰는 경우도 많다 보니, 그 부분을 대조하는 것도 체크리스트에 넣어 두었고요.</p><p><strong>💬. 의견 4</strong></p><p>산출물이 압도적으로 많아진 상태라 최대한 효율적으로 검토하려고 여러 가지 고민을 하고 있습니다. 유닛 테스트와 E2E 테스트도 테스트 케이스와 테스트에 사용하는 픽스처를 상태별로 촘촘하게 보강하고 있습니다.</p><p>저도 변경의 영향을 받는 모든 컴포넌트와 페이지에 대한 이미지 비교를 많이 사용하고 있는데요. 이때 최대한 실제 사용 환경인 PC 웹 브라우저, iOS 웹뷰, 안드로이드 웹뷰 등과 동일한 환경에서 촬영하도록 하고 있습니다.</p><p>이외에는 lint, SonarQube 같은 정적 분석 도구의 규칙도 이전보다 촘촘하게 보강해서, 과거와 동일한 이슈가 발생하면 감지하고 수정할 수 있도록 하고 있습니다. 최근에는 Bombadil이라는 UI 테스트 도구도 도입해 사용해 보고 있습니다.</p><p><strong>💬. 의견 5</strong></p><p>특정 값의 분기에 따라 폼의 형태와 구성이 달라지는 화면을 다룰 때 크게 느꼈습니다. 조건이 겹칠수록 경우의 수가 늘어나서 다양한 케이스를 단위 테스트만으로 모두 대응하기가 쉽지 않더라고요. 그래서 상태별로 분리해 확인하기 쉬운 구조가 필요하다는 점에 공감했습니다.</p><p>단위나 통합 테스트만으로는 분기 조합에 따른 실제 화면 흐름까지 다 잡기 어렵다 보니, Playwright를 활용해 다양한 데이터를 기반으로 여러 케이스를 E2E 테스트까지 진행하고 있습니다. 실제 입력과 분기 흐름을 한 번에 검증할 수 있어서 AI가 놓친 UI 문제를 줄이는 데도 확실히 도움이 되더라고요.</p>",
+    "createdAt": "2026-11-30T00:30:39.000+00:00",
+    "link": "https://kofearticle.substack.com/p/korean-fe-article-pure-ui-eb4",
+    "author": "",
+    "site": {
+      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
+      "name": "Korean FE article"
+    }
+  },
+  {
+    "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
+    "content": "<div><ul><li>\"<strong>에이전트를 위한 콘텐츠 엔진</strong>\" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능</li><li>영수증/인보이스/랜딩페이지/소셜 카드를 <strong>React 컴포넌트로 한 번 작성</strong>하고, 같은 내용과 스타일을 이메일, 웹페이지, PDF에서 재사용</li><li>이메일은 메일 클라이언트에 맞춘 <strong>테이블 기반 HTML과 일반 텍스트</strong>로, 웹페이지는 반응형 HTML로 출력하며, 소셜 카드나 배너는 PNG/SVG로 생성</li><li>색상, 글꼴, 간격을 <strong>공통 테마</strong>에 정의해 이메일부터 PDF까지 같은 디자인을 적용하고, 자체 서버에서 브라우저나 외부 API 없이 렌</li></ul></div>…",
+    "createdAt": "2026-11-30T00:30:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+    "content": "<div><ul><li>AI가 코드를 저렴하게 작성하는 시대에는 <strong>같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지</strong>가 엔지니어의 가치를 가름함</li><li>고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 <strong>코드베이스에 대한 깊은 이해</strong>와 <strong>기술 커뮤니케이션</strong>임</li><li>코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 <strong>에이전트에 자신 있게 반대할 판단력</strong>이 필요함</li><li>좋은 글은 자동 채점하기 어렵고 AI 연구소도 소통보다 문제 해결 능력에 집중해 왔으므로, 기술 내용</li></ul></div>…",
+    "createdAt": "2026-11-30T00:20:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
+    "content": "<div><ul><li>Andrew Curran은 Anthropic이 <strong>이론적 암호해독에서 중대한 진전</strong>을 이뤘으며, 그 결과가 11월 17일 MIT CSAIL의 비공개 워크숍에서 발표됐다고 주장함</li><li>근거로 워크숍 일정의 <strong>‘Understanding the Anthropic results’ 세션명 변경</strong>과, 참석 학계 인사들이 참여한 새 암호학 검토 그룹의 출범을 연결함</li><li>새 조직 <strong>Cryptography Incident Review Group</strong>은 21명으로 구성됐으며, Curran에 따르면 게시물 시점에는 ‘Forthcoming statement’라는 예고만 공개한 상태였음</li><li>Curran은 Claude가 <strong>격자 기반 또는 관련 암호해독 기법</strong>을 진전시켰지만 배포</li></ul></div>…",
+    "createdAt": "2026-11-29T23:36:50.000+00:00",
+    "link": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "MIT 암호학 워크숍에서 ‘Anthropic 결과 이해하기’ 패널이 열림",
+    "content": "<div><ul><li>워크숍 일정의 패널 제목이 ‘<strong>Understanding the Anthropic results</strong>’에서 ‘<strong>Discussion</strong>’으로 변경됨</li><li>변경 대상은 <strong>12:00~12:30 패널</strong>이며, 시간과 세션 유형은 그대로 유지됨</li><li>수정은 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">index.html</code>의 한 줄 교체</strong>로, 패널 제목만 바뀜</li><li>같은 오전 일정에는 <strong>격자를 위한 양자 알고리듬</strong>과 <strong>코드 기반 암호분석을 위한 AI</strong> 발표가 배치되어 있음</li><li>제공된 변경 내역에는 <strong>Anthropic 결과의 구체적 내용</strong>이나 패널 제목을 바꾼 이유가 없음</li></ul><hr><h2>패널 제목 변경</h2><ul><li>커밋 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">fc671dd</code>에서 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">index.html</code></strong> 의 일정 항목 한 줄을 삭제하고 한 줄을 추가함</li><li><strong>12:00~12:30</strong> 항목의</li></ul></div>…",
+    "createdAt": "2026-11-29T23:33:50.000+00:00",
+    "link": "https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "미 연방 사건 4건으로 드러난 9억 7,400만 달러 규모 Nvidia 칩과 서버의 중국 유입 경로",
     "content": "<div><ul><li>미국 검찰이 2025년 11월부터 공개한 <strong>밀수 사건 4건</strong>에는 위장 회사의 구매, 허위 서류, 동남아시아 경유라는 공통 경로가 나타남</li><li>사건별 금액을 합치면 약 <strong>9억 7,400만 달러</strong>지만, 칩과 서버 가치뿐 아니라 송금액도 섞여 있어 모두 같은 기준으로 산정한 수치는 아님</li><li>최대 규모인 <strong>Supermicro 관련 사건</strong>에서는 동남아시아 업체에 판매한 서버 중 5억 1,000만 달러어치가 수출 제한 대상 B200/H200 칩을 탑재한 채 중국으로 넘어갔다는 혐의를 받음</li><li>총 <strong>11명이 기소</strong>됐고 2명은 유죄를 인정함. 수출통제개혁법 위반 공모에는 최대 20년형이 적</li></ul></div>…",
     "createdAt": "2026-11-29T22:37:43.000+00:00",
@@ -11,8 +187,8 @@
     }
   },
   {
-    "title": "Snap이 존나 싫다",
-    "content": "<p>Snap이 존나 싫다</p>\n",
+    "title": "난 Ubuntu의 Snap이 진짜 싫다",
+    "content": "<div><ul><li>Ubuntu 앱 패키지 <strong>Snap에 대한 사용자 불만</strong>을 모은 사이트. 화면에 튀어나오는 Snap 아이콘을 뿅망치로 세 번 누르면 무작위로 의견 하나가 열림</li></ul></div>",
     "createdAt": "2026-11-29T22:34:42.000+00:00",
     "link": "https://news.hada.io/topic?id=38085&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
@@ -55,94 +231,6 @@
     }
   },
   {
-    "title": "내가 월 1유로짜리 이메일 사서함을 팔 수 없는 이유",
-    "content": "<div><ul><li>Magic Pages는 유럽 서버에서 자체 도메인 이메일을 주고받는 <strong>월 1유로 사서함</strong>을 구현했지만, NIS2에 따른 국가별 등록 의무 때문에 출시를 보류함</li><li>운영자의 법률 해석에 따르면 이메일은 규모와 무관하게 규제받는 <strong>공개 전자통신 서비스</strong>에 해당하며, 사서함 하나를 판매해도 기존 Ghost 호스팅을 포함한 회사 전체가 적용 대상이 됨</li><li>가장 큰 장벽은 보안 조치 자체가 아니라 <strong>국가별 관할권</strong>임. 운영자의 해석대로라면 현재 고객이 있는 EU 25개국에 각각 등록하고 정보 갱신과 사고 보고를 해야 함</li><li>이런 행정 부담은 법무 조직을 갖춘 대</li></ul></div>…",
-    "createdAt": "2026-11-29T20:34:29.000+00:00",
-    "link": "https://news.hada.io/topic?id=38081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "페일오버가 잘 작동하길 원한다면 자주 사용하라",
-    "content": "<div><ul><li><strong>페일오버는 장애에 대비해 트래픽을 다른 환경으로 넘기는 절차임.</strong> 평소에도 실제 트래픽을 옮겨 보면, 문제가 생겨도 원래 환경으로 되돌릴 여유가 있을 때 결함을 발견할 수 있음</li><li><strong>웜 스탠바이</strong>는 애플리케이션과 인프라가 실행되고 상태 점검을 통과해도, 장기간 유휴 상태에서 연결이 유효하지 않게 되거나 자격 증명이 만료돼 실제 트래픽을 처리하지 못할 수 있음</li><li><strong>액티브-액티브</strong>도 용량 문제까지 해결하지는 못하므로, 페일오버 후 남은 환경이 전체 트래픽을 감당할 수 있는지는 별도로 확인해야 함</li><li>아키텍처가 지원한다면 <strong>배포 전에</strong></li></ul></div>…",
-    "createdAt": "2026-11-29T19:49:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=38080&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "“이 메시지가 화면에 거의 두 시간째 떠 있습니다”",
-    "content": "<div><ul><li>Windows 노트북을 강제로 재부팅하려던 사용자가 <strong>“전원 버튼에서 손을 떼 주세요. 종료하려면 몇 초가 더 필요합니다”</strong> 라는 안내를 봄. 진행률은 <strong>0%에서 거의 두 시간</strong> 동안 멈췄고, 결국 전원 버튼을 다시 길게 눌러 재부팅함</li><li>전원 버튼을 길게 누르는 <strong>강제 종료</strong>는 운영체제가 응답하지 않을 때를 위한 안전장치로, 운영체제보다 장애에 강한 메인보드 소프트웨어가 처리함</li><li>일부 Windows 종료 화면에는 “<strong>전원 버튼에서 손을 떼 주세요</strong>”라는 요청이 나타나지만, 적용 기기와 조건은 확실하지 않음</li><li>한 Microsoft 노트북 사용자는 강제 </li></ul></div>…",
-    "createdAt": "2026-11-29T19:46:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=38079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
-    "content": "<div><ul><li><strong>TrojanMaxxing</strong>은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 검사하고 수정해, 학습이나 경사 기반 최적화 없이 시각적 백도어를 삽입하는 기법임</li><li><strong>Claude Opus 5.5와 Mythos 5.2</strong> 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계함. 텍스트 프롬프트는 바꾸지 않고 트리거가 포함된 이미지만으로 공격자가 원하는 출력을 유도함</li><li>실험에서 정상 입력 성능을 유지하면서 <strong>콘텐츠 모더레이션 공격 성공률 93~100%, OCR 공격 성공률 78~100%</strong> 를 기록함</li><li>비활성 또는 약하게 활성화되는 뉴런을 재활용해 정상 동작</li></ul></div>…",
-    "createdAt": "2026-11-29T19:43:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "NVIDIA 저작권 소송에 불법 복제 도서의 토렌트 배포와 Adobe 제공 의혹 추가",
-    "content": "<div><ul><li>NVIDIA를 상대로 저작권 소송을 낸 작가들이 수정 소장에 <strong>불법 복제 도서를 비트토렌트로 배포하고 Adobe 등 협력사에 건넸다는 의혹</strong>을 추가함</li><li>작가들은 NVIDIA가 제출한 토렌트 코드를 근거로 <strong>다운로드 중 업로드와 완료 후 시딩</strong>을 완전히 차단하지 않았다고 주장함</li><li><strong>Adobe와의 PDF 추출 프로젝트</strong>에는 2억 5,000만 페이지가 포함됐으며, 일부는 Anna’s Archive와 LibGen 같은 섀도 라이브러리에서 확보했다는 의혹이 있음</li><li><strong>Cohere와 Imbue</strong>에도 도서가 공유됐다는 의혹이 있음. 다만 원고들의 도서가 실제로 다른 이용자나 세 회사에 전달</li></ul></div>…",
-    "createdAt": "2026-11-29T19:40:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=38077&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "디자인 도구 호버 영역의 철저한 비교",
-    "content": "<div><ul><li><strong>선택 상자의 호버 영역</strong>을 조사한 결과, 디자인 도구마다 모서리와 가장자리의 크기 조절 영역, 회전 영역의 형태와 배치가 상당히 달랐음</li><li><strong>Claude Code와 Hammerspoon</strong>으로 마우스를 50×50 격자 위에서 움직이며 위치별 커서를 기록하고, 결과를 PNG로 만들어 눈에 보이지 않는 상호작용 영역을 비교함</li><li><strong>크기 조절 영역</strong>은 가장자리와 모서리의 폭을 같게 맞춘 도구부터 원형, 물방울형, 끝이 가늘어지는 형태까지 다양했으며, 일부 도구에서는 영역이 겹쳤음</li><li><strong>회전 조작</strong>도 모서리 바깥의 사각형이나 원호 영역을 사용하는 방식과 별도 회전 손</li></ul></div>…",
-    "createdAt": "2026-11-29T18:32:09.000+00:00",
-    "link": "https://news.hada.io/topic?id=38076&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
-    "content": "<div><p>AI 코딩 에이전트용 코드·문서 검색/읽기/수정 CLI <strong>Lancet v0.2.3</strong>을 Rust 단일 바이너리로 만들었습니다. (MIT / Apache-2.0)</p><p>설계 원리는 단순합니다. \"인덱스는 안 열 파일만 거르고, 실제 평가는 풀 스캔과 같은 코드가 한다\"는 원칙으로 기존 툴 체인의 문제를 한 번에 풀었습니다.</p><ol><li><strong>같은 조건 비교(Compare like with like)</strong><ul><li><strong>기본 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">auto</code> 모드</strong>는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">(mtime, size, ctime, inode)</code>로 수정된 파일을 실시간 재스캔해 데몬 없이 항상 최신 결과를 내면서도(풀 스캔과 동급), <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">ripgrep</code> 대비 Linux v6.12 <strong>5.4~10.3배</strong>, LLVM <strong>7.2~8.9배</strong> 빠릅니다.</li><li><strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">--t</code></strong></li></ul></li></ol></div>…",
-    "createdAt": "2026-11-29T17:35:01.000+00:00",
-    "link": "https://news.hada.io/topic?id=38075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "cree1116",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Mac 디스크 유틸리티, 기본 기능부터 손봐야 한다",
-    "content": "<div><ul><li><strong>Disk Utility</strong>는 Mac의 필수 저장장치 관리 도구지만, 오랫동안 기본 작업의 버그가 이어졌고 macOS Golden Gate에서는 디스크 이미지 생성에 새 문제가 생김</li><li><strong>macOS 27.2와 27.2.1</strong>에서 빈 디스크 이미지의 크기를 입력한 뒤 이미지 포맷을 바꾸면, 크기가 <strong>100MB로 돌아가고 트랙패드로 설정을 선택할 수 없게 됨</strong></li><li>크기가 초기화되는 버그는 오래됐고, 트랙패드로 설정을 선택할 수 없는 증상은 <strong>27.2부터 나타난 것으로 보임</strong></li><li>설정 창에서 클릭이 먹히지 않으면 <strong>Tab 키를 한 번 이상 눌러 포커스를 옮기는 방법</strong>으로 풀 수 있음</li><li><strong>27.3에서 트랙</strong></li></ul></div>…",
-    "createdAt": "2026-11-29T17:32:27.000+00:00",
-    "link": "https://news.hada.io/topic?id=38074&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
     "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
     "content": "<p>Our biggest sale of the year is live! <strong>Save</strong> <strong>30% </strong>on our top-selling live courses. The sale ends Friday, December 4 at 11:59 PM PT.</p><h3><strong><a href=\"https://live.bytebytego.com/courses/ai-evals?promotionCode=CYBER26&amp;utm_source=substack&amp;utm_medium=email&amp;utm_campaign=cyber_monday_2026\" target=\"_blank\" rel=\"noopener noreferrer\">Click here to save $1000 on AI Evals course</a></strong></h3><h3><strong><a href=\"https://live.bytebytego.com/courses/become-an-ai-engineer?promotionCode=CYBER26&amp;utm_source=substack&amp;utm_medium=email&amp;utm_campaign=cyber_monday_2026\" target=\"_blank\" rel=\"noopener noreferrer\">Click here to save $750 on Become an AI Engineer course</a></strong></h3><h2>More about the courses below 👇</h2><div><figure><a href=\"https://live.bytebytego.com/courses/ai-evals?promotionCode=CYBER26&amp;utm_source=substack&amp;utm_medium=email&amp;utm_campaign=cyber_monday_2026\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!d7OF!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 424w, https://substackcdn.com/image/fetch/$s_!d7OF!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 848w, https://substackcdn.com/image/fetch/$s_!d7OF!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 1272w, https://substackcdn.com/image/fetch/$s_!d7OF!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!d7OF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!d7OF!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 424w, https://substackcdn.com/image/fetch/$s_!d7OF!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 848w, https://substackcdn.com/image/fetch/$s_!d7OF!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 1272w, https://substackcdn.com/image/fetch/$s_!d7OF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3eb6295d-db82-4aac-ad3e-97ea40446355_1256x512.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>After our first cohort of 150+ students, AI Evals is back. Created by Manjeet Singh, who leads product work across Agentforce evaluations and observability, this hands-on course covers agent evaluation from prototype to production.</p><ul><li><p><strong>Who it’s for:</strong> PMs and engineers</p></li><li><p><strong>What you’ll learn:</strong> How to rigorously test, measure, and benchmark LLM applications in production</p></li><li><p><strong>What you’ll do:</strong> Build and instrument an agent, inspect its traces, create eval datasets, and validate LLM judges against human review</p></li></ul><div><figure><a href=\"https://live.bytebytego.com/courses/become-an-ai-engineer?promotionCode=CYBER26&amp;utm_source=substack&amp;utm_medium=email&amp;utm_campaign=cyber_monday_2026\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!OD4t!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 424w, https://substackcdn.com/image/fetch/$s_!OD4t!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 848w, https://substackcdn.com/image/fetch/$s_!OD4t!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 1272w, https://substackcdn.com/image/fetch/$s_!OD4t!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!OD4t!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!OD4t!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 424w, https://substackcdn.com/image/fetch/$s_!OD4t!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 848w, https://substackcdn.com/image/fetch/$s_!OD4t!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 1272w, https://substackcdn.com/image/fetch/$s_!OD4t!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95359f86-de30-45b7-a525-8ed52809e26c_2048x680.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Taught by Jeremy Hintz, an engineering lead at Meta, and Ali Aminian, a bestselling author on machine learning and generative AI who has spent over a decade at companies like Google and Adobe and contributes to AI courses at Stanford. This hands-on course takes you from how LLMs actually work to shipping your own agents.</p><ul><li><p><strong>Who it’s for:</strong> Engineers and PMs who want to transition into an AI eng role</p></li><li><p><strong>What you’ll learn:</strong> How LLMs are built and tuned, from pre-training and decoding to fine-tuning, prompt engineering, RAG, agents, and reasoning models</p></li><li><p><strong>What you’ll do:</strong> Build an LLM playground, a RAG customer support chatbot, an Ask-the-Web agent like Perplexity, and a deep research agent with web search and reasoning that you deploy yourself</p></li></ul><p>ByteByteGo’s Cyber Monday sale ends <strong>Friday, December 4 at 11:59 PM PT</strong>!</p>",
     "createdAt": "2026-11-29T17:26:33.000+00:00",
@@ -151,83 +239,6 @@
     "site": {
       "id": "ca913be8-276c-4183-aa91-3ecb39b7637b",
       "name": "ByteByteGo Newsletter"
-    }
-  },
-  {
-    "title": "Borland의 DOS 컴파일러, 자체 바이너리에서 복원해 다시 빌드하다",
-    "content": "<div><ul><li><strong>borland-reborn</strong>은 배포된 Borland 실행 파일에서 C와 어셈블리 소스를 복원하고, 원래 Borland 도구 체인으로 <strong>바이트 단위까지 동일한 실행 파일</strong>을 재생성하는 프로젝트임</li><li>현재 <strong>Borland C++ 2.0(1991)</strong> 의 컴파일러, 링커, 어셈블러, 보호 모드 도구와 유틸리티 등 실행 파일 22개 모두를 원본과 동일하게 다시 빌드함</li><li>단순한 바이너리 재현에 그치지 않고, <strong>의미 있는 이름과 레코드 필드명</strong>, 파일별 주석, 컴파일러의 동작과 오류에 관한 기록을 더해 복원 소스의 가독성을 높임</li><li>별도의 <strong>수정용 빌드</strong>는 함수 크기 변경, 데이터 삽입, 소스 </li></ul></div>…",
-    "createdAt": "2026-11-29T16:49:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=38073&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Lua를 쿼리 언어로 쓰기",
-    "content": "<div><ul><li>Rust로 만든 쿼리 라이브러리 <strong>Prela에 Lua를 붙여, 쿼리마다 Rust 코드를 컴파일할 필요 없이 즉석에서 데이터를 조회</strong>할 수 있게 함</li><li><strong>Lua는 필터나 조인 같은 연산을 쿼리 트리(AST)로 만들고, Rust 엔진이 실제 데이터를 처리</strong>함. Lua의 변수와 산술식을 그대로 써서 별도 쿼리 문법이나 파서를 만들 필요가 없음</li><li>연산자와 필드 접근을 재정의해 관계 연산을 구성하고, <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">local</code> 변수</strong>로 데이터를 구체화하지 않는 뷰를 정의해 CTE처럼 사용함</li><li>집계에서는 Lua 클로저를 행마다 호출하지 않고 <strong>열을 나타내는 AST 노드</strong>에 적용함. 클로저 안의 산</li></ul></div>…",
-    "createdAt": "2026-11-29T16:46:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=38072&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Hacker Laws - 개발자와 기술 전문가를 위한 법칙, 이론, 원칙 모음",
-    "content": "<div><ul><li><strong>Hacker Laws</strong>는 소프트웨어 개발에서 자주 거론하는 법칙, 이론, 원칙, 패턴의 의미와 사례를 모은 참조 저장소임</li><li><strong>개발 일정과 조직 구조</strong>부터 성능 확장, 분산 시스템, UI 설계, 인지 편향까지 다루며, 개념별 설명과 관련 자료를 연결함</li><li><strong>Brooks의 법칙과 Amdahl의 법칙</strong>처럼 인력이나 연산 자원을 늘려도 효과가 제한되는 이유를 실제 개발 맥락에서 설명함</li><li><strong>SOLID, DRY, KISS, YAGNI</strong> 등 설계 원칙뿐 아니라 추상화 누수, 지표의 목표화, 두 번째 시스템의 과도한 설계처럼 실무에서 마주치는 함정도 다룸</li><li>수록한 법칙을 <strong>무조건 따르도록 권</strong></li></ul></div>…",
-    "createdAt": "2026-11-29T16:43:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=38071&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "가족끼리 공유하는 2단계 인증 코드가 필요한 이유",
-    "content": "<div><ul><li>“엄마, 휴대폰이 고장 나서 번호가 바뀌었어” 같은 가족 사칭에 대비해, <strong>30초마다 바뀌는 가족 전용 암호(TOTP)</strong> 를 만들어 서로를 확인하는 방법</li><li>가족이 같은 QR 코드를 각자의 인증 앱에 등록하면 <strong>같은 여섯 자리 숫자</strong>가 표시됨. 한쪽은 앞 세 자리를, 다른 쪽은 뒤 세 자리를 말해 서로 확인함</li><li>코드를 나누면 다음 코드가 나올 때까지 기다릴 필요가 없지만, 공격자가 세 자리를 맞힐 확률은 <strong>1,000분의 1</strong>임</li><li><strong>코드가 맞아도 상대의 신원이나 행동까지 보장하지는 않음</strong>: 기기 침해, 강요, 중간자 공격, 가족 간 사칭, 시간 불일치에 한계</li></ul></div>…",
-    "createdAt": "2026-11-29T16:40:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=38070&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "케이블 모뎀을 달았더니 감옥행 (1999)",
-    "content": "<div><ul><li>케이블 TV 없이 <strong>Comcast@home 인터넷만 가입한 고객</strong>이 케이블 부정 이용 혐의 4건으로 형사재판에 넘겨짐. 실제로 수감되지는 않았지만, 각 혐의에 최대 6개월의 징역 가능성이 있었음</li><li>설치 기사는 <strong>TV 신호 차단 필터</strong>를 달지 않았고, Comcast Cablevision은 인터넷 가입 여부를 확인하지 않은 채 연결된 케이블을 부정 이용으로 처리함</li><li>Comcast가 잘못을 인정하고 혐의 철회를 요청해도 <strong>형사절차는 자동으로 중단되지 않았음</strong>. 검찰이 첫 철회 요청을 거부하고 담당자도 부재한 가운데, 1999년 1월 12일에야 사건이 종결됨</li><li>고객의 항의 이</li></ul></div>…",
-    "createdAt": "2026-11-29T15:39:51.000+00:00",
-    "link": "https://news.hada.io/topic?id=38068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Gemini 사용으로 Google 계정 차단",
-    "content": "<div><ul><li>약 20년간 Gmail을 사용하고 Google도 서비스 초기부터 이용해 온 사용자가 <strong>Gemini 이용에 따른 계정 차단 가능성</strong>에 강한 불안을 드러냄</li><li>우려는 Gemini뿐 아니라 요금제의 <strong>가족 공유 기능</strong>에도 걸쳐 있으며, 계정 차단이 일상과 소득 활동, 가족의 생활비 지불에 치명적일 수 있다고 봄</li><li>Google이 <strong>Gemini 계정 차단의 영향 범위</strong>를 제한해야 한다고 요구함</li><li><strong>서비스 약관</strong>을 정비해 허용되는 행위와 금지되는 행위를 명확히 구분할 것을 요구함</li><li><strong>탐지 시스템의 민감도</strong>를 낮춰 오탐을 줄여야 하며, 영향 범위 제한과 약관 정비까지 모두 필요할 수</li></ul></div>…",
-    "createdAt": "2026-11-29T15:36:51.000+00:00",
-    "link": "https://news.hada.io/topic?id=38067&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: Markdown Preview Editor &amp; Diff - 미리보기에서 표를 고치고 바뀐 셀을 확인하는 VS Code 확장",
-    "content": "<div><p>회사에서 AI로 테스트 케이스 초안을 만들고 Markdown 표로 검토하다 보니, 작성보다 수정할 때 더 손이 갔습니다. 미리보기에서 잘못된 셀을 발견해도 원문으로 돌아가 같은 셀을 다시 찾아야 했고, 한 단어만 고쳐도 Git diff에서는 표 한 줄을 통째로 읽어야 했습니다. 그래서 읽던 자리에서 바로 고치고, 무엇이 바뀌었는지도 표로 볼 수 있는 VS Code 확장을 만들었습니다.</p><p>미리보기에서 표 셀이나 문단을 수정하면 원본 .md 파일에 바로 반영됩니다. 이때 수정한 줄만 원본에 반영할 수 있는 경우에는 나머지 줄을 그대로 둡니다. 셀 하나를 고쳤는데 다른 줄의 공백이나 목록 기호까지 Git 변경 내역에 잡히는 일을 줄이기 위해서입니다.</p><p>비교할 때는 Git 커밋이나 브랜치, 다른 Markdown 파일을 선택할 수 있습니다. 예를 들어 테스트 케이스의 ‘기대 결과’만 고쳤다면, 렌더링된 표에서 해당 셀과 바뀐 단어를 확인할 수 있습니다.</p></div>…",
-    "createdAt": "2026-11-29T15:10:46.000+00:00",
-    "link": "https://news.hada.io/topic?id=38066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "wkwk2805",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
@@ -1361,17 +1372,6 @@
     "site": {
       "id": "415ed02f-7fdc-4217-962b-ac9bcd491460",
       "name": "SWIPE"
-    }
-  },
-  {
-    "title": "지금 프런트엔드 웹 개발을 강타하고 있는 소행성",
-    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!Ftfb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!Ftfb!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 424w, https://substackcdn.com/image/fetch/$s_!Ftfb!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 848w, https://substackcdn.com/image/fetch/$s_!Ftfb!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 1272w, https://substackcdn.com/image/fetch/$s_!Ftfb!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!Ftfb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!Ftfb!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 424w, https://substackcdn.com/image/fetch/$s_!Ftfb!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 848w, https://substackcdn.com/image/fetch/$s_!Ftfb!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 1272w, https://substackcdn.com/image/fetch/$s_!Ftfb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d817f65-1c9a-4626-96b4-75e593fbb5b9_1536x1024.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><blockquote><p>글 링크: <a href=\"https://iamhaoh.tistory.com/37\" target=\"_blank\" rel=\"noopener noreferrer\">https://iamhaoh.tistory.com/37</a></p></blockquote><h2><strong>소개</strong></h2><p>놀란 로슨의 글을 읽다 보면 AI에 회의적인 시각을 보이다가도, AI가 가져올 변화를 인정하고 앞으로의 프런트엔드 생태계가 어떻게 달라질지 예측하는 부분이 흥미롭습니다. 프런트엔드 생태계는 앞으로 어떻게 바뀔지, 우리가 지금까지 쌓아온 경험은 어떤 의미를 갖게 될지 생각하며 읽어보면 좋겠습니다.</p><p></p><h2><strong>팀원들의 의견</strong></h2><blockquote><p>AI가 코드를 잘 작성하는 시대에, 프런트엔드 개발자가 앞으로 더 중요하게 갖춰야 할 역량은 무엇이라고 생각하시나요?</p><p>앞으로 프레임워크를 선택할 때, 개발자 경험(DX)뿐 아니라 AI 에이전트가 얼마나 잘 활용할 수 있는지(AX)도 중요한 기준이 될까요?</p></blockquote><p><strong>💬. 의견 1 </strong></p><p>AI가 코드를 잘 작성하게 될수록, 개발자에게 중요했던 역량이 사라진다기보다는 각 역량에 두는 비중이 달라질 것 같습니다. 문법이나 프레임워크의 세부 구현을 빠르게 작성하는 능력보다, 좋은 소프트웨어의 기준을 세우고 코드 품질, 성능, 접근성 등을 검수하는 판단력이 더 중요해질 것 같습니다.</p><p>AI가 만든 결과물도 겉으로는 그럴듯할 수 있기 때문에, 요구사항과 제약을 명확하게 정의하고 결과물이 이를 충족하는지 확인하는 역할은 여전히 개발자에게 남아 있다고 생각합니다. AI와 자연어로 소통하는 일이 많아지는 만큼, 설득력 있는 근거를 바탕으로 문제를 정의하고 의도를 정확하게 전달하는 능력도 중요해질 것 같습니다.</p><p><strong>💬. 의견 2</strong></p><p>복잡도가 높은 프런트엔드 제품에서는 아키텍처, 사용성, 성능, 옵저버빌리티와 같은 요소가 여전히 중요하다고 생각합니다. 결국 견고한 소프트웨어를 만들기 위해서는 이러한 역량을 갖추는 것이 필요하다고 봅니다.</p><p>AI 에이전트가 더 잘 다룰 수 있는 프로그래밍 언어나 프레임워크인지도 앞으로 중요한 선택 기준이 될 수 있다고 생각합니다. 다만 AI 모델이 계속 발전한다면, 장기적으로는 이러한 차이마저 크게 고민하지 않아도 되는 시점이 올 수도 있을 것 같습니다.</p>",
-    "createdAt": "2026-10-15T00:26:56.000+00:00",
-    "link": "https://kofearticle.substack.com/p/f95",
-    "author": "",
-    "site": {
-      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
-      "name": "Korean FE article"
     }
   },
   {
