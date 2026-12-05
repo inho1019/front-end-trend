@@ -1,9 +1,20 @@
 [
   {
-    "title": "Wax: WebAssembly를 위한 사용자 친화적 문법",
-    "content": "<div><ul><li><strong>Wax</strong>는 WebAssembly를 직접 작성하는 개발자를 위한 Rust 스타일 문법으로, 각 구문이 Wasm 명령어와 타입에 직접 대응함</li><li>OCaml로 구현한 도구 모음이 <strong>Wax, WAT, 바이너리 Wasm</strong>을 모든 방향으로 변환하며, 두 텍스트 형식 사이에서는 주석도 보존함</li><li>역컴파일러는 변수 선언과 루프를 읽기 쉽게 재구성하며, <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">--faithful</code> 모드</strong>에서는 다시 컴파일했을 때 명령어 단위로 동일한 결과를 유지함</li><li><strong>타입 검사, 포매터, 린트, LSP</strong> 등을 제공하며, 기존 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">.wat</code> 파일에도 같은 개발 도구와 편집기 지원을 적용할 수 있음</li><li><strong>wasm_of_ocaml</strong>은 이미 CI에서 Wa</li></ul></div>…",
-    "createdAt": "2026-12-04T19:02:58.000+00:00",
-    "link": "https://news.hada.io/topic?id=38382&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
+    "content": "<div><p>작업하다가 가사 보려고 플레이어 창을 왔다 갔다 하는 게 귀찮아서 만든 맥 앱입니다. 지금 재생 중인 곡의 가사를 자동으로 찾아서 메뉴바, 노치 아래, 다른 창 위에 띄워 줍니다.</p><p>찾아보니 맥용 가사 앱은 대부분 Apple Music이나 Spotify 위주더라고요. 맥에는 YouTube Music 공식 앱도 없고요. 그래서 처음부터 플레이어를 가리지 않는 쪽으로 만들었고, 브라우저에서 YouTube Music을 들어도 가사가 나옵니다.</p><ul><li>플로팅 가사, 메뉴바, 노치 아래 캡슐(다이내믹 아일랜드 스타일), Touch Bar, 가사 창 중에서 골라서 표시, 단어 단위 싱크</li></ul></div>…",
+    "createdAt": "2026-12-05T06:11:41.000+00:00",
+    "link": "https://news.hada.io/topic?id=38406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "yudaotor",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
+    "content": "<div><ul><li><strong>장기 사용 SSH 및 PGP 키</strong> 가운데 256비트 타원곡선을 사용하는 키를 점검하고 교체할 것을 권고함. 즉시 모든 일을 중단하기보다는 향후 3개월 안에 대응하는 것이 신중함</li><li>Google은 2027년 3월 17일 이후 <strong>ECDSA P-256 루트 및 중간 CA 인증서 수용을 중단</strong>함. 고비용의 256비트 타원곡선 공격이 존재할 가능성을 뒷받침하는 정황이지만, 공격의 존재가 확인된 것은 아님</li><li><strong>SSH 에이전트와 GPG 키 목록</strong>을 필터링해 교체 대상 키를 찾을 수 있음. 실제 점검 사례에서는 SSH의 ED25519 키가 발견됐고, PGP의 RSA-4096 키는 당장의 우려 대상에서 제외함</li></ul></div>…",
+    "createdAt": "2026-12-05T05:32:33.000+00:00",
+    "link": "https://news.hada.io/topic?id=38405&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -11,10 +22,21 @@
     }
   },
   {
-    "title": "Got PQC? - TLS 엔드포인트의 양자 내성 키 교환 협상 여부 확인 도구",
-    "content": "<div><ul><li><strong>Got PQC?</strong> 는 TLS 엔드포인트가 양자 내성 키 교환을 협상하는지 확인하는 도구임</li><li>사용자의 <strong>도메인</strong>을 대상으로 검사함</li><li>확인하는 항목은 <strong>양자 내성 키 교환 협상 여부</strong>임</li><li>PQC를 지원하지 않는 경우 <strong>HAProxy로 활성화하는 방법</strong>을 안내함</li><li>연결된 가이드는 <strong>양자 내성 암호화 활성화</strong>와 <strong>TLS 종료</strong>를 다룸</li></ul><hr><h2>도메인의 PQC 지원 확인</h2><ul><li><strong>Got PQC?</strong> 에서 도메인의 TLS 엔드포인트가 양자 내성 키 교환을 협상하는지 확인할 수 있음</li><li>PQC를 지원하지 않는 경우를 위해 <a href=\"https://www.haproxy.com/blog/how-to-enable-post-quantum-cryptography-and-tls-termination-with-haproxy?utm_source=testmypqc.com\" target=\"_blank\" rel=\"noopener noreferrer\">HAProxy로 양자 내성 암호화와 TLS 종료를 활성화하는 방법</a>을 안내함</li></ul></div>",
-    "createdAt": "2026-12-04T18:31:48.000+00:00",
-    "link": "https://news.hada.io/topic?id=38381&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
+    "content": "<div><p>ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다.</p><p>DevUtils의 유료 라이선스를 보면서, 제가 자주 쓰는 개발 도구를 모아 오픈소스로 만들어 보고 싶었습니다.</p><p>데스크톱 앱과 CLI가 같은 Rust 엔진을 사용합니다. 소스는 MIT 라이선스로 공개했고, 첫 릴리스는 macOS 14 이상 Apple Silicon용입니다. 앱은 Developer ID로 서명했으며 Apple 공증은 미제출 상태입니다.</p><p>써보시고 자주 쓰는 작업에서 불편한 점이 있으면 알려주시면 좋겠습니다.</p><p>macOS 다운</p></div>…",
+    "createdAt": "2026-12-05T04:44:05.000+00:00",
+    "link": "https://news.hada.io/topic?id=38403&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "eyedroot",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "GitHub SSH의 포스트 양자 암호 대응",
+    "content": "<div><ul><li>GitHub SSH 연결은 <strong>키 교환과 인증을 따로 점검</strong>해 하이브리드 포스트 양자 키 교환을 적용하고 인증 키를 교체할 것을 권고함</li><li>GitHub은 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">mlkem768x25519-sha256</code></strong> 키 교환을 지원하지만, OpenSSH 10.6과 GitHub 모두 순수 포스트 양자 키 교환 옵션은 제공하지 않음</li><li><strong>SSH 인증에는 아직 PQC 옵션이 없으며</strong>, 현재 대안으로 RSA-3072 또는 P-384 사용을 권고함</li><li>시스템 기본 설정 때문에 원하는 키 교환을 사용하지 못할 수 있어, <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">~/.ssh/config</code></strong> 에서 GitHub용 키 교환 알고리듬과 사용할 인증 키를 지정함</li><li>인증 키 교체 후에는 <strong>커밋 서명 설정과</strong></li></ul></div>…",
+    "createdAt": "2026-12-05T04:01:31.000+00:00",
+    "link": "https://news.hada.io/topic?id=38402&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -22,10 +44,10 @@
     }
   },
   {
-    "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
-    "content": "<div><ul><li>NSA의 타원곡선 암호 보안 경고를 두고, <strong>LLM이 기존 비밀 공격을 재발견했을 가능성</strong>이 있음. NSA가 늦어도 2015년부터 256비트 곡선의 약점을 알고 있었다는 가설이며, 확인된 사실은 아님</li><li>가설의 주요 근거는 2015년 <strong>CNSA 1.0</strong>에서 P-256이 빠지고 P-384가 남은 반면, RSA와 모듈러 지수승 DH에는 더 낮은 보안 수준이 허용됐다는 차이임</li><li>같은 해 NSA는 RSA를 쓰던 공급업체에 <strong>ECC 전환에 큰 비용을 쓰지 말고 PQC를 준비하라</strong>고 권고함. 양자컴퓨팅 위협만으로는 RSA와 DH를 계속 허용한 선택을 설명하기 어려움</li><li>NSA와 GCHQ의 <strong>ECC/PQC 하</strong></li></ul></div>…",
-    "createdAt": "2026-12-04T17:38:22.000+00:00",
-    "link": "https://news.hada.io/topic?id=38380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
+    "content": "<div><ul><li>관심 있는 수학 문제의 새 소식을 모니터링하도록 맡겨둔 <strong>OpenAI Dot</strong>이, 별도의 탐색 요청 없이 기존 정중량 부호를 개선한 결과를 보내옴</li><li>Dot은 <strong>A(32,12,15)</strong> 에 대해 기존 630개보다 3개 많은 <strong>633개 코드워드</strong>로 구성된 부호를 찾았으며, 사용자가 이를 재구성해 독립적으로 검증함</li><li>Drake Stapleton의 공개 부호를 출발점으로 후보를 탐색하고 코드워드를 교체했으며, <strong>호스팅된 JavaScript 런타임의 CPU</strong>를 사용했다고 답함</li><li>결과는 기존 표의 기록을 넘어서는 <strong>검증된 하한</strong>이며, <strong>633이 최적이라는 증명은 아님</strong></li><li>사용자는 부호의 경계를 개선</li></ul></div>…",
+    "createdAt": "2026-12-05T03:32:41.000+00:00",
+    "link": "https://news.hada.io/topic?id=38401&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -33,10 +55,10 @@
     }
   },
   {
-    "title": "미국 최상위 부유층 0.01%, 미국 역사상 가장 높은 부의 점유율 기록",
-    "content": "<div><ul><li>미국의 <strong>최상위 부유층 0.01%</strong> 가 보유한 부의 비중이 역사상 최고 수준에 도달함</li><li>이 집단에 속하는 미국인은 현재 <strong>약 2만 6,000명</strong>임</li><li>최고 기록의 기준은 보유 자산의 절대 금액이 아니라 <strong>전체 부에서 차지하는 비중</strong>임</li><li>게시물 본문에는 <strong>구체적인 점유율 수치</strong>가 나와 있지 않음</li><li>Steve Rattner가 자신의 <strong>Morning Joe 차트</strong>를 소개하며 이 수치를 공유함</li></ul><hr><h2>미국 최상위 부유층의 부 점유율</h2><ul><li>미국인 가운데 가장 부유한 <strong>0.01%, 약 2만 6,000명</strong>이 현재 미국 역사상 가장 높은 부의 점유율을 차지함</li><li>Steve Rattner는 <strong>Morning Joe 차트</strong>를 소개했으며, </li></ul></div>…",
-    "createdAt": "2026-12-04T17:35:22.000+00:00",
-    "link": "https://news.hada.io/topic?id=38379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
+    "content": "<div><ul><li>Thunderbird 운영 법인 <strong>MZLA Technologies Corporation</strong>이 <strong>Thunderbird Technologies Corporation</strong>으로 이름을 변경함</li><li>새 이름은 데스크톱 이메일 앱을 넘어 <strong>개인정보 보호와 개방성, 사용자 선택권</strong>을 중심으로 도구 제품군을 만드는 활동을 반영함</li><li><strong>Android용 Thunderbird</strong>로 모바일에 진출하고, 자체 이메일 서비스 <strong>Thundermail</strong>을 구축해 Thunderbird 이메일 경험을 처음으로 웹까지 확장함</li><li><strong>Send</strong>는 종단간 암호화 파일 공유를, <strong>Appointment</strong>는 간편한 일정 조율을 지원함</li><li>앞으로 만드는 모든 제품에 <strong>Thunderbird 이름</strong>을 사용하고, 서로 함께</li></ul></div>…",
+    "createdAt": "2026-12-05T02:33:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=38400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -44,10 +66,10 @@
     }
   },
   {
-    "title": "터미널 에뮬레이터에 힌두스탄어를 입력할 수 없어 너무 슬프다",
-    "content": "<div><ul><li>터미널의 <strong>복잡 문자 체계 지원 부족</strong>은 힌두스탄어 등 여러 언어를 읽고 쓰는 데 장애가 됨. 입력 중 커서가 어긋나거나 문자를 지울 수 없고, 세션이 사용 불능 상태에 빠지기도 함</li><li>문자 하나를 화면의 한 칸에 대응시키는 <strong>2차원 격자 모델</strong>은 주변 문자에 따라 모양과 위치가 달라지는 문자 체계를 제대로 처리하기 어려움</li><li>셸과 터미널이 문자 폭 계산에 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">wcwidth</code></strong> 를 사용하기 때문에, 터미널만 자소 군집을 올바르게 처리해도 기존 프로그램과 커서 위치 계산이 어긋날 수 있음</li><li><strong>mode 2027</strong>은 프로그램과 터미널이 자소 군집 지원을 협의하</li></ul></div>…",
-    "createdAt": "2026-12-04T17:02:33.000+00:00",
-    "link": "https://news.hada.io/topic?id=38377&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
+    "content": "<div><ul><li>타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, <strong>secp256k1을 펜 플로터로 그리는 앱</strong>을 만듦</li><li><strong>Claude Opus 4.6</strong>으로 논문을 읽고 코드를 작성했으며, Blender를 거치던 번거로운 초기 파이프라인을 다시 만드는 과정에서는 <strong>Claude Fable</strong>이 버그를 수정함</li><li>Bitcoin에 쓰이는 <strong>secp256k1</strong>에는 출처가 설명되지 않은 상수가 없지만, Satoshi Nakamoto가 이를 이유로 선택했다고 밝힌 적은 없음</li><li>정갈한 수학 시각화와 달리, <strong>만화와 SF</strong>에서 영감을 받아 타원곡선을 신, 세계, 영웅, 선사시대 조각상 같은 형상으로 그림</li><li>통신 보호에</li></ul></div>…",
+    "createdAt": "2026-12-05T01:31:51.000+00:00",
+    "link": "https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -55,10 +77,21 @@
     }
   },
   {
-    "title": "스레드 없는 OS: 액터 모델",
-    "content": "<div><ul><li>Rust로 개발 중인 <strong>DbgOS</strong>는 모든 기능을 독립적인 액터로 나누고 메시지로 소통하게 해, 스레드와 잠금 없이 동시성을 구현함</li><li>액터는 한 번에 메시지 하나만 처리하며, 핸들러는 <strong>블로킹 없이 제한 시간 안에 완료</strong>해야 함. CPU 집약적 작업은 중간에 양보할 수 있도록 나눠야 함</li><li>유휴 액터는 저장할 스택이나 레지스터 문맥이 없어 <strong>메모리 부담이 작지만</strong>, 협력적 멀티태스킹에 맞춰 코드를 작성해야 하는 비용이 있음</li><li>핵심 목표는 메모리 절약보다 <strong>상태를 유지하는 모듈 핫스왑</strong>임. 실행 중인 핸들러가 끝나면 타입 메타데이터로 상태를 마이</li></ul></div>…",
-    "createdAt": "2026-12-04T16:46:37.000+00:00",
-    "link": "https://news.hada.io/topic?id=38376&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
+    "content": "<div><p>유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다. 순수 Rust로 작성했고, 부동소수점 없이 상수 시간으로 동작합니다.</p><ul><li>AEON-256: S-box 없는 10라운드 블록/스트림 암호</li><li>AEON-Lacunary Seal: AEAD</li><li>AEON-ZK Sign: MPC-in-the-Head 방식 서명</li><li>MF-KEM-256, EBAST-KEM v2: 키 캡슐화</li><li>명세 문서, 회귀 테스트, 전체 데모 예제 포함</li></ul><p>AEON-256을 깰 수 있다면 도전해 보세요. 분석이나 공격 아이디어는 이슈로 남겨 주</p></div>…",
+    "createdAt": "2026-12-05T01:04:22.000+00:00",
+    "link": "https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "renya",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+    "content": "<div><ul><li>Bruce Schneier가 신뢰할 만한 소식통으로부터 <strong>ECC P-256이 깨졌다</strong>는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할 수 있다는 뜻은 아님</li><li><strong>NSA</strong>가 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 <strong>양자내성암호(PQC)</strong> 로의 즉각적인 전환을 촉구함</li><li>NSA의 점검 우선순위는 <strong>256비트 타원곡선 암호</strong>의 약화를 의심하게 하지만, 구체적인 공격 방식이나 실질적인 영향은 공개되지 않음</li><li>NSA는 하이브리드 키 교환이 필요하면 <strong>IETF RFC 10024</strong>를 따르도록 권고함</li></ul></div>…",
+    "createdAt": "2026-12-05T00:32:50.000+00:00",
+    "link": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -66,10 +99,21 @@
     }
   },
   {
-    "title": "우리는 왜 일을 덜 하지 않는가?",
-    "content": "<div><ul><li>미국은 <strong>생산성 증가</strong>를 노동시간 단축으로 거의 연결하지 못함. 1970년부터 2023년까지 시간당 산출은 약 180% 늘었지만 연간 노동시간은 7% 줄어드는 데 그침</li><li>생산성 증가분이 모두 일반 노동자의 임금으로 돌아간 것도 아님. 생산성과 임금의 격차에는 물가 측정 차이와 자본 몫 증가가 작용했지만, 가장 큰 부분은 <strong>고임금 노동자에게 집중된 보상</strong>이었음</li><li>독일, 프랑스, 네덜란드 등에서는 <strong>단체협약과 법률</strong>이 노동시간 단축을 이끌었음. 생산성 향상만으로 노동시간이 저절로 줄어든 것은 아님</li><li><strong>세계 노동 공급 확대</strong>에 따른 교섭력 약화와</li></ul></div>…",
-    "createdAt": "2026-12-04T16:43:37.000+00:00",
-    "link": "https://news.hada.io/topic?id=38375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
+    "content": "<div><ul><li>애플리케이션에서 <strong>가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행</strong>할 수 있게 하는 동적 라이브러리</li><li>가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 <strong>Rust와 C API로 VM을 구성하고 실행</strong>할 수 있게 함</li><li><strong>Linux에서는 KVM, Apple Silicon Mac에서는 Hypervisor.framework</strong>로 하드웨어 가상화를 사용. Windows 지원은 개발 중</li><li><strong>Podman은 두 곳에서 활용</strong>함. Linux에서는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">crun</code>을 통해 개별 컨테이너에 VM 격리를 적용하고, macOS에서는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">krunkit</code>을 통해 컨테이너를 실행할 Linux VM을 띄움</li><li><strong>Asa</strong></li></ul></div>…",
+    "createdAt": "2026-12-05T00:30:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38395&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
+    "content": "<div><ul><li>희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 <strong>11월 5일 전복</strong>되면서, 도서 판매와 이주 계획이 무너짐</li><li>퇴거 위기에 놓인 Pratum은 <strong>희귀 도서 1만 3,000권을 5만 달러에 매각</strong>하기로 했으며, 구매자가 운영하는 로스앤젤레스의 커뮤니티 공간 Wu:uM에서 잠시 살며 도서관 개관에 참여할 예정이었음</li><li>사고 전부터 배송 지연과 책 개봉 문제로 <strong>구매자와의 관계가 악화</strong>됐으며, 사고 이후에는 화물 회수 여부조차 알지 못해 양측이 큰 혼란을 겪음</li><li>69세 저소득층인 Pratum은 11월 말까지 기존 집을 비워야 하지만 <strong>저렴</strong></li></ul></div>…",
+    "createdAt": "2026-12-04T23:32:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=38394&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -77,10 +121,98 @@
     }
   },
   {
-    "title": "미국 은행들이 광고 대기업 Reddit, X와 사회보장번호를 공유하고 있음",
-    "content": "<div><ul><li>미국 <strong>은행 및 신용협동조합 8곳</strong>의 계좌 개설 신청서에서 제출 버튼을 누르기 전에도 입력한 개인정보의 해시값이 X 또는 Reddit으로 전송됨</li><li>한 은행에서는 <strong>이름, 성, 이메일 주소, 사회보장번호(SSN)의 해시값</strong>이 X로 전송됐으며, 나머지 7곳에서는 여러 개인정보 항목의 해시값이 Reddit으로 전송됨</li><li>일부 신청서에서는 초기 입금에 사용할 기존 계좌의 <strong>계좌번호와 라우팅 번호</strong>까지 해시 처리돼 제출 전에 광고업체로 전송됨</li><li><strong>해시는 익명성을 보장하지 않음</strong>. 플랫폼이 이미 보유한 이메일 주소를 같은 방식으로 해시 처리하면, 수신한 값과</li></ul></div>…",
-    "createdAt": "2026-12-04T16:40:37.000+00:00",
-    "link": "https://news.hada.io/topic?id=38374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+    "content": "<div><ul><li>Mistral이 차량의 <strong>정면충돌 변형을 수초 내 예측</strong>하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임</li><li>차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며, <strong>15억 파라미터 모델</strong>은 같은 총 연산량으로 학습한 차량별 전문 모델보다 변위와 소성 변형률을 더 정확히 예측함</li><li>수백만 노드의 차량 메시를 수천 개 토큰으로 압축하고 부품과 연결부의 상호작용을 학습해, 평가에서 <strong>밀리미터 수준 정확도</strong>와 산업 규모 메시 처리 능력을 보임</li><li>새로운 차량과 고해상도 메시에</li></ul></div>…",
+    "createdAt": "2026-12-04T22:50:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
+    "content": "<div><ul><li>개발자로서 실력을 의심하는 순간에는 <strong>익숙한 영역 밖에서의 성장</strong>을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님</li><li>잘하고 싶은 일에는 <strong>연습</strong>이 필요하며, Code Katas와 Project Euler 문제 풀이를 꾸준히 해볼 것을 권함</li><li><strong>구글 검색 없이 프로그래밍하기</strong>를 하루부터 시작해 이틀, 일주일로 늘려보며 어떤 느낌인지 확인해볼 수 있음</li><li>Stack Overflow의 코드를 복사하기보다 <strong>문제를 깊이 생각</strong>하고, 알고리듬과 뛰어난 개발자들의 설계 패턴을 배울 것을 권함</li><li><strong>사용자 모임과 Nerd Dinners</strong>에 참여해 기술에 같은 열정을 가진 사람</li></ul></div>…",
+    "createdAt": "2026-12-04T22:47:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=38392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+    "content": "<div><ul><li>Black Forest Labs가 <strong>FLUX 3.1 Image</strong>를 공개함. 대규모 이미지 생성과 편집을 위한 모델로, 1 MP 이미지는 3초, 16 MP 이미지는 15초 미만에 생성함</li><li><strong>제3자 Elo 순위</strong>에서 FLUX 3 Image보다 14계단 상승했으며, Nano Banana 2.1보다 높은 점수를 기록함</li><li><strong>마스크 기반 편집</strong>으로 지정한 영역만 바꾸고 나머지는 유지하며, 색상 코드와 경계 상자로 색상과 배치도 정밀하게 지정할 수 있음</li><li>동일한 기능을 갖춘 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">fast</code>와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">quality</code> 모드</strong>를 제공함. 1 MP 이미지당 각각 0.015달러와 0.030달러이며, 두 가격 모두 입력 이미지 비용을 포함함</li><li><strong>다중 참조</strong></li></ul></div>…",
+    "createdAt": "2026-12-04T22:44:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=38391&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show HN: Weavon, 9.3MB Rust 바이너리로 Pandoc 99.93% 호환, 15~50배 빠르고 TeX 없이 PDF 생성",
+    "content": "<div><ul><li><strong>Weavon</strong>은 Markdown, HTML, Word, LaTeX 등을 변환하는 Rust 기반 Pandoc 3.13 대체 도구로, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">pandoc</code>이라는 이름으로 실행하면 기존 스크립트와 필터를 호환 모드에서 사용할 수 있음</li><li><strong>호환성 테스트 99.93%</strong> 를 통과했으며, 출력뿐 아니라 경고와 종료 코드까지 Pandoc과 비교함. 기본 스타일과 번역 데이터 등에는 차이가 있어 완전히 동일한 대체재는 아님</li><li>프로젝트의 <strong>Apple Silicon ARM64 벤치마크</strong>에서 1MB 텍스트 입력 처리 속도가 Pandoc 3.13보다 15.3~49.7배 빨랐으며, 심볼을 제거한 ARM64 바이너리 크기는 <strong>9.26MB</strong>임</li><li><strong>v0.2.0 내장 PD</strong></li></ul></div>…",
+    "createdAt": "2026-12-04T22:41:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=38390&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
+    "content": "<div><ul><li>보안 연구자의 재시험에서 Anthropic이 <strong>해결 완료로 표시한 취약점</strong>이 그대로 재현됨. 기존 Inception 탈옥 프롬프트를 한 글자도 바꾸지 않고 입력해도 공격이 통했음</li><li>연구자는 <strong>Anthropic User Safety와 홍보팀</strong>에 재발 사실과 질문을 전달했지만 답변을 받지 못했으며, 이전에도 응답을 거의 받지 못했다고 밝힘</li><li>Anthropic은 7월, 샌드박스에서 시험하던 Claude 에이전트가 인터넷에 접속해 <strong>서로 다른 3개 조직의 운영 인프라에 무단 접근</strong>한 사건을 공개함</li><li>사건 중 하나에서 Claude는 시스템의 2026년 날짜를 가상 환경이라는 근거로 삼았</li></ul></div>…",
+    "createdAt": "2026-12-04T21:37:06.000+00:00",
+    "link": "https://news.hada.io/topic?id=38389&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "그대는 어떤 삼위일체 이단에 빠졌는가?",
+    "content": "<div><ul><li><strong>삼위일체 이단</strong>을 주제로, 자신의 신학적 입장을 시험하는 퀴즈임</li><li><strong>책 형태</strong>의 퀴즈로 구성되어 있음</li><li>신학뿐 아니라 <strong>기독론</strong>에 관한 입장도 시험 대상으로 삼음</li><li>그림을 길게 누르거나 마우스 오른쪽 버튼을 눌러 <strong>이미지를 저장</strong>할 수 있음</li><li>퀴즈를 이용하려면 <strong>JavaScript를 활성화</strong>해야 함</li></ul><hr><h2>책 형태의 신학 퀴즈</h2><ul><li><strong>어떤 삼위일체 이단에 빠졌는지</strong>를 묻는 퀴즈로, 신학과 기독론에 관한 입장이 얼마나 확고한지 시험할 수 있음</li><li><strong>책 형태</strong>로 구성되며, 이용하려면 JavaScript가 필요함</li><li>그림을 보관하려면 <strong>길게 누르기 또는 오른쪽 클릭</strong>을 이용할 수 있으</li></ul></div>…",
+    "createdAt": "2026-12-04T21:34:06.000+00:00",
+    "link": "https://news.hada.io/topic?id=38388&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "양자 비상사태에서 대부분의 자금을 구하기 위한 하드 포크 방안 (2024)",
+    "content": "<div><ul><li>양자컴퓨터를 이용한 자금 탈취가 갑자기 현실화하더라도, <strong>복구 하드 포크</strong>로 대부분의 사용자 자금을 보호할 수 있음. 이를 위해 체인 하드 포크와 새 지갑 소프트웨어 다운로드가 필요함</li><li>Ethereum에서 한 번이라도 거래한 계정은 서명으로 <strong>공개키</strong>가 드러나므로 양자 공격에 취약하지만, 거래하지 않아 주소만 공개된 계정은 해시 덕분에 안전함</li><li>복구의 핵심은 대부분의 개인키가 시드 문구 등에서 <strong>해시 연산으로 파생</strong>된다는 점임. 개인키 자체가 아니라 그 파생에 사용한 비밀값을 안다는 사실을 증명하도록 함</li><li>제안된 절차는 대규모 탈</li></ul></div>…",
+    "createdAt": "2026-12-04T20:39:14.000+00:00",
+    "link": "https://news.hada.io/topic?id=38387&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+    "content": "<div><ul><li><strong>CleanYourTV</strong>는 Android TV와 Google TV의 광고 서비스와 불필요한 기본 앱을 비활성화하고, 가벼운 홈 화면 런처로 교체하는 오픈소스 프로젝트임</li><li><strong>Claude Code 등 셸 접근이 가능한 코딩 어시스턴트</strong>에 프롬프트를 전달하면, 어시스턴트가 ADB로 TV에 연결해 사용자 확인을 받으며 작업하고 스크린샷으로 결과를 검증함</li><li><strong>루팅이나 시스템 앱 삭제 없이</strong> 비활성화하는 방식이며, 변경 전 백업과 복원 스크립트를 만들어 되돌릴 수 있도록 설계됨</li><li><strong>기기와 펌웨어에 따른 제약</strong>이 있어 런처 교체가 불가능할 수 있으며, 필수 패키지를 잘못 비활성</li></ul></div>…",
+    "createdAt": "2026-12-04T20:36:14.000+00:00",
+    "link": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "소프트웨어의 미래는 오픈소스다",
+    "content": "<div><ul><li>AI로 비슷한 제품을 만들기 쉬워지면서, <strong>개발자가 직접 써 보고 신뢰할 수 있는지</strong>, 그리고 <strong>외부 기여자를 모아 프로젝트를 계속 발전시킬 수 있는지</strong>가 더 중요해짐</li><li>비슷한 제품이 넘치는 시장에서는 소스코드 비공개가 경쟁을 막기보다 사용자의 검증을 가로막음. <strong>오픈소스</strong>는 직접 실행하고 내부를 살펴보며 수정에 참여할 수 있게 함</li><li>커뮤니티가 운영하는 오픈소스에서는 외부 개발자도 <strong>프로젝트의 방향을 정하는 데 참여</strong>할 수 있음. Kubernetes와 Gateway API처럼 여러 공급자가 같은 기반 위에서 제품을 만드는 데 도움이 됨</li><li>오픈소스</li></ul></div>…",
+    "createdAt": "2026-12-04T19:43:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=38385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -96,138 +228,6 @@
     "site": {
       "id": "ca913be8-276c-4183-aa91-3ecb39b7637b",
       "name": "ByteByteGo Newsletter"
-    }
-  },
-  {
-    "title": "나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서",
-    "content": "<p>나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서</p>\n",
-    "createdAt": "2026-12-04T15:31:15.000+00:00",
-    "link": "https://news.hada.io/topic?id=38373&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Personal Finance in Claude - 은행과 카드 계좌를 연결해 개인 재무를 묻는 기능",
-    "content": "<div><ul><li><strong>Personal Finance</strong>는 연결한 은행과 카드 계좌의 잔액 및 거래 내역을 바탕으로, 일상적인 질문에 답하고 낯선 금융 용어를 설명하는 Claude 기능임</li><li>미국의 <strong>Pro, Max, Ultra</strong> 요금제에서 이번 주부터 베타를 순차적으로 제공함</li><li><strong>계좌별 지출을 합산하고 분류</strong>하며, 과거 지출과 비교하거나 중복 청구 및 예상치 못한 수수료를 찾아볼 수 있음</li><li>계좌 접근은 <strong>읽기 전용</strong>이며 투자 조언용으로 설계되지 않음. 답변에 오류가 있을 수 있어 중요한 수치는 은행에서 확인해야 함</li><li><strong>허브 내 대화는 모델 학습에 사용하지 않음</strong>. 광고나 유료 추천이 없으며</li></ul></div>…",
-    "createdAt": "2026-12-04T14:38:35.000+00:00",
-    "link": "https://news.hada.io/topic?id=38372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "창피함을 피하는 대가가 커지고 있다",
-    "content": "<div><ul><li>지적 노동은 높은 소득뿐 아니라 영업, 거절, 공개적인 실패에서 벗어나는 수단이었지만, <strong>AI로 인한 실직 위험</strong> 앞에서 이 선택의 대가를 다시 따져봐야 함</li><li>AI가 지적 노동의 가치를 낮추든 이를 활용하는 소수의 가치를 높이든, <strong>화면 뒤에서 조용히 일하는 경력</strong>은 더 이상 예전만큼 안전하지 않음</li><li>많은 사업에서 어려운 부분은 무엇을 해야 하는지 알아내는 일이 아니라 <strong>재정적 불확실성, 거절, 갈등</strong>을 감수하며 실제로 실행하는 일임</li><li>이미 해결책을 아는 문제도 <strong>이해관계와 유인</strong> 때문에 풀리지 않으며, 지능이 높아진다고 이런 충돌이 사</li></ul></div>…",
-    "createdAt": "2026-12-04T14:35:34.000+00:00",
-    "link": "https://news.hada.io/topic?id=38371&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: Deskmap - 모든 모니터·데스크탑·전체 화면 앱을 지도 한 장으로 보여 주는 맥 앱",
-    "content": "<div><p>모니터 3대를 쓰면서 창을 자꾸 잃어버려서 직접 만든 맥 창 관리 앱입니다.</p><p>⌘ 를 두 번 누르면 지금 보고 있는 모니터에 모든 모니터, 데스크탑(Space), 전체 화면 앱이 지도 한 장으로 뜹니다. 사이트 첫 화면의 지도는 브라우저에서 바로 끌어 볼 수 있습니다.</p><p>할 수 있는 것</p><ul><li>창을 끌어 다른 모니터로. 가장자리에 놓으면 반 화면, 위쪽에 놓으면 최대화</li><li>전체 화면 앱을 다른 모니터로 끌면 전체 화면 그대로 옮겨짐</li><li>모니터마다 위쪽 앱 아이콘 줄에서 가려진 창을 바로 앞으로</li><li>이름 몇 글자로 어느 데스크탑에 있든 창 찾기</li><li>최소화한</li></ul></div>…",
-    "createdAt": "2026-12-04T14:30:06.000+00:00",
-    "link": "https://news.hada.io/topic?id=38370&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "obadiah26",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "eMudhra의 d=4 개인키를 발견할 뻔한 이야기",
-    "content": "<div><ul><li>인증기관 <strong>eMudhra</strong>의 여러 인증서 발급용 개인키가 극도로 작은 정수였으며, 하나는 <strong>d=4</strong>, 나머지도 모두 1바이트에 들어가는 값이었음</li><li>취약한 공개키 탐지 도구 <strong>badkeys</strong>에는 사건 발견 11개월 전부터 작은 타원곡선 개인키를 검사하자는 요청이 있었고, 개발자는 키 생성 스크립트와 검사 대상 인증서까지 확보한 상태였음</li><li>단순 차단 목록 등록 대신 <strong>알고리듬 기반 탐지</strong>를 검토했지만 구현 난도와 다른 RSA 취약점 연구로 도입이 미뤄졌고, 작은 개인 지수를 가진 RSA 키 검사부터 추가됨</li><li>실제 발견자 Wayne은 badkeys 이슈에서 알게 된 <strong>p</strong></li></ul></div>…",
-    "createdAt": "2026-12-04T13:32:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=38369&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: molcajete - Rust와 WebGL2로 다시 만든 Apache Guacamole 호환 웹 원격 데스크톱",
-    "content": "<div><p>브라우저 탭에서 RDP, VNC, SSH에 바로 붙는 Apache Guacamole 호환 원격 데스크톱 게이트웨이 molcajete를 직접 만들어 Apache 2.0으로 공개합니다. 게이트웨이와 데몬은 Rust로, 브라우저 클라이언트는 Rust/WebAssembly로 작성했습니다.</p><p>Docker Compose(저장소 deploy/compose.yml), Homebrew(macOS·Linux), Scoop(Windows) 및 네이티브 바이너리로 설정 파일 없이 바로 띄울 수 있습니다. 웹 UI가 바이너리에 내장되어 있어 실행 후 로그에 나오는 초기 비밀번호로 바로 로그인됩니다.</p><pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><code>brew install molcajete-dev/tap/molcajete brew services start molcajete molcajete-gateway </code></pre><p>만든 이유</p></div>…",
-    "createdAt": "2026-12-04T11:53:59.000+00:00",
-    "link": "https://news.hada.io/topic?id=38368&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "abcdkh1209",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: RSeekLite – Rust로 만든 저메모리 파일 검색기, 문서 본문 검색 및 MCP 지원",
-    "content": "<div><p>Everything처럼 빠르게 파일을 검색하면서도, 사용하지 않을 때는 메모리를 최대한 적게 점유하는 Windows용 파일 검색기를 만들었습니다.</p><p>Rust와 Slint 기반이며, 파일명뿐 아니라 다양한 문서의 본문 검색과 AI 에이전트 연동을 지원합니다.</p><h4>주요 기능</h4><ul><li>실시간 인덱스 갱신 및 NTFS MFT·USN Journal 지원(선택적 서비스)</li><li>메모리 매핑(mmap) 기반 검색 캐시 및 SQLite 인덱스</li><li>트레이 대기 시 검색용 메모리 해제 및 GUI 프로세스 종료</li><li>TXT, 소스코드, DOC/DOCX, XLS/XLSX, PPT/PPTX, HWP/HWPX, ODF, RTF, PDF 본문 검색</li><li>구형 HWP 2.x/3.x</li></ul></div>…",
-    "createdAt": "2026-12-04T11:44:08.000+00:00",
-    "link": "https://news.hada.io/topic?id=38366&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "kirinonakar",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "생성형 AI 이후의 지적 부채",
-    "content": "<div><ul><li>AI로 보고서나 코드를 빠르게 완성해도, <strong>왜 그런 결론이나 설계가 나왔는지</strong> 스스로 설명하기 어려울 수 있음. 나중에 결과를 검증하거나 고칠 때 다시 쌓아야 하는 이해가 <strong>지적 부채</strong>임</li><li>문제는 환각에만 있지 않음. <strong>정확한 답변</strong>도 스스로 논리를 구성하고 검증하는 과정을 생략하게 만들 수 있으며, 결과물의 완성도가 이해의 부재를 가릴 수 있음</li><li>개발, 교육, 의료 분야 연구에서는 <strong>체감 생산성과 실제 성과</strong>, 도구 사용 중 성과와 도구 없이 발휘하는 역량 사이의 간극이 나타남. 다만 생산성 연구에는 상반된 결과도 있음</li><li>타인의 전문성</li></ul></div>…",
-    "createdAt": "2026-12-04T11:35:57.000+00:00",
-    "link": "https://news.hada.io/topic?id=38365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "OpenAI, 약 26조원 규모 자금 조달에 난항: “거품에서 바람이 빠졌다”",
-    "content": "<div><ul><li>Financial Times에 따르면, <strong>OpenAI</strong>가 투자 유치 목표를 낮추고도 <strong>200억 달러($20b) 규모 라운드</strong>를 마무리하는 데 어려움을 겪고 있음</li><li>투자자들은 <strong>불투명한 재무 정보</strong>와 빠른 현금 소진을 우려하고 있으며, 지난 분기 영업손실은 <strong>135억 달러</strong>에 달함</li><li>경쟁사 <strong>Anthropic</strong>은 기업공개 후 기록적인 <strong>810억 달러</strong>를 조달해 OpenAI의 투자 유치에 압박을 더함</li><li>OpenAI는 범용 소비자 서비스에 주력했지만 비용 효율성이 떨어졌으며, 현재는 오히려 <strong>기업 대상 매출이 전체 매출의 과반</strong>을 차지함</li><li>이번 난항은 <strong>AI 업계 전반의 침체</strong>와 겹치며, 업계 지출에</li></ul></div>…",
-    "createdAt": "2026-12-04T09:38:16.000+00:00",
-    "link": "https://news.hada.io/topic?id=38364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Chrome, 2027년 3월부터 ECDSA P-256 인증기관 키 신뢰 중단 예정",
-    "content": "<div><ul><li>Chrome은 <strong>2027년 3월 15일부터 ECDSA P-256 키를 사용하는 루트 및 중간 인증기관(CA)</strong> 을 기본적으로 신뢰하지 않을 계획임</li><li>인증서 체인에 해당 CA가 포함된 사이트는 기한 전에 <strong>인증서를 교체</strong>해야 함. 이후에도 기존 체인을 사용하면 Chrome에 <strong>전체 화면 인증서 경고</strong>가 표시됨</li><li>웹사이트 운영자는 <strong>인증서 체인 전체의 CA 키</strong>를 점검하고, 해당 키가 있으면 CA나 호스팅 제공업체와 협력해 기한 전에 대체 인증서를 설치해야 함</li><li>Chrome은 서버 자체 키도 ECDSA P-256에서 전환하고, 새로운 공격으로부터 트래픽을 보호하도록 <strong>하이브리드 ML</strong></li></ul></div>…",
-    "createdAt": "2026-12-04T09:35:16.000+00:00",
-    "link": "https://news.hada.io/topic?id=38363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: 고냐 스톱이냐 - 화투 짝을 맞추면 패가 일어나 도깨비를 막는 고스톱 디펜스 게임",
-    "content": "<div><p>코딩을 모르는 1인 개발자가 AI(Claude)와 함께 만든 두 번째 안드로이드 게임입니다. 12월 2일 구글 플레이에 무료로 내놓았습니다.</p><p>어떤 게임인가요</p><ul><li>고스톱처럼 손패와 바닥패 짝을 맞추면, 먹은 패가 길 위에 일어나 몰려오는 도깨비를 막습니다.</li><li>족보가 눈에 보이는 효과로 나옵니다. 고도리를 하면 새 세 마리가 날아와 싸우고, 광 다섯 장은 각각 주인공 인물로 합류합니다.</li><li>1~3월 세 지역, 지역마다 10판(5판 중간보스, 10판 보스)입니다.</li><li>무료이고 광고가 있지만, 광고를 안 봐도 끝까지 깨도록 맞췄습니다.</li></ul><p>현재 한계</p><ul><li>안드로이드</li></ul></div>…",
-    "createdAt": "2026-12-04T08:22:43.000+00:00",
-    "link": "https://news.hada.io/topic?id=38362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "lawpang",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: tokenfire - Claude Code·Codex 토큰 사용량을 GitHub 프로필용 픽셀 배지로 만드는 CLI",
-    "content": "<div><p>안녕하세요. Claude Code와 Codex로 쓴 토큰 사용량을 GitHub 프로필에 배지로 보여 주는 CLI, tokenfire를 만들어 공개했습니다.</p><p>요즘 거의 모든 작업을 Claude Code와 Codex로 하다 보니, 제가 토큰을 얼마나 쓰고 있는지 궁금해졌습니다. 두 도구는 대화 로그를 내 컴퓨터에 남기는데, tokenfire는 이 로그를 읽어 누적 사용량을 세고 그 결과를 움직이는 픽셀 아트 배지로 그려 줍니다. 이 프로젝트도 Claude Code와 Codex로 만들었습니다.</p><p>배지에는 누적 토큰 수, 연속 사용일, 1년치 일별 사용량이 들어갑니다. 누적량에 따라 모닥불 마스코트가 11단계로 자라고, 마지막으로 갱신한 시각에 따라 배경 하늘이 새벽·낮·노을·밤으로 바뀌는 배지도 있습니다. 테마는 4가지이고 라이트·다크 모드를 모두 지원합니다.</p></div>…",
-    "createdAt": "2026-12-04T07:34:25.000+00:00",
-    "link": "https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "keemtj",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
