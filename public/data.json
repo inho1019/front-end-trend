@@ -1,5 +1,236 @@
 [
   {
+    "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
+    "content": "<div><ul><li>업스테이지의 34B MoE 모델로, 토큰마다 3B만 활성화해 A100 80GB 한 장(FP8)으로 구동 가능함</li><li>Artificial Analysis Intelligence Index v5.0.2에서 24.45점을 기록함. 같은 체급의 중국 모델 Qwen4-35B-A3B(24.7)와 0.25점 차이임</li><li>Qwen3.8-27B, Inkling 2 Mini(20.1)와 120B 규모의 Nemotron 3.5 Super(13.6)보다 높은 점수임</li></ul><p><strong>자체 설계한 하이브리드 어텐션 구조</strong></p><ul><li>linear attention 3층과 softmax attention 1층을 묶은 하이브리드 구조임</li><li>Solar Delta Attention: gate를 group 단위로 공유해 계산 전체를 GEMM으로 처리함. KDA 공개 커</li></ul></div>…",
+    "createdAt": "2026-12-09T02:55:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=38646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "riverjay616",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
+    "content": "<div><ul><li>Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서 여러 논리 결함이 이어진 취약점 체인을 발견함</li><li>같은 코드를 공유해도 제품마다 쓰는 방식이 달라, 한 제품이 취약하다는 확인만으로는 다른 제품의 위험을 거의 알 수 없었음 <ul><li>여러 버전 설치·설정, 버전별 동작 비교, 영향받는 버전과 설정 확인 같은 조사 작업을 AI가 맡을 수 있는 영역으로 제시</li></ul></li><li>OpenAI는 Codex로 두 제품의 바이너리를 분석하고, 자사 소유</li></ul></div>…",
+    "createdAt": "2026-12-09T02:02:47.000+00:00",
+    "link": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "tedkim",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
+    "content": "<div><ul><li>AI를 활용한 암호 분석 성과 이후 정부와 AI 기업이 <strong>암호 연구용 LLM 접근 제한</strong>을 확대하고 있음. 안전 우려는 정당하지만, 광범위한 제한은 독립적인 공개 암호 연구를 위축시킬 수 있음</li><li><strong>암호 설계와 암호 분석은 분리할 수 없음</strong>. 안전성 증명에도 공격 구성이 필요하므로, 암호 해독을 막는 보호 장치가 정상적인 수학 연구와 안전한 프로토콜 설계까지 차단할 수 있음</li><li>제한은 단기적으로 취약한 시스템 식별과 대체 암호 설계를 방해하고, 장기적으로 학계의 <strong>상대적 연구 생산성</strong>을 떨어뜨려 인력, 연구비, 교육 기반이 함께 줄어드는 악순환을 일으킬 수 있음</li></ul></div>…",
+    "createdAt": "2026-12-09T01:34:30.000+00:00",
+    "link": "https://news.hada.io/topic?id=38642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "KpqC 구현, &quot;어느 판&quot;인지부터 확인해야 합니다",
+    "content": "<div><p>KpqC 최종 배포(2026년 1월) 뒤에 네 알고리즘 가운데 세 개의 참조 구현 KAT가 바뀌었습니다. 같은 이름의 'SMAUG-T 구현'이나 'AIMer 구현'이라도 판에 따라 키, 암호문, 서명 가운데 일부가 다르게 나옵니다. 라이브러리를 고르거나 직접 구현할 때 알고리즘 이름만 맞추면, 다른 판을 따르는 쪽과 결과가 어긋날 수 있습니다.</p><h3>바뀐 것</h3><p>아래 내용은 KAT 목록을 2026-11-19에 확인한 내용입니다. '최신 참조판'은 각 팀이 가장 나중에 낸 판이라는 뜻이고, 국내 표준화에서 어느 판을 채택할지는 이 글에서 다루지 않습니다.</p><ul><li><strong>SMAUG-T 1</strong></li></ul></div>…",
+    "createdAt": "2026-12-09T01:10:06.000+00:00",
+    "link": "https://news.hada.io/topic?id=38641&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "beebird",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Node.js 2026년 12월 9일 이후 보안업데이트 예정",
+    "content": "<div><p>가장 심각한 문제는 HIGH 라고 하고<br> 2026년 12월 9일 수요일 또는 그 직후에 출시될 예정이라네요.<br> 내용은 아직없습니다.</p></div>…",
+    "createdAt": "2026-12-09T01:08:20.000+00:00",
+    "link": "https://news.hada.io/topic?id=38640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "hi098123",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "AGI 이후 데이터 분석은 어떻게 될까?",
+    "content": "<div><ul><li>AI가 대부분의 지식 업무를 사람보다 잘하게 된다고 가정하면, 데이터 분석에서 AI가 맡는 일은 <strong>분석 실행 → 실험과 의사결정 → 탐구할 질문 선택</strong>으로 넓어질 수 있음</li><li>에이전트가 쿼리와 대시보드를 만들면, 사람은 <strong>팀마다 다른 지표 정의와 집계 기준을 맞추고 분석을 검증</strong>하는 데 집중함. 가입자 수가 줄었을 때 실제 감소인지, 집계 방식이 바뀐 탓인지 구분할 수 있어야 함</li><li>두 번째 단계에서는 에이전트 팀이 가설과 실험을 운영하고 의사결정까지 맡음. 개별 정답 검사 대신 <strong>맥락의 일관성과 결론의 신뢰성</strong>을 검증하고, 위험에 따라 권한을 관리해야 함</li></ul></div>…",
+    "createdAt": "2026-12-09T01:00:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=38639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "CSS Wrapped 2026",
+    "content": "<p><a href=\"https://chrome.dev/css-wrapped-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">CSS Wrapped 2026</a> just dropped. As in the last several years, it’s an amazing overview of the best web tech we got this year from the Chrome team. So many great demos. And they aren’t all entirely CSS. The very first one, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">focusgroup</code>, is an HTML thing and tremendously useful. </p>\n\n\n\n<p></p>\n<p>The post <a href=\"https://blog.master.dev/css-wrapped-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">CSS Wrapped 2026</a> appeared first on <a href=\"https://blog.master.dev\" target=\"_blank\" rel=\"noopener noreferrer\">Master.dev Blog</a>.</p>\n",
+    "createdAt": "2026-12-09T00:41:26.000+00:00",
+    "link": "https://blog.master.dev/css-wrapped-2026/",
+    "author": "Chris Coyier",
+    "site": {
+      "id": "fd3f6775-a498-4f0d-87e0-02232bcea21f",
+      "name": "Frontend Masters Boost"
+    }
+  },
+  {
+    "title": "삶에는 일곱 가지 비밀이 있지만, 나는 한 번에 하나밖에 기억하지 못한다",
+    "content": "<div><ul><li>삶을 소중히 여기겠다는 다짐은 큰 충격 뒤에도 쉽게 사라짐. 중요한 교훈은 새로운 지식을 얻는 일보다 <strong>이미 아는 것을 진심으로 믿고 살아가는 일</strong>에 가까움</li><li><strong>망각과 재학습</strong>은 반드시 실패만은 아닐 수 있음. 같은 교훈을 여러 상황에서 다시 만나야 그것이 정말 중요한지 확인하고 깊이와 범위를 이해할 수 있음</li><li>인간이 이야기를 갈망하는 이유는 단순한 오락을 넘어 <strong>직접 겪을 수 없는 경험으로 삶의 진실을 찾기 위해서</strong>일 수 있음. 꿈과 이야기가 익숙한 경험에 대한 과적합을 막는다는 가설을 여기까지 확장함</li><li>이야기 욕구가 삶의 교</li></ul></div>…",
+    "createdAt": "2026-12-09T00:34:18.000+00:00",
+    "link": "https://news.hada.io/topic?id=38638&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "디자이너를 대체하는 것은 AI가 아니라 AI를 쓰는 동료들이다",
+    "content": "<div><ul><li>AI가 전문 디자이너만큼 잘하지 못해도, 동료들이 일부 디자인 업무를 <strong>충분히 잘 수행</strong>하도록 돕는다면 디자이너 참여는 선택 사항이 될 수 있음</li><li>동료들은 최고의 디자인보다 <strong>품질 향상이 협업에 드는 시간과 비용을 정당화하는지</strong>를 판단함. 간단한 제품 질문을 검증하는 데는 AI로 만든 프로토타입만으로 충분할 수 있음</li><li>디자이너가 <strong>고객 조사와 제품 전략에 집중</strong>해도 역할이 보장되지는 않음. 제품 관리자와 엔지니어도 AI로 조사와 초기 설계를 직접 맡기 시작했고, 회사가 전략을 맡길 자리는 실행 업무보다 적음</li><li>AI의 영향은 <strong>디자인에</strong></li></ul></div>…",
+    "createdAt": "2026-12-09T00:30:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=38637&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Projections - PR이 시스템을 어떻게 바꾸는지 보여주는 코드 리뷰 도구",
+    "content": "<div><ul><li><strong>GitHub Next의 오픈소스 실험 프로젝트</strong>로, PR에서 바뀐 코드를 줄마다 읽기 전에 <strong>공개 API, DB 스키마, 서비스 의존성에 어떤 변화가 생기는지</strong> 그림으로 확인할 수 있음</li><li>예를 들어 TypeScript 패키지에서 <strong>기존 호출 코드가 깨질 수 있는 API 변경</strong>을 표시하거나, Terraform 변경으로 <strong>어떤 클라우드 리소스가 추가되고 연결되는지</strong> 보여줌 <a href=\"https://githubnext.com/projects/projections/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Next의 시각화 예제</a></li><li>두 커밋에서 <strong>관심 있는 구조를 각각 JSON으로 추출</strong>한 뒤, 추가/삭제/변경을 비교해 대화형 화면으로 표시. 커밋 하나만 골라 현재 구조를 살펴볼 수도 있음</li><li>소스 파일을 분석</li></ul></div>…",
+    "createdAt": "2026-12-09T00:26:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38635&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "버섯 껍질을 벗기듯 디자인하기",
+    "content": "<div><ul><li>AI는 <strong>실행 능력</strong>을 늘리지만 시간, 주의력, 판단력까지 늘려주지는 않음. 디자인의 병목은 무엇이든 만드는 일에서 무엇을 만들 가치가 있는지 결정하는 일로 옮겨가고 있음</li><li>기업마다 <strong>AI로 얻은 속도를 쓰는 방식</strong>이 다름. 어떤 곳은 기존 업무의 비용을 줄이고, 어떤 곳은 그동안 시간과 비용 때문에 엄두를 못 냈던 아이디어를 시도함</li><li>제품의 차별점은 <strong>무엇을 넣고 무엇을 덜어냈는지</strong>, 그리고 쓰는 내내 느껴지는 일관성과 개성에서 생김. 《더 베어》에서 요리사가 버섯 껍질까지 벗기듯, 작은 디테일에서도 사용자는 자신을 위해 공들였다는 걸 느낄 수 있음</li></ul></div>…",
+    "createdAt": "2026-12-09T00:20:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38634&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
+    "content": "<div><ul><li><strong>Capture</strong>는 Codex가 실행 중인 앱을 직접 조작해 <strong>스크린샷이나 짧은 데모 영상</strong>을 만드는 플러그인</li><li>리뷰어가 브랜치를 체크아웃하지 않고도 화면과 동작이 어떻게 바뀌었는지 볼 수 있음</li><li>Codex와 대화 중에 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@Capture</code>로 보여줄 장면을 지정</strong>하면, Codex가 앱 조작, 화면 구도, 녹화 타이밍을 잡고 영상을 편집함 <ul><li><a href=\"https://x.com/OpenAIDevs/status/2130036423755780118\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI의 출시 영상 참고</a></li></ul></li><li>레이아웃이 변경된 것에 대해서는 <strong>변경 전후 스크린샷에 달라진 부분을 표시</strong>하고, 새로운 기능은 <strong>사용자가 따라가는 과정을 자막이 있는 영상</strong>으로 남길 수 있음</li><li>화면에 드러나는 변경이 있는 <strong>GitHub PR</strong>에</li></ul></div>…",
+    "createdAt": "2026-12-09T00:15:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38633&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Gödel이 von Neumann에게 보낸 편지(1956)",
+    "content": "<div><ul><li><strong>Gödel</strong>은 주어진 논리식에 길이 n인 증명이 존재하는지 판정하는 튜링 기계가 얼마나 빠를 수 있는지 묻고, 최적 기계의 계산 단계 수 증가율을 탐구함</li><li>최악의 단계 수 <strong>φ(n)</strong> 이 선형 또는 이차 수준으로 증가하는 기계가 있다면, 판정 문제의 결정 불가능성에도 불구하고 수학자의 예/아니요 문제에 관한 정신적 작업을 기계로 완전히 대체할 수 있다고 봄</li><li>이러한 속도가 가능할 여지를 열어 두고, <strong>전수 탐색</strong> 대비 큰 폭의 계산량 감소 사례로 상호법칙을 반복 적용하는 이차 잉여 기호 계산을 듦</li><li><strong>소수 판정</strong>과 일반적인 유한 조합 문제에서</li></ul></div>…",
+    "createdAt": "2026-12-09T00:01:16.000+00:00",
+    "link": "https://news.hada.io/topic?id=38632&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "아이오와의 아지드화 납 폭파 이후",
+    "content": "<div><ul><li>아이오와의 <strong>아지드화 납 폭파</strong> 이후, EPA와 아이오와대학교의 독립 조사 모두 주변 지역에서 납 농도 상승이나 납 침적을 확인하지 못함</li><li>아이오와대학교는 폭파 지점 주변과 바람이 불어가는 방향의 <strong>14개 지점</strong>에서 토양과 내려앉은 먼지를 여러 분석법으로 조사함</li><li>모든 침강 먼지 분석에서 납이 <strong>검출한계 미만</strong>이었으며, 토양의 납 농도도 폭파 전 배경 수준 이하였음</li><li>대학 조사에는 <strong>탄약공장 부지 내부 측정소가 없었음</strong>. 현재 결과로는 납 오염이 폭파 지점 가까이에 제한된 것으로 보이지만, 현장 자체의 정화는 필요함</li><li><strong>공기 필터 분석은</strong></li></ul></div>…",
+    "createdAt": "2026-12-08T23:32:43.000+00:00",
+    "link": "https://news.hada.io/topic?id=38631&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "경제성 따위는 상관없다",
+    "content": "<div><ul><li>코드 품질과 장애 빈도를 개선할 <strong>재작성 제안</strong>을 경영진이 거절하는 상황은, 재작성이 비용만큼 가치 있는 경우와 거절이 경제적으로 옳은 경우로 나눠 볼 수 있음</li><li>첫 번째 경우에는 <strong>코드 품질 투자</strong>가 기능 출시를 앞당기고 사업 목표를 더 빨리 달성하게 해주지만, 그 가치에도 불구하고 투자가 이뤄지지 않음</li><li>가치 있는 재작성이 무산되는 이유로는 경영진의 판단 부족, <strong>단기 지표 중심의 유인</strong>, 개발자의 조직 내 설득력 부족 등이 있을 수 있음</li><li>두 번째 경우에는 장애 대응 비용이 낮고 대규모 재작성은 위험하고 비싸므로, <strong>현재 코드 </strong></li></ul></div>…",
+    "createdAt": "2026-12-08T23:02:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38629&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "로컬 LLM으로 개발할 시대가 왔나?",
+    "content": "<div><ul><li>실제 프런트엔드/백엔드 작업에서 <strong>로컬 Qwen4 35B A3B와 GPT Terra 6.1의 응답 속도는 비슷했지만</strong>, Qwen4는 수정 요청이 더 많이 필요해 구현에 시간이 더 걸렸음</li><li>GPT는 프롬프트에 명시하지 않은 요구사항을 더 잘 채웠음. Qwen4로 비슷한 결과를 내려면 <strong>당연하다고 여긴 조건까지 먼저 적어야 했음</strong></li><li>Qwen4는 계획을 더 빨리 만들었지만 일부 보안 검사를 빠뜨렸음. <strong>Copilot Review는 Qwen4 코드에서 보안 문제 2건, GPT 코드에서 0건</strong>을 보고함</li><li>이 작업에서 GPT 사용 비용은 <strong>약 2달러</strong>였고, 작성자는 <strong>구현 시간 약 30분을 아끼는 데</strong> 그 정</li></ul></div>…",
+    "createdAt": "2026-12-08T22:38:56.000+00:00",
+    "link": "https://news.hada.io/topic?id=38628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Frank Miller 별세",
+    "content": "<div><ul><li><strong>Batman: The Dark Knight Returns</strong>, Sin City, 300의 창작자 Frank Miller가 <strong>69세로 사망함</strong>. 형 Steve Miller에 따르면 일요일 뉴욕의 병원에서 죽상경화성 심혈관 질환으로 숨짐</li><li><strong>Daredevil과 Batman</strong>에 하드보일드 범죄물, 무술, 성인 지향 서사와 영화적 미학을 접목해 1980년대 만화계를 넘어 대중문화와 미술계에 영향을 미침</li><li><strong>Sin City와 300</strong>은 만화에서의 성공에 이어 영화로도 흥행했으며, Batman 작품들은 21세기 만화와 Zack Snyder의 DC 영화에도 영향을 줌</li><li>사망 전까지 <strong>새 Sin City 만화</strong>를 작업했으며, 회고록 출간과 세계 순회 </li></ul></div>…",
+    "createdAt": "2026-12-08T22:35:56.000+00:00",
+    "link": "https://news.hada.io/topic?id=38627&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Vega - 영상으로 3D 공간을 재구성하고 카메라 위치를 찾는 물리 AI 기반 모델",
+    "content": "<div><ul><li>Niantic Spatial이 <strong>Vega</strong>를 공개함. 실제 현장을 실측 규모의 3D 공간으로 재구성하고, 같은 공간에서 기계의 위치와 방향을 정밀하게 추정하는 물리 AI 기반 모델임</li><li>일반 영상에서 공간을 재구성하는 속도는 기존 방식보다 <strong>평균 15배 빠름</strong>. 공간이 크고 세밀할수록 속도 향상 폭이 커져 360도 영상 1분 분량을 약 1분에 처리하며, 도시 규모에서는 <strong>500배 이상</strong> 속도가 향상됨</li><li>촬영 정보를 압축한 <strong>신경 지도(neural map)</strong> 를 수초 안에 만들고 위치 추정에 활용함. 공개 벤치마크 5개에서 평균 위치 오차가 가장 낮았으며, 야간이나 크게 달라진 시점, 시간이 지난 장소에서도 위치를 추정함</li></ul></div>…",
+    "createdAt": "2026-12-08T21:29:18.000+00:00",
+    "link": "https://news.hada.io/topic?id=38625&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
+    "content": "<div><ul><li>OpenRouter의 지난 1년간 처리량은 <strong>3,130조 토큰으로 전년 대비 약 25배</strong> 늘었고 지출은 약 9배 증가함. 요청 수 증가와 요청당 문맥 길이 확대가 함께 성장을 이끎</li><li>11월에 <strong>에이전트형 API 키</strong>는 <strong>요청의 21%였지만 토큰의 79%, 지출의 54%</strong> 를 차지함. 10월 기준 요청당 토큰은 인간형 키의 약 24배로, 이전 지시와 도구 결과를 반복해서 입력하는 사용 패턴이 두드러짐</li><li><strong>오픈 웨이트 모델</strong>의 토큰 점유율은 11월 23일 주간 78%에 도달했지만, 지출의 약 4분의 3은 여전히 비공개 모델에 집중됨. 저렴한 대량 처리와 고가의 최첨단 모델 활용이 공존함</li></ul></div>…",
+    "createdAt": "2026-12-08T21:26:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=38624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트",
+    "content": "<div><ul><li>Copilot Fusion이 <strong>모든 Copilot 요금제에 정식 출시</strong>됨. 사용자는 Standard, High, Max 중 작업에 맞는 추론 수준을 고르고, Fusion은 매 턴 <strong>어떤 모델을 쓸지, 여러 모델을 함께 쓸지</strong> 결정함</li><li>독립 평가인 <strong>Artificial Analysis Coding Agent Index v2.1</strong>에서 Fusion Max가 17개 에이전트 중 1위를 기록함. 작업당 비용은 4.13달러로, Claude Opus 5.5 (max)를 쓰는 Claude Code보다 67% 낮음</li><li>대부분의 턴은 <strong>모델 하나</strong>가 처리함. 검토가 중요한 작업에서는 첫 결과를 평가해 필요할 때 더 강한 모델에 넘기거나, 다른 모델의 피드백을 받아 원래 모델이 수정함</li></ul></div>…",
+    "createdAt": "2026-12-08T21:18:59.000+00:00",
+    "link": "https://news.hada.io/topic?id=38623&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "2027년 R2 요금 변경",
+    "content": "<div><ul><li><strong>R2 Standard 저장 요금</strong>이 GB-month당 0.015달러에서 0.0185달러로 인상됨</li><li><strong>신규 종량제 구독과 재구독</strong>에는 2027년 1월 1일부터 새 요금이 적용되며, 기존 종량제 구독에는 3월 15일부터 적용됨</li><li><strong>계약 고객</strong>은 계약 갱신 전까지 현재 계약 요금을 유지함</li><li><strong>데이터 반출 요금은 무료</strong>로 유지되며, Infrequent Access 저장 요금과 요청 처리 요금 등 다른 R2 요금도 바뀌지 않음</li><li>데이터 수집이나 전송 처리량을 높이기 위한 <strong>고대역폭 옵션</strong>이 추가되며, 기존 계정의 대역폭 한도는 변경되지 않음</li></ul><hr><h2>Standard 저장 요금과 적용 시점</h2><ul><li><a href=\"https://developers.cloudflare.com/r2/\" target=\"_blank\" rel=\"noopener noreferrer\">R2</a>의 <strong>Standard 저장</strong></li></ul></div>…",
+    "createdAt": "2026-12-08T20:31:46.000+00:00",
+    "link": "https://news.hada.io/topic?id=38622&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "How Can a Small LLM Outsmart a Bigger Model",
     "content": "<h2><a href=\"https://go.bytebytego.com/parallel_120826\" target=\"_blank\" rel=\"noopener noreferrer\">Web search built for AI scale (Sponsored)</a></h2><div><figure><a href=\"https://go.bytebytego.com/parallel_120826\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!b2td!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 424w, https://substackcdn.com/image/fetch/$s_!b2td!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 848w, https://substackcdn.com/image/fetch/$s_!b2td!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 1272w, https://substackcdn.com/image/fetch/$s_!b2td!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!b2td!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png\" data-attrs=\"{\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!b2td!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 424w, https://substackcdn.com/image/fetch/$s_!b2td!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 848w, https://substackcdn.com/image/fetch/$s_!b2td!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 1272w, https://substackcdn.com/image/fetch/$s_!b2td!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a65cd0f-b5d5-4b8a-8e8b-37aafdf254d5_5315x1080.png 1456w\"></picture><div></div></div></a></figure></div><p>Agents fail on stale, shallow web data. Parallel builds web search APIs for AI agents. Our Search API searches widely, digs deep, and reads pages live, so your agent works from the freshest information on the web. You get accurate, fast, and cost-effective web data built for scale.</p><p>Harvey, Granola, Notion, and Rogo power their production agents with Parallel Search. Build with the API, or install the official Claude, ChatGPT, and Grok plugins.</p><p>Sign up and get up to $80 in free credits.</p><p data-attrs=\"{\" in=\"\" data-component-name=\"ButtonCreateButton\"><a href=\"https://go.bytebytego.com/parallel_120826\" target=\"_blank\" rel=\"noopener noreferrer\"><span>Claim up to $80 in credits</span></a></p><div><hr></div><p>A small LLM can do better than a larger one when its training, information, and way of solving problems are more suitable for the task. A model that has practiced a specific task extensively may make fewer mistakes than a much larger model approaching that task based on some general instructions.</p><p>But how can a smaller model do so? How can we help a model use its limited capacity in an effective manner?</p><p>This is what we’re going to understand in this article. Here’s what we’ll cover:</p><ul><li><p>What does a bigger model give us</p></li><li><p>Better training matters more than additional parameters</p></li><li><p>The advantage of specialization</p></li><li><p>How a larger model can teach a smaller model</p></li><li><p>How a smaller model can be more diligent</p></li><li><p>Giving information and tools to the model</p></li></ul><p><em>Disclaimer: This post is based on publicly shared details from various sources. References at the end. Please comment if you notice any inaccuracies.</em></p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!b9xw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!b9xw!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 424w, https://substackcdn.com/image/fetch/$s_!b9xw!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 848w, https://substackcdn.com/image/fetch/$s_!b9xw!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 1272w, https://substackcdn.com/image/fetch/$s_!b9xw!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!b9xw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!b9xw!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 424w, https://substackcdn.com/image/fetch/$s_!b9xw!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 848w, https://substackcdn.com/image/fetch/$s_!b9xw!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 1272w, https://substackcdn.com/image/fetch/$s_!b9xw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc6006c-111a-4800-b55e-f2388bc42960_3148x1252.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p><em>Disclaimer: This post is based on publicly shared details from various sources. References at the end. Please comment if you notice any inaccuracies.</em></p><h2>What Does a Bigger Model Give Us</h2><p>An LLM processes text as tokens, which are small pieces of text. During training, the model learns patterns that can help it predict which tokens should come next. Those patterns are represented through numerical values called parameters. Also known as weights.</p><p>When you say that a model has 3 billion or 70 billion parameters, you are basically saying how many of these parameters the model contains. More parameters mean a greater capacity to represent patterns, relationships, and knowledge.</p><p>However, capacity alone doesn’t tell us how effectively that capacity has been developed. We also need to know what the model was trained on, how much training it received, and which tasks were given more weight during training.</p><p>A larger model with good training will often have advantages across a broad range of unfamiliar problems. However, an application rarely needs every capability that a general model has. For example, let’s say you have a service that extracts product attributes from descriptions has a much narrower job than an assistant expected to discuss history, write software, and interpret scientific papers.</p><p>This is where smaller models get an opportunity. They may have enough capacity for the application’s actual task, even if they cannot match a larger model across a variety of tasks.</p><p>You can also distinguish a better model from a better application. Sometimes, the smaller model works better due to its training. In other cases, surrounding concerns such as retrieval, tools, or validation let the application containing it produce better results. Both are useful properties, but they show different kinds of success.</p><h2>Better Training Matters More Than Additional Parameters</h2><p>Training a larger model requires more computational capacity. With a fixed training budget, increasing parameter count can leave less room for exposing the model to more training examples.</p><p>DeepMind showed this tradeoff in its Chinchilla research. Its 70-billion-parameter Chinchilla model outperformed the 280-billion-parameter Gopher model across many evaluations while using the same training compute budget. Chinchilla had fewer parameters but was trained on substantially more tokens. You can’t call any of these models small, but the comparison showed why parameter count alone can be misleading.</p><p>The quality and composition of those training examples also play a key role in a model’s capacity.</p><p>For example, let’s say you want a model to become good at writing simple functions. A collection containing clear implementations, useful explanations, and varied examples may teach that skill much better than a larger collection filled with duplicate code and irrelevant material.</p><p>Microsoft’s Phi-3 work used heavily filtered web content alongside synthetic data generated by language models. The training approach gave more attention to material with educational value. This helped a relatively small model achieve strong results on the evaluations.</p><p>For a developer, the main takeaway is that training data is part of the model’s design. You need to decide which scenarios the model should encounter during training. Also, which behaviors are correct. And which examples should be given more attention.</p><p>Synthetic data can help fill gaps. For example, you could have a stronger model generate variations of a programming problem that involve empty input, duplicate values, or unexpected ordering. You can then check those examples before using them.</p><p>However, good data also needs to be diverse. A collection of polished examples that follow the same pattern may lead to a model that succeeds during demos, but struggles when real-world inputs look different.</p><h2>The Advantage of Specialization</h2><p>Training a general language model from scratch is expensive. Most application teams instead begin with an existing model and adapt it to their needs. This is because specialization gives the smaller model a narrower job that it can be better at.</p><p>One way to achieve this is supervised fine-tuning. In this approach, you provide examples of inputs and desired outputs. The training adjusts the model’s parameters so that it becomes more likely to produce the desired behavior.</p><p>For example, let’s say you have a support system that assigns messages to categories such as billing, delivery, account access, and cancellation. General language understanding helps, but the difficult cases may need to depend more on the company’s definitions.</p><p>A message that says “I was charged after cancelling” could belong to billing or cancellation. It might depend on the workflow the company wants to trigger. A smaller model trained on correctly labeled examples can learn that boundary. A larger general model may understand the message while still choosing the wrong category for that particular business process in the company’s context.</p><p>Fine-tuning is a lot different from putting examples in a prompt. The examples shared within a prompt only influence the current request through its context. In contrast, fine-tuning changes learned behavior that can carry across future requests.</p><p>You can also make adaptation less expensive with techniques such as LoRA. Instead of updating every original parameter, LoRA keeps the base weights fixed and trains small additional parameter sets that modify the model’s behavior. This reduces the amount of training work and storage needed for the adaptation.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!EDYk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!EDYk!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 424w, https://substackcdn.com/image/fetch/$s_!EDYk!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 848w, https://substackcdn.com/image/fetch/$s_!EDYk!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 1272w, https://substackcdn.com/image/fetch/$s_!EDYk!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!EDYk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!EDYk!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 424w, https://substackcdn.com/image/fetch/$s_!EDYk!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 848w, https://substackcdn.com/image/fetch/$s_!EDYk!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 1272w, https://substackcdn.com/image/fetch/$s_!EDYk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec3cd15a-a32b-46a0-b969-56225cad757c_2532x1448.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>The advantage comes from matching the training closely to the job. You should include realistic wording, ambiguous cases, missing information, and examples where the correct outcome is to request clarification.</p><p>Of course, specialization still has limits. If you’ve a model trained to assign support categories, it may remain poor at investigating a complex technical incident. Success on the narrow task doesn’t automatically transfer to broader problem solving.</p><h2>How a Larger Model Can Teach A Smaller Model</h2><p>It’s difficult to create enough high-quality training examples. Knowledge distillation provides another route. We use a stronger model as a teacher for a smaller student model.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!VkPQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!VkPQ!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 424w, https://substackcdn.com/image/fetch/$s_!VkPQ!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 848w, https://substackcdn.com/image/fetch/$s_!VkPQ!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 1272w, https://substackcdn.com/image/fetch/$s_!VkPQ!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!VkPQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!VkPQ!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 424w, https://substackcdn.com/image/fetch/$s_!VkPQ!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 848w, https://substackcdn.com/image/fetch/$s_!VkPQ!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 1272w, https://substackcdn.com/image/fetch/$s_!VkPQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc01c4b7b-b49d-458a-97f2-514f7eb2d0eb_3148x1252.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>In a common approach, the teacher model generates answers for a collection of inputs. After checking and filtering those answers, you use them to train the student model. The smaller model learns behavior exhibited by the larger one, while remaining a separate model with its own parameters.</p><p>Fine-tuning and distillation talk about different aspects of the process. With fine-tuning, you describe the ways we adapt a model. Distillation talks about where its teaching signal comes from.</p><p>The teacher model can sometimes provide useful explanations alongside answers. For example, let’s say you have a document classification example that could include both the selected category and a short explanation identifying the relevant evidence. That gives the student model more information about the relationship between the input and the output.</p><p>Smaller models trained with such explanations could outperform a much larger model prompted with a few examples on particular tasks. The smaller models got dedicated task training, so the result sets up an advantage in that setting rather than general superiority over the teacher model.</p><p>This also explains how a student model can surpass its teacher model on a narrow evaluation. The student model has been repeatedly optimized for that task, potentially using many filtered teaching examples. The teacher model’s own answer at evaluation time may come from a much more general process.</p><p>Another training approach is reinforcement learning, where outputs receive rewards and training adjusts the model toward behaviors that earn better rewards. For coding tasks, a good signal might come from running generated code against test cases.</p><p>The quality of the feedback is important here. If you reward valid formatting, it teaches the model formatting. If you reward success on meaningful tests, it gives a stronger signal about whether a solution works. Neither generated teaching examples nor automated rewards should be assumed correct merely because they are easy to produce.</p><h2>How a Smaller Model Can Be More Diligent</h2><p>A smaller model can spend more effort on each problem</p><p>So far, we have improved the model before deployment. But we can also change how much work it does when answering a request.</p><p>The process of using a trained model is called inference. Additional work performed during inference is often called inference-time compute or test-time compute. A basic application asks the model a question and accepts its first answer. A more intentional design can generate several candidate answers, check them, and select a promising result.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!AEE9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!AEE9!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 424w, https://substackcdn.com/image/fetch/$s_!AEE9!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 848w, https://substackcdn.com/image/fetch/$s_!AEE9!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 1272w, https://substackcdn.com/image/fetch/$s_!AEE9!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!AEE9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!AEE9!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 424w, https://substackcdn.com/image/fetch/$s_!AEE9!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 848w, https://substackcdn.com/image/fetch/$s_!AEE9!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 1272w, https://substackcdn.com/image/fetch/$s_!AEE9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb20db24-539d-44b7-b661-8861c5604ee4_3158x1590.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>For example, let’s say you have a model generating a function that parses a custom identifier. You could ask it for several candidate implementations and run each against independently prepared tests. One candidate might fail on missing separators, while another handles the required cases correctly. The system can use those results to make a better selection.</p><p>One more approach is sequential revision. The model produces a candidate, receives a specific failure report, and attempts a correction. Feedback such as “this implementation accepts an identifier with an empty prefix” gives it a concrete problem to address.</p><p>Reasoning models can also spend additional tokens developing intermediate steps before producing their final answer. Training determines how effectively they use this opportunity. Simply requesting a longer answer does not guarantee better reasoning.</p><p>Research on scaling test-time compute has shown that suitably trained smaller models can outperform larger models answering in a single attempt in some reasoning settings. The benefits depend on problem difficulty, the search or revision method, and the available compute budget.</p><p>The main engineering challenge is around verification. Generating more candidates helps only if we have a useful way to distinguish stronger answers from weaker ones.</p><p>Tests can provide that signal for some programming tasks. For other tasks, we may need a separate evaluator, evidence checks, or human review. Asking the same model to judge itself can help in some situations, but it may repeat the same misunderstanding.</p><p>There is also a capability limit. If the model rarely generates a valid approach, producing more attempts may mostly produce more failures. Extra computation is most useful when the model already has enough capability to make meaningful progress.</p><h2>Giving Information and Tools to the Model</h2><p>A model can fail because it lacks information, even when it could reason correctly if that information were available.</p><p>For example, let’s say there is an employee who asks about an internal deployment procedure updated yesterday. A large model that relies on its training cannot be expected to know that private update, which is internal to the organization. A smaller model given the relevant documentation has a substantial advantage.</p><p>This is the purpose of retrieval-augmented generation (RAG). In this approach, the application searches an external information source, retrieves relevant material, and includes it in the model’s input. Then, the model can use that stuff to generate a response.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!xUaY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!xUaY!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 424w, https://substackcdn.com/image/fetch/$s_!xUaY!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 848w, https://substackcdn.com/image/fetch/$s_!xUaY!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 1272w, https://substackcdn.com/image/fetch/$s_!xUaY!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!xUaY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!xUaY!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 424w, https://substackcdn.com/image/fetch/$s_!xUaY!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 848w, https://substackcdn.com/image/fetch/$s_!xUaY!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 1272w, https://substackcdn.com/image/fetch/$s_!xUaY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61748a6-2416-4a9e-970b-3e031fe84273_2916x1468.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>From a design perspective, this changes the job of a model. It needs to interpret and explain supplied information, while the document system handles storage and updates.</p><p>Tools provide a similar benefit for operations that other software can perform reliably. For example, let’s say you have an analytics assistant that can use a database to count records and calculate totals. The LLM helps translate the request into the appropriate operation and explains the returned result. A calculator can handle arithmetic, while a search tool can locate information the model does not already possess.</p><p>These designs can allow a small-model application to outperform a larger model working without equivalent support. However, the advantage belongs partly to the surrounding system. A fair comparison should make that difference explicit.</p><p>Retrieval and tools also introduce their own failure points. The application might retrieve the wrong document, construct an incorrect query, or misinterpret a correct result. Therefore, you need to evaluate the complete path from the user’s request to the final answer.</p><h2>How To Structure the Work for a Model</h2><p>You should structure the work so each model call has a manageable responsibility. Another way to help a smaller model is to reduce how many responsibilities it must handle simultaneously.</p><p>Let’s say you have an application that converts purchase orders into structured records. A single prompt might ask the model to identify the supplier, extract line items, calculate totals, detect inconsistencies, and produce valid JSON.</p><p>You could instead design a workflow with explicit responsibilities. The model extracts fields from the document. Ordinary code checks needed fields and calculates totals. The application compares those totals with the values in the source. When something fails, it returns a precise error back for correction.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!nDk1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!nDk1!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 424w, https://substackcdn.com/image/fetch/$s_!nDk1!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 848w, https://substackcdn.com/image/fetch/$s_!nDk1!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 1272w, https://substackcdn.com/image/fetch/$s_!nDk1!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!nDk1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!nDk1!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 424w, https://substackcdn.com/image/fetch/$s_!nDk1!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 848w, https://substackcdn.com/image/fetch/$s_!nDk1!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 1272w, https://substackcdn.com/image/fetch/$s_!nDk1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356e7834-837c-459c-9a06-823e7397ebc3_3396x1496.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>This makes several difficult requirements independently testable. It also lets us use conventional software for operations that do not require language understanding.</p><p>Passing checks means the result satisfies those checks. For example, valid JSON doesn’t prove that the extracted name is correct. We need checks that reflect the application’s actual requirements.</p><p>Routing also lets us reserve larger models for cases where their capabilities are valuable. Familiar requests can follow a small-model path, while unusual or difficult cases take a different route.</p><p>The decision to route should rely on measured signals, such as task type, missing evidence, or validation failures. A model’s statement that it is confident is insufficient by itself.</p><p>More stages can also create more opportunities for error. Your goal should be to make responsibilities clearer and results easier to verify, while preserving the information needed between steps.</p><h2>Measuring the Impact of the Smaller Model</h2><p>Once you combine training, retrieval, tools, and verification, parameter count becomes only one part of the comparison. You first need a clear definition of success.</p><ul><li><p>For a classification system, this could mean selecting the correct category.</p></li><li><p>For document extraction, it could mean returning correct field values.</p></li><li><p>For a coding task, it could mean satisfying the specification and passing meaningful tests.</p></li></ul><p>Broader evaluation work such as HELM emphasizes measuring several properties together, including accuracy, robustness, and efficiency. A model can improve on one dimension while getting worse on another.</p><p>For your application, this can mean testing on examples kept separate from training and development. These examples should include normal requests, rare cases, unfamiliar wording, and situations where information is missing. Otherwise, you may mistake familiarity with the examples for reliable generalization.</p><p>You should also give the larger model a reasonable configuration. Comparing a carefully optimized smaller model against a poorly prompted larger one tells us little about their practical alternatives. If one system has retrieval, extra attempts, or tools, we should record that difference.</p><p>Cost should be measured across the complete request. A smaller model may be cheaper per call but require repeated attempts, a costly evaluator, or frequent escalation. Training and maintaining a specialist also creates costs that need to be spread across its expected usage.</p><p>Latency deserves the same treatment. A sequence of small-model calls can take longer than one successful call to a larger model.</p><p>A key development process is to establish a baseline, check its recurring errors, and choose an improvement that addresses those errors. Inconsistent task behavior may suggest fine-tuning. Occasional correct solutions with unreliable selection may need verification and additional attempts.</p><p>We can then keep the additions that produce measurable gains. The resulting system may use a small model for most requests and a larger model for difficult exceptions, with each model assigned work it can perform reliably.</p><p><strong>References:</strong></p><ul><li><p><a href=\"https://deepmind.google/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training\" target=\"_blank\" rel=\"noopener noreferrer\">An empirical analysis of compute-optimal LLM</a></p></li><li><p><a href=\"https://arxiv.org/html/2404.14219v4\" target=\"_blank\" rel=\"noopener noreferrer\">Phi-3 Technical Report</a></p></li><li><p><a href=\"https://arxiv.org/abs/2106.09685\" target=\"_blank\" rel=\"noopener noreferrer\">LoRA</a></p></li><li><p><a href=\"https://arxiv.org/abs/1503.02531\" target=\"_blank\" rel=\"noopener noreferrer\">Distilling knowledge in a neural network</a></p></li></ul>",
     "createdAt": "2026-12-08T16:30:50.000+00:00",
@@ -11,50 +242,6 @@
     }
   },
   {
-    "title": "모든 것을 문서화하라",
-    "content": "<div><ul><li>브라우저부터 운영체제 커널까지 <strong>기술 스택 전체를 문서화</strong>하고 각 하위 시스템에 통합해, 누구나 컴퓨터를 이해하고 원하는 대로 사용하거나 수정할 수 있어야 함</li><li><strong>OpenBSD</strong>는 명령어, 표준 라이브러리 함수, 설정 파일의 문서를 man 페이지로 일관되게 제공해, 사용자가 문서 위치부터 찾아야 하는 부담을 줄임</li><li>개발자의 규율에만 의존하지 않고 <strong>문서화를 코드만큼 중시하는 개발 과정</strong>이 필요하며, 문서를 먼저 작성하는 문학적 프로그래밍은 문서 누락과 노후화를 드러내는 방법임</li><li>문서의 존재만큼 <strong>일관된 접근성과 상호 연결</strong>이 중요하며</li></ul></div>…",
-    "createdAt": "2026-12-08T12:02:43.000+00:00",
-    "link": "https://news.hada.io/topic?id=38604&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "어쩌면 병목은 암기가 될 수도 (Anki와 AI Agent)",
-    "content": "<div><ul><li>Anki는 Active recall과 Spaced repetition 두 원리로 암기를 돕는 도구로, 생산성 도구 중에서도 역사가 긴 편임</li><li>AI가 있으니 암기가 덜 중요해질 것 같지만, 그 논리라면 검색이 가능해진 인터넷 등장 때 이미 줄었어야 함</li><li>AI 시대에 암기가 더 중요해지는 이유는 아는 것(레퍼런스)이 많을수록 일을 더 잘 맡길 수 있기 때문 <ul><li>AI가 지능을 제공해도, 그 지능에 일을 제대로 맡기려면 명령하는 사람이 많이 알아야 함</li><li>AI 덕에 실무자보다 매니저·사장 역할을 맡게 되는데, 이 역할은 모든 분야의 전문가일 필요는 없어도 잡학을 많이 아</li></ul></li></ul></div>…",
-    "createdAt": "2026-12-08T10:42:01.000+00:00",
-    "link": "https://news.hada.io/topic?id=38603&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "jeinu95",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "10년 전, HN에 도움을 요청했다",
-    "content": "<div><ul><li>소프트웨어공학 학위 취득 후 취업난을 겪으며 HN에 도움을 요청했던 개발자가, 10년 뒤 <strong>Staff Engineer</strong>로 일하며 당시의 조언과 대화가 자신의 삶에 미친 영향을 돌아봄</li><li>당시 받은 조언은 <strong>일단 취업하고 의사를 만나라</strong>는 것이었음. 250건 넘게 지원한 끝에 취업하고 생활을 회복했지만, 우울증까지 해소되지는 않았음</li><li>지난해에야 의료적 도움을 구해 <strong>ADHD와 경도 우울증</strong>을 진단받고 둘 다 치료 중임. 과잉 진단에 관한 이야기를 접하며 검사를 받는 것조차 핑계를 찾는 일이라고 여겨왔음</li><li>현재 주니어 채용과 멘토링에 많은 시간을 쓰며</li></ul></div>…",
-    "createdAt": "2026-12-08T10:31:58.000+00:00",
-    "link": "https://news.hada.io/topic?id=38601&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "첫 책을 만드는 데 사용한 기술 스택",
-    "content": "<div><ul><li>첫 책 <strong>Refactoring English</strong>는 기성 도구만으로 집필하려던 계획과 달리, 맞춤형 Markdown 컴파일러와 린터, 시각적 비교 도구, 폰트 생성 빌드 시스템까지 개발하며 완성함</li><li><strong>Markdown → AsciiDoc → Asciidoctor</strong> 변환으로 익숙한 문법을 유지하면서 PDF, EPUB, HTML을 생성하고, 예시 상자와 페이지 나눔 처리를 자동화함</li><li><strong>Nix와 AI</strong>로 모든 판본의 빌드를 통합하고, 플러그인과 소스 패치를 적용했으며, PDF에서 누락되던 폰트 커닝도 빌드 단계에서 보정함</li><li>독자 피드백은 자유 형식 이메일보다 <strong>구조화된 설문</strong>에서 훨씬 많이 얻었지만, 직</li></ul></div>…",
-    "createdAt": "2026-12-08T10:03:53.000+00:00",
-    "link": "https://news.hada.io/topic?id=38600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
     "title": "How To Make Your Design System Documentation AI-Ready",
     "content": "<p>This article is a sponsored by <a href=\"https://zeroheight.com/\" target=\"_blank\" rel=\"noopener noreferrer\">zeroheight</a></p>\n<p>For most of the last decade, the design system has been the thing everyone agreed was important and nobody wanted to fund. Our small design system teams have been constantly battling to make people care about what we're doing, and trying to justify our existence. Then, everyone started building with AI. </p>\n<p>Folks who had never opened a code editor are now making stupid amounts of prototypes, and a fair chunk of it is ending up as real product code. In zeroheight’s <a href=\"https://zeroheight.com/resources/state-of-ai-in-design-systems/?utm_source=Smashing_Mag&amp;utm_medium=referral&amp;utm_campaign=smashing-article-2026-12-08&amp;utm_content=state-of-ai-report\" target=\"_blank\" rel=\"noopener noreferrer\">State of AI in Design Systems report</a> this year, 82% of the 123 practitioners we surveyed said their team uses AI in some form, and 61% said that use had gone up significantly in the last year. </p>\n<p>The trouble is what comes out the other end. 59% told us UI is being built outside the design system, and half said other teams’ AI use is causing real problems. The top worry people had about AI was the <strong>quality</strong> of what it produces, which even surpassed their worries about their own job security. </p>\n<p>So who do you call when everything being built needs to be consistent and good, all at once? All of a sudden, our unloved design system has become the saviour. It’s the one place that already says what “right” looks like, and the quickest way to get an agent to build the right thing is to tell it what the right thing is. </p>\n<p>Cue a frantic scramble to get that context in front of the tools. Nearly half the teams in the survey (48%) already run an MCP server. However, only <strong>17%</strong> rate their documentation as “very AI-ready”, so a lot of us have laid the pipe before checking whether it’s liquid gold or poop flowing through it. </p>\n<p>Surely there was a way to build something that would check how agent-ready your documentation is? In October of this year, I released <a href=\"https://zeroheight.com/arc/?utm_source=Smashing_Mag&amp;utm_medium=referral&amp;utm_campaign=smashing-article-2026-12-08&amp;utm_content=ds-arc\" target=\"_blank\" rel=\"noopener noreferrer\">DS ARC</a>, a <strong>free tool</strong> that points an AI agent at your design system documentation and asks it the things a developer would ask. Which component do I use for this? What props does it take? Which token is the border colour? It gives you <strong>an audit of machine-readability</strong> using a rubric based on the Design System Documentation Spec, and provides you with the transcripts of how the agents ran against your documentation. </p>\n<p><img src=\"https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png\"></p>\n<p>I expected the failures to be about plumbing. Most of the advice on making a design system “AI-ready” is about plumbing (MCP servers, llms.txt files, token pipelines, component contracts), and it’s largely good advice. However, after around <strong>1,000 runs</strong> against hundreds of design systems, the thing that kept tripping the agent up was the <strong>writing</strong>. The docs had been written for a reader who already knew most of the answers. </p>\n<p>That reader is us, of course. We skim the page, then message the person who built the thing. An agent does none of that. It reads what’s on the page, takes it literally, and then either says it doesn’t know or (worse) has a go anyway. </p>\n<p>So this is a piece about writing, not plumbing. What does an agent do with your docs, where does it fall over, and what should you change on the page? </p>\nWhat Does An Agent Actually Do With Your Docs?\n<p>The test is pretty boring. DS ARC reads up to 40 pages of a documentation site the way an agent fetches them, with plain HTTP and no browser to try and replicate how an agent would read those pages. It then gives the agent eight jobs: </p>\n<ol>\n<li>Choose a component for a described need,</li>\n<li>Choose between two similar components,</li>\n<li>Tell apart components with look-alike names,</li>\n<li>List a component's props, with types and defaults,</li>\n<li>Give the allowed values for a prop,</li>\n<li>Find an exact token,</li>\n<li>Name the keyboard interactions,</li>\n<li>Say what to do about a component that doesn’t exist.</li>\n</ol>\n<p>Each job gets up to eight tool calls, and any question with a single right answer is asked up to five times, because LLMs love to deliver completely different answers if there's any ambiguity. </p>\n<p><img src=\"https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/2-smashing-zh-dsarc-carbon.png\"></p>\nWhere Does It Go Wrong?\n<p>The failures sort into three piles. A gap is where the answer isn’t in the docs. Ambiguity is where the same question gets different answers on different runs. Hallucination risk is where the agent answers but can’t point to a real page that backs it up. </p>\n<p>Gaps were the most common, and the biggest one was <strong>props</strong>. In my pilot runs, three of the four systems couldn’t answer a props question at all. These are mature, well-loved systems, so the information exists somewhere, but it wasn’t on the page as text the agent could read. A person clicks through and finds the answers they’re looking for. The agent reports that the props aren’t documented, which, from where it’s sitting, is the truth. </p>\n<p>Ambiguity turned up wherever the answer was prose. Short answers (a token name, a yes or no) came back the same every time, but longer ones didn’t. When I asked the same question of the same docs over and over, the answers shared between 28 and 61% of their words. In one case, an identical prompt against identical docs returned a full answer on one run and “not documented” on the next. If a developer on your team asks twice and gets two answers, which one ships? </p>\n<p>Then there’s <strong>accessibility</strong>. One system described its components as “keyboard accessible” on page after page and never said which keys did what. It reads fine to a person, because we fill the gap with what we already know about how a menu or a dialog behaves. It’s like having a recipe that says “season to taste”, which is fine if you’ve eaten the dish and know what it’s supposed to taste like, and useless if you haven’t. Unfortunately, LLMs don’t have taste buds. </p>\nHow Do You Write For A Reader That Takes You Literally?\n<p>The most useful structure I’ve found for this is the <a href=\"https://designsystemdocspec.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Design System Documentation Spec</a> (DSDS), a schema created by PJ Onori. It’s worth noting that this is a community draft, and it’s still changing, although there’s now a <a href=\"https://www.w3.org/groups/cg/designsystemdocs/\" target=\"_blank\" rel=\"noopener noreferrer\">W3C community group</a> working on the same problem, born out of the original spec. It’s a great early resource for what we’re trying to do, and unsurprisingly, the failures I was seeing were documented in the spec as things you should focus on. </p>\n<h3>Put the API On The Page As Data</h3>\n<p>Props, types, defaults, and token values need to exist as text, ideally generated from the code. DSDS doesn’t try to redefine this bit; it points at the formats that already do it (Custom Elements Manifest for component APIs, the Design Tokens format for values). In my scoring, this carries more weight than anything else, because it’s the difference between the agent answering and the agent giving a useless shrug and making something up. </p>\n<p><img src=\"https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png\"></p>\n<h3>Say How Strong A Rule Is</h3>\n<p>DSDS gives every guideline a level: must, must-not, should, or should-not. Compare that with <em>“avoid using more than one primary button where possible.”</em> Is that a law or a preference? An agent can’t read tone, so it either treats everything as optional or everything as sacred. That approach to ambiguity is how you end up with inconsistent interfaces, <em>despite</em> it being documented. </p>\n<p><img src=\"https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/rule-strength-guideline-carbon-report.png\"></p>\n<p><img src=\"https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/3-smashing-zh-hard-rules.png\"></p>\n<h3>Write Down What Isn’t Allowed</h3>\n<p>Most of us document the happy path. However, an agent asked for a small destructive ghost button will happily make one unless something tells it that combination doesn’t exist. Invalid combinations are probably the cheapest thing on this list to add, because your team already knows them by heart. </p>\n<h3>Name The Keys</h3>\n<p>Enter, Space, Escape, the arrow keys, where focus goes when something closes. If your docs say “keyboard accessible”, an agent has nothing to build from. </p>\n<p><img src=\"https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/4-zh-keyboard.png\"></p>\n<p>Here’s a made-up example of the kind of thing I mean: </p>\n<blockquote>Buttons are keyboard accessible. Use primary buttons sparingly and avoid pairing them with other prominent actions where possible.</blockquote>\n\n<p>And the same guidance, rewritten: </p>\n<ul>\n<li><strong>Must</strong>: Use at most one primary button per view.</li>\n<li><strong>Must not</strong>: Combine the ghost variant with the destructive tone. Use the secondary variant instead.</li>\n<li>Enter and Space activate the button. Tab moves focus to it. A disabled button doesn’t take focus.</li>\n</ul>\n<p>If you want to go the whole way, the first two of those look like this in DSDS: </p>\n<div>\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><code>kind: component\nid: button\nname: Button\nsections:\n  - kind: guidelines\n    for: all\n    items:\n      - level: must\n        statement: Use at most one primary button per view.\n        checkedBy: manual\n      - level: must-not\n        statement: Combine the ghost variant with the destructive tone.\n        checkedBy: automated\n</code></pre>\n</div>\n\n<p>I don’t think of this as writing for robots at the expense of people. A new starter gets as much out of <em>“must not combine ghost with destructive”</em> as the agent does. </p>\nDoes A Well-structured Page Mean An Agent Can Use It?\n<p>Not necessarily. DS ARC gives you two numbers: a machine-readability score against 12 guidelines drawn from DSDS, and how many of the eight jobs the agent passed. I assumed they’d move together. Then I looked at two public systems that both ran in November:</p>\n<table>\n    <thead>\n        <tr>\n            <th>System</th>\n            <th>Machine-readability</th>\n      <th>Props available as data</th>\n      <th>Jobs passed</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Carbon</td>\n            <td>56%</td>\n      <td>17 of 17 pages</td>\n      <td>8 of 8</td>\n        </tr>\n        <tr>\n            <td>Another public system</td>\n            <td>44%</td>\n      <td>0 of 30 pages</td>\n      <td>8 of 8</td>\n        </tr>\n    </tbody>\n</table>\n\n<p><img src=\"https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/carbon-top-level-stats.png\"></p>\n<p>How does a system score 44% and pass every job? On the second system, my rubric found props available as data on none of the 30 component pages it sampled, and keyboard behaviour listed key by key on 7 of 28. The agent still listed the Button’s props, and still named the keys for a dialog. The answers were there in a form the agent could read, even though the rubric didn’t recognise it. Carbon is a similar story at 56%, with its props coming from the Storybook it links to. Structure helps an agent find the right page and trust what it finds there, but what decides the job is whether somebody wrote the answer down. </p>\n<p>Some caveats: It’s one run per system on a sample of 40 pages. Scores moved enough between reruns of borderline systems that I ended up taking the “grading” of each system off the report, because it wasn’t reliable enough. I also threw out one guideline when I realised it favoured systems hosted on zeroheight. Bias helps nobody with a free tool like this. </p>\n<p>Still, I think it changes where you spend your time. If you’ve got a quarter to make your docs agent-ready, I’d fill the gaps before restructuring anything. That’s the opposite of what most of us reach for, because a new schema is a far more enjoyable project than writing out the keyboard behaviour of 60 components.</p>\nHow Do You Keep It True Once It’s Written?\n<p>Everything above starts going stale the day after you fix it, because the code keeps moving and the docs don’t. The helpful irony is that the same agents can do a lot of the upkeep. </p>\n<p>I’ve been building <a href=\"https://zeroheight.com/mcp/use-cases/drafting-documentation-automatically-when-design-or-code-changes/?utm_source=Smashing_Mag&amp;utm_medium=referral&amp;utm_campaign=smashing-article-2026-12-08&amp;utm_content=mcp-scheduled-agent\" target=\"_blank\" rel=\"noopener noreferrer\">a scheduled agent</a> that watches for changes in Figma, Storybook, and the component code, then drafts the documentation update for a person to review. Two rules have come out of that which I’d pass on.</p>\n<ul>\n<li>First, <strong>generate whatever can be generated</strong>. Props tables and token values should come straight from the code, which leaves the human writing for the things only humans know (when to use it, why, what not to do).</li>\n<li>Second, <strong>when design and code disagree, the agent should flag the drift and stop</strong>. If a component changed in Figma and not in code, documenting either one means you've automated writing down the wrong answer. </li>\n</ul>\n<p>One of the things that excites me about this is that we’re finally getting a good workflow for keeping our documentation in sync, no matter where that information lives. So much of what we need to document is a job of transcribing things like props, variants, and tokens from one place (like Figma, Code, or Tokens files) into another (your documentation site). Having this automated takes so much work off our plate and allows us to get closer to providing a <em>useful</em> single source of truth for your design system. </p>\n<p>You don’t need my tool, or anyone’s, to find out where you stand. Here’s the version you can run by hand: </p>\n<ol>\n<li>Turn JavaScript off and load a component page. Is the content still there?</li>\n<li>Pick one component. Can you copy its props, types, and defaults as text?</li>\n<li>Search your docs for “accessible”. Does each mention say which keys do what?</li>\n<li>Find a rule containing “avoid” or “where possible”. Is it a must or a should?</li>\n<li>Name one combination of props that shouldn’t exist. Is it written down anywhere?</li>\n<li>Ask an agent the same question about your docs five times. Do you get the same answer?</li>\n</ol>\n<p>Should you throw your existing documentation out the window and restructure the whole thing for agents? Probably not yet. Should you go through it and write down the things you’ve been leaving people to work out for themselves (the props, the keys, the combinations that aren’t allowed)? Definitely. </p>\n<p>Our unloved design system only gets to be the saviour if it can answer the question it’s being asked. The pipe is already laid, so it’s worth an afternoon checking that you’re not serving poop through it. </p>\n",
     "createdAt": "2026-12-08T10:00:00.000+00:00",
@@ -63,182 +250,6 @@
     "site": {
       "id": "18c5b49f-4443-463f-a5a5-a6288ba3c396",
       "name": "Articles on Smashing Magazine"
-    }
-  },
-  {
-    "title": "Zoom 자체 비디오 코덱에서 제로데이 RCE 찾기",
-    "content": "<div><ul><li>Zoom의 자체 H.264 코덱에서 <strong>버퍼 오버플로</strong>를 발견하고, 디코더에 악성 프레임을 직접 주입해 로컬에서 명령을 실행한 연구 결과가 공개됨. 다만 <strong>실제 회의를 통한 원격 실행은 재현하지 못함</strong></li><li>SPS 프레임에는 고정 크기 버퍼를, 다른 프레임에는 앞선 SPS의 영상 해상도를 기준으로 버퍼를 할당해 <strong>입력 크기가 버퍼를 초과할 수 있음</strong></li><li>실제 회의에서 시도한 공격 경로에는 <strong>Scalable Video Coding(SVC)</strong> 활성화가 필요했으나, Zoom 서버가 결정하는 활성화 조건을 파악하지 못함</li><li>Zoom은 PoC가 훅으로 인터페이스를 직접 호출해 <strong>인코딩 전 스</strong></li></ul></div>…",
-    "createdAt": "2026-12-08T08:32:34.000+00:00",
-    "link": "https://news.hada.io/topic?id=38598&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: MacMan Warp – 드래그하거나 단축키로 맥 창을 정리하는 화면 정리/분할 무료 앱",
-    "content": "<div><p>맥 화면을 나눠 쓰고 창을 정리하는 앱을 만들어 무료로 만들었습니다. 창을 화면 끝으로 드래그해도 되고, 단축키로 움직이셔도 됩니다. 어느 쪽이든 창이 화면 절반, 3분의 1, 모서리 1/4에 딱 맞게 붙습니다.</p><p>드래그로 화면 분할</p><ul><li>창을 왼쪽·오른쪽 끝으로 드래그하면 절반, 위쪽 끝은 화면 가득, 네 모서리는 4분의 1 크기로 붙습니다.</li><li>놓기 전에 창이 갈 자리가 주황색 테두리로 먼저 보입니다.</li><li>모니터끼리 맞닿은 경계에서는 붙지 않습니다. 창을 옆 모니터로 넘기다가 걸리는 일이 없습니다.</li></ul><p>단축키로 화면 분할</p><ul><li>절반(좌우·상하), </li></ul></div>…",
-    "createdAt": "2026-12-08T08:08:55.000+00:00",
-    "link": "https://news.hada.io/topic?id=38597&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "gjkim0113",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "MCP &quot;코드 모드&quot; 4,459회 실측과 코딩 에이전트 10종 비교: 첫 턴 토큰은 거의 안 줄었다",
-    "content": "<div><ul><li>보통 코드 모드는 \"MCP 도구 수백 개의 스키마가 첫 턴 컨텍스트를 채우는 문제\"를 푼다고 알려져 있지만, Claude Code·Codex·OpenCode 등 CLI 10종을 뜯어보니 10종 중 8종은 이미 지연 로딩이나 자체 코드 모드로 동작하고 있었음</li><li>실제로 도구 338개 환경에서 tools/list 크기를 89.9% 줄였는데도 첫 턴 입력 토큰은 Claude Code -2.2%, Codex 0%로 거의 변화가 없었음</li><li>반대로 Antigravity ACP는 스킬·하위 에이전트·MCP가 2만 토큰 예산을 공유해, 파라미터 설명을 몇백 바이트 늘렸다가 오류 메시지 없이 핵심 도구 12개가 조용히 사라지는 함정이 드러남</li></ul></div>…",
-    "createdAt": "2026-12-08T07:54:36.000+00:00",
-    "link": "https://news.hada.io/topic?id=38596&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "zzunkie",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Allstate CEO “광범위한 기술 장애는 필요했고 의도적으로 실행했다”",
-    "content": "<div><ul><li>Allstate의 일주일 넘는 업무 차질은 실수로 발생한 기술 장애가 아니라 <strong>의도적인 시스템 중단</strong>에 따른 것이라고 CEO Tom Wilson이 밝힘</li><li>중단을 촉발한 구체적인 사유와 <strong>사이버공격 여부는 공개하지 않았으며</strong>, 일부 정보 공개가 보안 조치 우회에 이용될 수 있다고 밝힘</li><li>회사는 보험금 청구 업무 복구를 대리점 시스템보다 우선했으며, <strong>12월 7일에도 eAgent 등 일부 내부 시스템</strong>의 중단이나 간헐적 문제가 이어짐</li><li>대리점은 견적 산출, 보험 계약 체결, 고객 응대 등에 차질을 겪었으며, <strong>평균 약 2,000달러의 지원금</strong>으로는 고객 이탈과 영업</li></ul></div>…",
-    "createdAt": "2026-12-08T06:31:56.000+00:00",
-    "link": "https://news.hada.io/topic?id=38594&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "2026 AI Music Index: 국내 신보 속 AI 생성 음악 비중 분석",
-    "content": "<div><p>멜론 국내 신보 6,652곡을 대상으로 ArtifactNet 포렌식 분석을 진행해, 실제 시장에 유입된 AI 생성 음악의 비중을 정량적으로 측정했습니다.단순한 AI 판정을 넘어, 포렌식 잔차 물리(Forensic Residual Physics) 기반의 분석과 오탐률(FPR) 보정 추정치 및 95% 신뢰구간을 적용해 통계적 신뢰도를 확보했습니다. 실제 음악 산업 현장에서 AI 생성 콘텐츠가 어느 정도의 비중으로 확산되고 있는지 수치로 확인할 수 있는 리서치입니다.</p></div>",
-    "createdAt": "2026-12-08T06:24:36.000+00:00",
-    "link": "https://news.hada.io/topic?id=38593&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "unohee",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
-    "content": "<div><p>안녕하세요, 콕탈의 옥창훈입니다.</p><p>AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다.</p><p>ZUZ는 AI가 사람을 평가하고, 잘 맞는 상대를 판단해 연결합니다.</p><p>시간 되실 때 한번 봐 주신다면 더 바랄 것이 없겠습니다.</p><p>App Store: https://apps.apple.com/app/id6832963317<br> 소개: https://zuz.kr</p></div>",
-    "createdAt": "2026-12-08T05:55:39.000+00:00",
-    "link": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "cooctal",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
-    "content": "<div><ul><li><strong>Alpöge</strong>가 현재 익명을 유지하는 동료와 <strong>Claude</strong>를 매우 많이 활용해 ABC, Vojta 등 여러 정수론 추측의 증명을 얻었다고 주장함</li><li>주장하는 결과에는 <strong>유효한 Roth 정리와 Mordell 추측</strong>, 모든 혼합 Shimura 다양체에 대한 유효한 Zilber-Pink 추측도 포함됨</li><li>핵심 돌파구는 <strong>적절한 정의</strong>를 찾은 것이며, 그 정의를 확보하자 나머지가 모두 준비된 상태였다고 함</li><li><strong>ERH, Artin, Dedekind의 새로운 증명</strong>도 얻었다고 주장하지만, 모티브의 RH로 향하는 접근과 보형성은 믿음과 기대 수준에 머물러 있음</li><li>전체 결과는 <strong>곧 공개할 예정</strong>이며, 현재 제공하</li></ul></div>…",
-    "createdAt": "2026-12-08T05:32:19.000+00:00",
-    "link": "https://news.hada.io/topic?id=38589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Longitudinal simulations for evaluating AI health agents",
-    "content": "<p>Longitudinal simulations for evaluating AI health agents</p>\n",
-    "createdAt": "2026-12-08T05:18:19.000+00:00",
-    "link": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "axis0",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구",
-    "content": "<div><p>macOS에서 만든 한글 파일명이 윈도우·리눅스·웹에서 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">ㅎㅏㄴㄱㅡㄹ</code>처럼 깨지는 문제를 해결하려고 만든 오픈소스 도구입니다. 지정한 폴더를 백그라운드에서 감시하다가 NFD 이름이 생기면 NFC로 바꿉니다. <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">brew install nfd2nfc</code> 후 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">nfd2nfc</code>를 실행하면 감시 서비스가 등록되고, 터미널 UI(마우스 지원)에서 감시 폴더를 고르면 됩니다.</p><p>2.0 때 이곳에 소개했었는데(https://news.hada.io/topic?id=26916), 이번에 3.0으로 메이저 업데이트를 하면서 다시 소개합니다.</p><p><strong>3.0에서 바뀐 점</strong></p><ul><li><strong>놓치는 파일 없애기:</strong> 폴더째 복사·이동·압축 해제된 </li></ul></div>…",
-    "createdAt": "2026-12-08T05:08:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=38587&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "ltlug",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함",
-    "content": "<div><ul><li>중고 매장에서 산 <strong>3달러짜리 Microsoft 티셔츠</strong> 뒷면의 주소가 열리지 않아 확인한 결과, 소유자가 없는 도메인이어서 직접 등록함</li><li><strong>defyallchallenges.com</strong>은 Microsoft가 2007년 시작한 Visual Studio 광고 캠페인에 사용했던 주소임</li><li>당시 캠페인은 <strong>비디오 게임</strong>으로 개발자가 겪는 어려움을 극적으로 보여줬으며, 해당 주소는 콘퍼런스 티셔츠에도 인쇄됨</li><li>캠페인이 끝난 뒤 <strong>도메인 등록이 만료</strong>됐지만, 새 소유자가 페이지를 만들면서 티셔츠에 적힌 주소가 다시 작동하게 됨</li><li>현재 사이트는 <strong>Microsoft와 무관한 개인 사이트</strong>이며, Microsoft</li></ul></div>…",
-    "createdAt": "2026-12-08T03:31:18.000+00:00",
-    "link": "https://news.hada.io/topic?id=38585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: LivePulse – 강연·세미나 당일을 한 화면으로 진행하는 도구 (질문·투표·수료증)",
-    "content": "<div><p>강연이나 사내 세미나를 맡으면 노트북 하나로 발표 자료, 질문 받는 도구, 투표 도구, 출석부를 오가게 됩니다. 그게 번거로워서 행사 당일 진행을 한 화면에 모은 도구를 만들었습니다.</p><ul><li>큐시트를 따라가며 발표 자료·청중 질문·투표 결과를 프로젝터 화면에 한 번에 띄웁니다</li><li>청중은 코드로 들어옵니다(앱 설치 없음). 질문과 투표를 올리고, 진행자는 질문을 승인·숨김·고정합니다</li><li>출석한 청중은 끝난 뒤 참여 수료증을 받습니다. QR 로 진위를 확인할 수 있습니다</li><li>결과 보고서는 엑셀로 받습니다</li><li>한국어·영어를 지원합니다</li></ul><p>지금은 모</p></div>…",
-    "createdAt": "2026-12-08T03:30:57.000+00:00",
-    "link": "https://news.hada.io/topic?id=38584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "heesanglee",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
-    "content": "<div><ul><li>Linux 커널의 IPv6 연결 추적 취약점 <strong>CVE-2026-139281</strong>은 인증 없이 상태 기반 iptables/nftables 규칙을 우회해 차단된 서비스에 접근할 수 있게 하며, 심각도는 <strong>CVSS 9.1</strong>임</li><li>IPv6 확장 헤더 체인이 길어지면 <strong>8비트 오프셋이 넘쳐</strong>, 연결 추적이 인식한 전송 계층 정보와 커널이 실제 전달하는 정보가 달라지는 것이 원인임</li><li>영향 범위는 <strong>IPv6 연결 추적을 활성화한 커널 2.6.15~7.3.x</strong>이며, IPv6 상태 기반 방화벽을 사용하는 Linux 서버, VM, 컨테이너가 잠재적 대상임</li><li>작성 시점에 <strong>공개 개념 증명(PoC)이나 실제 악용 보고는 없음</strong>. 다만 공</li></ul></div>…",
-    "createdAt": "2026-12-08T02:31:28.000+00:00",
-    "link": "https://news.hada.io/topic?id=38583&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Exit Signs: 주거용 프록시의 백홀 인프라 심층 분석",
-    "content": "<div><ul><li><strong>주거용 프록시(RESIP)</strong> 제공업체 17곳의 사용자 설치형 소프트웨어를 역공학해, 네트워크 운영자가 기존 <strong>플로 데이터</strong>만으로 프록시 출구 장치를 탐지하는 방법을 개발함</li><li>출구 장치가 고객 트래픽을 주고받는 <strong>백홀 서버</strong>를 추적해 8개월 동안 고유 IP 주소 3,900개를 식별하고, 지속적으로 갱신하는 업체별 탐지 목록을 구축함</li><li>대규모 <strong>국가 연구교육망(NREN)</strong> 에 적용한 결과 연결된 기관 고객의 약 80%에서 출구 장치를 발견했으며, 주간 및 학기별 트래픽 패턴은 주로 캠퍼스 내 개인 기기에서 실행될 가능성을 시사함</li><li>통지를 받은 72개 기</li></ul></div>…",
-    "createdAt": "2026-12-08T01:38:48.000+00:00",
-    "link": "https://news.hada.io/topic?id=38582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Ask HN: AI를 잘 쓰는 능력은 별 의미가 없을까요?",
-    "content": "<div><ul><li>지난달 직장에서 여러 목적의 <strong>AI 작업 방식</strong>을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐</li><li>AI 결과물의 품질은 <strong>사용자가 해당 분야를 얼마나 잘 아는지와 모델의 성능</strong>으로 거의 결정된다는 생각</li><li>위키, 그래프 데이터베이스, 프로젝트 관리 프레임워크, 스킬 등은 <strong>최종 결과물의 품질</strong>을 크게 좌우하지 않는 것 같음</li><li>하지만, <strong>작업 방식이 전혀 중요하지 않다는 뜻은 아님</strong><ul><li>선호하는 일 처리 방식이나 자주 반복해야 하는 작업 등 개인적인 필요와 관련이 있음</li><li>다만 <strong>사용자의 분야 지식과 모델</strong></li></ul></li></ul></div>…",
-    "createdAt": "2026-12-08T01:35:49.000+00:00",
-    "link": "https://news.hada.io/topic?id=38581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브",
-    "content": "<div><p>HappyWan (코드명 Black Falcon)의 45초 단일 생성 AI 영상 실사례 150개 이상과 크리에이터 원본 프롬프트를 한곳에 모은 오픈소스 저장소입니다.</p><ul><li><strong>GitHub 저장소:</strong> https://github.com/BeatAPI/awesome-happywan-prompts</li><li><strong>한국어 온라인 HD 갤러리 (네이티브 오디오 바로 재생):</strong> https://beatapi.io/ko/happywan-prompts</li></ul><h4>왜 정리했나요?</h4><p>5~10초짜리 클립을 이어 붙이는 방식과 달리, 45초 단일 생성에서는 추상적인 수식어만으로 후반부 캐릭터·소품·공간 일관성을 유지하기 어렵습니다. 실제 해외 크리에이터들이 공개한 150+ 클립(40초 </p></div>…",
-    "createdAt": "2026-12-08T01:33:26.000+00:00",
-    "link": "https://news.hada.io/topic?id=38580&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "beatapi",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "다단계 페이월이 전환율을 높일 수 있는 이유와 테스트 방법",
-    "content": "<div><ul><li><strong>다단계 페이월</strong>은 앱 구독의 혜택, 무료 체험 조건, 요금제를 여러 화면에 나눠 보여주고 마지막 화면에서 결제하도록 구성함</li><li>RevenueCat 데이터에서 앱별 페이월 조회 대비 체험 또는 구매 전환율의 중앙값은 <strong>다중 페이지 5.2%, 단일 페이지 2.7%</strong> 였지만, 동일 앱의 도입 전후 비교가 아니므로 개선을 보장하지 않음</li><li>화면 수보다 <strong>사용자의 어떤 의문을 해소할지</strong>가 중요하며, 추가 화면은 기능 홍보뿐 아니라 체험 종료 시점과 과금 조건을 명확히 해 신뢰를 쌓는 데 쓰임</li><li>성과는 초기 체험 시작률보다 <strong>환불 반영 후 사용자당 평균 매출(A</strong></li></ul></div>…",
-    "createdAt": "2026-12-08T00:40:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=38575&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
@@ -701,17 +712,6 @@
     "site": {
       "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
       "name": "Korean FE article"
-    }
-  },
-  {
-    "title": "Ladybird Alpha",
-    "content": "<p>Andreas Kling:</p>\n\n\n\n<blockquote>\n<p><a href=\"https://ladybird.org/posts/alpha/\" target=\"_blank\" rel=\"noopener noreferrer\">Ladybird is a browser with a new engine.</a> The engine is our own, built from the ground up, and not a fork. The browser around it is modest, but functional.</p>\n\n\n\n<p>This is an alpha, so some websites won’t work, and it will crash sometimes. When that happens, tell us!</p>\n</blockquote>\n\n\n\n<p>We lost Opera as a browser engine in 2013. We lost Edge’s browser engine in 2018. Firefox has long felt like it’s teetering. Browser engine diversity has been on the decline, until now. </p>\n<p>The post <a href=\"https://blog.master.dev/ladybird-alpha/\" target=\"_blank\" rel=\"noopener noreferrer\">Ladybird Alpha</a> appeared first on <a href=\"https://blog.master.dev\" target=\"_blank\" rel=\"noopener noreferrer\">Master.dev Blog</a>.</p>\n",
-    "createdAt": "2026-11-24T13:38:05.000+00:00",
-    "link": "https://blog.master.dev/ladybird-alpha/",
-    "author": "Chris Coyier",
-    "site": {
-      "id": "fd3f6775-a498-4f0d-87e0-02232bcea21f",
-      "name": "Frontend Masters Boost"
     }
   },
   {
