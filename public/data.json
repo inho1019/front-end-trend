@@ -1,5 +1,104 @@
 [
   {
+    "title": "Git, 3.0 출시 준비 중",
+    "content": "<div><ul><li><strong>Git 3.0</strong>은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 <strong>SHA-256</strong>으로 변경할 계획임</li><li>현재 SHA-256 저장소와 SHA-1 저장소 간에는 <strong>푸시/풀이 불가능</strong>하며, 기존 저장소의 해시 형식을 제자리에서 변환하는 방법도 공식적으로 지원하지 않음</li><li>두 해시 형식의 객체 ID를 연결하는 <strong>변환 테이블</strong>로 상호운용성을 확보하는 방안을 논의 중이지만, 3.0 출시 전 충분한 테스트 시간을 확보할 수 있을지는 불확실함</li><li>Git 3.0에서는 참조 저장 방식도 <strong>reftable</strong>로 변경하고, 일부 훅 실행을 제한하며 폐기 예정 명령어 두 개를 제</li></ul></div>…",
+    "createdAt": "2026-12-19T10:02:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=39298&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Ask HN: 오픈 모델 개선에 어떻게 기여할 수 있을까요?",
+    "content": "<div><ul><li>Anthropic이 <strong>사전학습 연구</strong>에 제한을 둔 것을 계기로, 개인이 <strong>오픈 모델 개선</strong>에 어떻게 기여할 수 있을지 궁금함</li></ul></div>",
+    "createdAt": "2026-12-19T09:32:01.000+00:00",
+    "link": "https://news.hada.io/topic?id=39297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "새 LiteRT 가속기로 데스크톱에서 Gemma 4 더 빠르게 실행하기",
+    "content": "<div><ul><li>Google의 온디바이스 추론 런타임 <strong>LiteRT</strong>에 NVIDIA TensorRT RTX, Apple Core AI, Intel OpenVINO 기반의 GPU/NPU 가속 백엔드 3종이 추가됨</li><li>GeForce RTX 5080에서 Gemma 4 26B-A4B를 64k 컨텍스트로 실행한 결과, llama.cpp 대비 <strong>프리필은 1.6배, 디코딩은 1.4배</strong> 빨라졌으며 최대 256k 컨텍스트를 지원함</li><li>M4 Pro 탑재 MacBook Pro의 <strong>Apple Neural Engine</strong>에서 Gemma 4 E2B로 긴 문서를 요약하면 LiteRT 기본 GPU 백엔드보다 1.5배 빠르고 에너지 소비량은 13.2분의 1로 줄어듦</li><li>Intel Core Ultra 9 386H의 <strong>NPU</strong>에서 Gemma 4 12B를 실행하면</li></ul></div>…",
+    "createdAt": "2026-12-19T08:40:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=39296&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "‘모두 거부’ 선택을 받아들인 웹사이트의 42%가 이후에도 추적기를 불러옴",
+    "content": "<div><ul><li>OpenDingo가 EU에서 웹사이트 <strong>40,215개</strong>를 조사한 결과, 쿠키 배너의 ‘모두 거부’ 클릭이 정상 처리된 9,260개 중 <strong>3,877개</strong>가 이후에도 주요 추적 서비스를 불러옴</li><li>방문자가 동의 여부를 선택하기 전에 이미 추적기를 불러온 사이트는 <strong>전체의 49.5%</strong> 로, 쿠키 배너가 있는 사이트에서는 이 비율이 59.5%에 달함</li><li>거부 전에 불러온 추적기를 거부 후에도 다시 불러온 비율은 <strong>HubSpot 87%, Microsoft Clarity 79%, Google Analytics 46%</strong> 였음 {b:87,79,46}</li><li>EU 및 유럽경제지역(EEA) 국가 도메인을 사용하는 사이트의 <strong>거부 후 추적 비율은 34%</strong></li></ul></div>…",
+    "createdAt": "2026-12-19T08:37:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=39295&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: Swiftal 0.14.0 &amp; Cydeck 1.10.1 - 백그라운드 Metal Liquid Glass와 프로세스 경계 입자 업데이트",
+    "content": "<div><p>백그라운드 스레드 레이아웃 기반 Metal 선언형 UI 키트 Swiftal 0.14.0과, 이를 실제 macOS 메뉴 막대·HUD 하드웨어 모니터로 구현한 Cydeck 1.10.1을 함께 공개합니다.</p><p>요즘 코딩 에이전트와 함께 두 프로젝트를 다듬고 있는데, 구현 속도가 너무 빨라 만든 저도 가끔 제 저장소를 따라잡느라 당황할 때가 있습니다. 최근에는 기능을 더 붙이는 것보다 벤치마크, 회귀 테스트, 문서를 구현 속도에 맞춰 유지하는 쪽에 더 신경을 쓰고 있습니다.</p><h4>1. 업데이트 연출과 프로세스 경계 Metal 핸드오프 (Cydeck 1.10.1)</h4><p>놀라지 마세요. 이 분</p></div>…",
+    "createdAt": "2026-12-19T06:21:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=39294&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "oozoofrog",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Bongo Cat - 키보드로 봉고와 여러 악기를 연주하는 웹사이트",
+    "content": "<div><ul><li>키보드의 <strong>A와 D 키</strong>로 Bongo Cat처럼 봉고를 두드릴 수 있음</li><li><strong>심벌즈, 카우벨, 탬버린</strong>도 각각 지정된 키로 연주할 수 있음</li><li><strong>피아노</strong>는 숫자 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">1</code>부터 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">0</code>까지 사용함</li><li><strong>마림바</strong>는 영문 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Q</code>부터 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">P</code>까지 사용함</li><li><strong>스페이스바</strong>를 누르면 고양이 울음소리가 남</li></ul><hr><h2>악기별 키보드 조작법</h2><ul><li><strong>봉고</strong>는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">A</code>와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">D</code> 키로 연주함</li><li>심벌즈는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">C</code>, 카우벨은 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">F</code>, 탬버린은 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">B</code> 키로 연주함</li><li><strong>피아노와 마림바</strong>는 각각 키보드의 한 줄을 사용함 <ul><li>피아노는 숫자 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">1</code>~<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">9</code>와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">0</code>을 사용함</li><li>마림바는 영문 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Q</code>부터 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">P</code>까지 사용함</li></ul></li><li><strong>고양이 울음소리</strong>는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">SPACE</code> 키로 낼 수 있음</li></ul><h2>화면 조작 메뉴</h2><ul><li>봉고, 키</li></ul></div>…",
+    "createdAt": "2026-12-19T05:37:19.000+00:00",
+    "link": "https://news.hada.io/topic?id=39292&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Anthropic, Claude를 활용한 AI 연구에 대한 안전장치 확대",
+    "content": "<div><ul><li>Anthropic은 차기 Opus 모델부터 연구 대상 모델의 크기와 관계없이 <strong>대규모 언어 모델(LLM) 사전학습 연구</strong>를 차단할 예정임</li><li>Claude Fable 5.2 출시 이후 공개 모델의 학습 방식도 바꿔, LLM 연구개발 역량이 <strong>Claude Opus 5.5 수준</strong>을 크게 넘어서지 않도록 역량 향상 속도를 늦추고 있음</li><li>AI가 더 적은 연산으로 강력한 모델을 만드는 <strong>알고리듬</strong>을 찾아내면, 안전장치 없는 모델이 확산되거나 AI 발전이 인간의 통제를 벗어날 수 있다는 판단임</li><li>요청이 차단되면 사용자에게 알리고 <strong>이전 Claude 모델</strong>에서 작업을 이어갈 수 있도록 함. 일반 코</li></ul></div>…",
+    "createdAt": "2026-12-19T05:34:19.000+00:00",
+    "link": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Immich v4.0 - FUTO Backups로 클라우드 백업 지원",
+    "content": "<div><ul><li><strong>FUTO Backups</strong> 공개 베타를 통합해 현재 무료로 클라우드 백업을 이용할 수 있으며, 2027년 1월 중 월 3달러부터 유료화할 예정임</li><li><strong>패스키 로그인</strong>을 지원하고, Apprise 연동으로 Signal, Discord, Telegram 등 200개 이상의 서비스를 통해 알림을 받을 수 있음</li><li>서버의 이미지 처리 방식을 개편해 RAW를 비롯한 호환 이미지에서 <strong>HDR 미리보기</strong>를 생성할 수 있으며, 현재 HDR 표시는 웹에서만 지원함</li><li>Rust 기반 파일 탐색 모듈을 적용해 변경 사항이 없는 외부 라이브러리의 재스캔 속도가 자체 측정 기준 <strong>최대 14배</strong> 빨라지고 메모리 사용량도</li></ul></div>…",
+    "createdAt": "2026-12-19T04:33:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39290&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Redis, GitHub 침해 확인… 공격자가 탈취한 계정으로 패키지 서명 키 보관 환경까지 접근",
+    "content": "<div><ul><li>공격자가 <strong>Redis 엔지니어 2명의 GitHub 계정</strong>을 탈취해 공개 저장소 최소 9곳에 CI 시크릿을 빼내는 GitHub Actions 워크플로를 추가함</li><li>침해된 빌드 환경 중 한 곳에는 <strong>Redis APT 저장소 서명용 개인 키</strong>가 있었으나, 키 자체의 유출 여부는 확인되지 않았고 소프트웨어 변조 증거도 발견되지 않음</li><li>Redis는 이번 공격으로 <strong>고객 데이터베이스 26개에서 백업 데이터 8.4MB</strong>가 유출됐다고 확인함</li><li>Redis가 기존 서명 키를 폐기하고 <strong>AWS KMS에서 생성한 APT/RPM 전용 키</strong>로 교체하면서 기존 키를 고정해 둔 Docker 이미지와 CI 파이프라인에서 패키</li></ul></div>…",
+    "createdAt": "2026-12-19T03:33:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39289&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
     "content": "<div><p>Claude에서 네이버 메일을 찾아 읽고, 네이버 캘린더 일정을 조회·등록하고, 일정 장소까지 몇 시에 나서야 하는지 물어볼 수 있게 해 주는 MCP 서버입니다. Claude 데스크톱에서는 Releases의 설치 파일(.mcpb)을 더블클릭한 뒤 네이버 아이디와 애플리케이션 비밀번호만 넣으면 메일과 캘린더를 바로 쓸 수 있습니다. 다른 MCP 클라이언트는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">npx naver-mcp setup</code>으로 설정합니다.</p><p>제가 개인 메일과 일정을 네이버에서 관리하는데, 검색 API나 NAVER WORKS용 MCP는 있어도 개인 네이버 메일·캘린더를 다루는 것은 찾지 못해 직접 만들었습니다. 네이버가 공식으로 열어 둔 IMAP, SMTP, CalDAV, 네이버 클라우드 Maps만 사용하고, 메일 발송과 일정 삭제는 기본으로 꺼 두었습니다.</p><p>만들면서 확인한 네이버 쪽 동작 중 같은 서비스를 다루는 분께 도움이 될 만한 것만 적습니다.</p></div>…",
     "createdAt": "2026-12-19T02:06:23.000+00:00",
@@ -114,105 +213,6 @@
     "content": "<div><ul><li>금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 <strong>Abraham Thomas</strong>가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리</li><li>Claude Code는 소프트웨어 엔지니어들이 매일 직접 쓰며 다듬은 제품으로, 다른 산업에서 같은 성과를 내려면 현장마다 다른 예외와 업무 관행을 파악해야 함</li><li>스타트업은 <strong>경쟁사 모델까지 작업별로 조합</strong>하고 더 나은 모델이 나올 때마다 교체해 모델 기업 간 경쟁을 제품 개선에 활용할 수 있음</li><li>Claude로 업무 도구를 직접 만든 한 CFO도 회사가 커지자 장애를 알아챌 수 있을지, 보안</li></ul></div>…",
     "createdAt": "2026-12-19T01:20:02.000+00:00",
     "link": "https://news.hada.io/topic?id=39276&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
-    "content": "<div><ul><li>Battery Ventures의 <strong>2026 AI 현황 보고서</strong>에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는 5분의 1 수준이었음</li><li>AI 기업은 시장 수요를 확인한 뒤에도 <strong>모델 추론 비용과 고객사에 엔지니어를 배치하는 비용</strong>을 낮춰야 사업 규모를 키울 수 있다고 분석함</li><li>2026년 11월 Vercel AI Gateway에서 오픈웨이트 모델이 차지한 비중은 <strong>토큰 처리량의 66%, 지출액의 27%</strong> 였음</li><li>2026년 1~9월 미국 벤처투자액의 43%가 OpenAI, Anthropic, Databricks 세 곳에 집중됨</li></ul></div>…",
-    "createdAt": "2026-12-19T01:10:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39275&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
-    "content": "<div><ul><li>HashiCorp 공동 창업자이자 Ghostty 개발자인 Mitchell Hashimoto는 AI 시대에는 신입 엔지니어도 관리자처럼 <strong>어떤 일을 맡기고 어디에 직접 개입할지</strong> 판단해야 한다고 봄</li><li>AI가 작성한 코드를 얼마나 읽을지는 <strong>요구사항이 얼마나 명확한지, 결과를 독립적으로 검증할 수 있는지</strong>에 따라 달라짐</li><li>터미널 앱 Rex에서 다른 구현과 동작을 대조할 수 있는 Swift 바인딩은 거의 읽지 않지만, 여러 제품의 기반인 libghostty는 모든 변경을 검토하며 AI가 작성한 코드에서 거의 매번 논리적 문제를 발견한다고 함</li><li><strong>수십 개의 에이전트</strong>를 동시에 돌</li></ul></div>…",
-    "createdAt": "2026-12-19T01:00:03.000+00:00",
-    "link": "https://news.hada.io/topic?id=39274&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "하루 100만 개가 넘는 샌드박스를 실행하는 Microsoft AI 에이전트 플랫폼의 내부 구조",
-    "content": "<div><ul><li>Microsoft는 AI 에이전트를 위해 <strong>하루 100만 개가 넘는 샌드박스</strong>를 실행하며, Agent 365로 에이전트 5,000만 개 이상을 관리함</li><li>에이전트가 잘못된 지시를 따르더라도 권한이나 평가 기준을 스스로 바꿀 수 없도록 <strong>통제 장치를 에이전트 밖에</strong> 둠</li><li>Windows 11의 <strong>MXC</strong>는 에이전트가 접근할 수 있는 파일과 네트워크를 제한하고, Azure의 <strong>Agent Grid</strong>는 단기 인증서로 호출 주체를 확인해 샌드박스 밖에서 도구 호출을 검사함</li><li>PostgreSQL 기반 <strong>HorizonDB</strong>는 쓰기를 처리하는 주 서버를 하나로 유지하면서 로그 복제와 테이블 갱신을 스토리지 계층</li></ul></div>…",
-    "createdAt": "2026-12-19T00:50:03.000+00:00",
-    "link": "https://news.hada.io/topic?id=39270&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Luigi Mangione, 징역 35년 선고받아",
-    "content": "<div><ul><li>미국 연방법원이 UnitedHealthcare CEO Brian Thompson을 총으로 살해한 Luigi Mangione에게 <strong>살해 목적의 스토킹 혐의 2건</strong>으로 <strong>징역 35년 5개월</strong>을 선고함</li><li>검찰과 피해자 유족은 <strong>종신형</strong>을, 변호인단은 최대 25년형을 요청했으며, 재판부는 범행이 테러에 해당한다는 검찰의 주장을 받아들이지 않음</li><li>미국 의료 시스템에 불만을 품은 일부 시민에게 영웅으로 떠올랐던 Mangione는 법정에서 <strong>자신은 영웅이 아니며</strong> 의료 개혁을 위해서라도 폭력을 정당화할 수 없다며 범행을 후회함</li><li>재판부는 <strong>정치적 목적의 표적 살해</strong>를 용납할 수 없다며, Man</li></ul></div>…",
-    "createdAt": "2026-12-19T00:41:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=39269&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Kandinsky ImageSR 2.0 - 이미지 화질을 개선하고 최대 4배까지 확대하는 AI 모델",
-    "content": "<div><ul><li>저해상도 이미지의 디테일을 복원하고 해상도를 높이는 오픈소스 <strong>이미지 초해상도(Super-Resolution) 모델</strong></li><li><strong>원래 해상도를 유지하면서 화질만 개선</strong>하거나 가로와 세로를 각각 2배 또는 4배로 확대 가능</li><li>원본에 새로운 디테일을 얼마나 추가할지 결정하는 <strong>Creativity 값을 0~8단계로 조절</strong></li><li>큰 이미지를 여러 타일로 나눠 처리하는 방식 지원</li><li>H100 80GB GPU 테스트에서 1024×1024 이미지를 4096×4096으로 확대하는 데 최적화 적용 시 <strong>4.04초 소요</strong>, 최대 VRAM 사용량은 9.35GiB</li><li>Hugging Face Diffusers와 ComfyUI에서 실행 가능</li><li>동영상의 해상</li></ul></div>…",
-    "createdAt": "2026-12-19T00:40:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39268&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Muse Glimmer 1.5 - Mac이나 소비자용 GPU 한 장으로 실행하는 Meta의 30B 멀티모달 모델",
-    "content": "<div><ul><li>Meta가 코딩과 에이전트 작업에 특화한 <strong>300억 파라미터 멀티모달 모델 Muse Glimmer 1.5</strong>의 가중치를 Apache 2.0 라이선스로 공개함</li><li><strong>Mac</strong>이나 소비자용 GPU 한 장을 장착한 PC에서 로컬로 실행할 수 있으며, 지원 기종에 따라 양자화 버전을 선택할 수 있음</li><li>화면을 보고 연결된 도구로 앱을 조작하거나, 문서를 읽고 필요한 정보를 추출할 수 있음</li><li>에이전트가 메모리를 직접 관리하고 <strong>재시작 후에도 작업 상태를 유지</strong>해 몇 시간에 걸친 작업을 이어갈 수 있음</li><li>Meta가 공개한 에이전트 평가 5종과 코딩 평가 3종에서 모두 비교 모델 4종을 앞</li></ul></div>…",
-    "createdAt": "2026-12-19T00:38:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=39267&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Quiet - 마크다운과 화이트보드를 결합한 가볍고 빠른 로컬 노트 앱",
-    "content": "<div><ul><li><strong>Rust와 GPUI로 구현한 경량·고성능 마크다운 노트 앱</strong>으로, 모든 노트를 로컬 파일로 관리하며 글과 그림을 한 문서에서 편집 가능</li><li>Electron이나 WebView 없이 GPU로 UI를 직접 렌더링하며, 다운로드 크기는 <strong>macOS 약 18MB, Windows 약 14MB</strong></li><li><strong>노트 중간에 화이트보드를 삽입</strong>해 문서를 쓰다가 같은 자리에서 구조도를 그리거나 손글씨로 메모 가능</li><li>Excalidraw를 이식해 도형을 옮겨도 연결된 화살표가 따라오며 이미지, 스티커 메모, 자유 그리기 지원</li><li>제목, 목록, 인용문 등의 마크다운 문법을 입력하면 편집 화면에 바로 반영</li><li>사이드바의 </li></ul></div>…",
-    "createdAt": "2026-12-19T00:30:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39266&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "1983년산 터미널이 드러낸 systemd의 시스템 정보 노출 문제",
-    "content": "<div><ul><li>1983년산 <strong>ADDS Viewpoint/3A+</strong> 터미널로 Debian을 부팅하자 알 수 없는 문자열이 쏟아지고, 로그인한 뒤에는 Bash 프롬프트까지 뒤엉킴</li><li>원인은 <strong>systemd가 설치한 Bash 스크립트</strong>로, 프롬프트를 표시하거나 명령을 실행할 때 시스템 식별자와 현재 작업 디렉터리 등을 터미널에 전달함</li><li>명령의 시작과 끝, 실행 환경을 알리는 <strong>OSC 3008</strong> 제어 코드를 이 터미널이 해석하거나 무시하지 못해 내용이 화면에 그대로 찍힘</li><li>같은 정보가 터미널 세션 로그에도 남을 수 있으며, 출력한 프로그램을 인증하지 않아 터미널이 표시하는 권한이나 작업 위치</li></ul></div>…",
-    "createdAt": "2026-12-19T00:08:23.000+00:00",
-    "link": "https://news.hada.io/topic?id=39264&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "ADHD 시뮬레이터",
-    "content": "<div><ul><li>ADHD 당사자인 기자들의 경험과 <strong>20명과의 인터뷰</strong>를 바탕으로 만든 시뮬레이터로, 커피 한 잔을 만들며 ADHD가 일상에 미치는 영향을 체험할 수 있음</li><li>ADHD의 핵심은 주의력 자체의 부족보다 <strong>원하는 대상에 주의를 기울이거나 그로부터 주의를 돌리기 어렵다</strong>는 데 있음</li><li>평범한 일도 수많은 작은 과제로 느껴지고, 끊임없는 내면의 독백과 외부 자극 속에서 <strong>중요한 일보다 흥미로운 일</strong>에 주의가 쏠리기 쉬움</li><li>거절당했다는 느낌이나 수치심이 감당하기 어려울 만큼 커지면, 해야 할 일을 알고 하고 싶어도 실행하지 못하는 <strong>과제 마비</strong> 상태에 </li></ul></div>…",
-    "createdAt": "2026-12-19T00:05:23.000+00:00",
-    "link": "https://news.hada.io/topic?id=39263&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
