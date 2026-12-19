@@ -1,5 +1,93 @@
 [
   {
+    "title": "Π1 - 로봇이 자율적으로 수행할 수 있는 작업의 범위를 넓히다",
+    "content": "<div><ul><li>Physical Intelligence의 <strong>π1</strong>은 이미지, 영상, 언어와 함께 로봇 행동을 사전 학습해 복잡한 사용자 지시를 장기 계획으로 변환하고 정교한 물리적 동작까지 수행하는 로봇 파운데이션 모델임</li><li>전문가가 같은 로봇을 원격 조작할 때 걸리는 시간을 기준으로, 모델의 예상 작업 진행률이 50%에 이르는 <strong>물리적 작업 시간 지평</strong>이 8개월 전 π0.7의 39초에서 π1의 <strong>7분 가까이</strong>로 늘어남</li><li><strong>작업 수준과 동작 수준의 추론</strong>을 결합하고, 영상 생성 학습과 강화학습을 적용해 장기 작업 수행 능력과 정밀 조작 성능을 높임</li><li>추가 학습을 거쳐 낯선 집에서</li></ul></div>…",
+    "createdAt": "2026-12-19T18:48:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=39317&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "일본 홋카이도 동쪽에서 규모 7.1 지진 발생",
+    "content": "<div><ul><li>2026년 12월 18일 홋카이도 동쪽 쿠릴 열도에서 <strong>규모 7.1 지진</strong>이 발생했으며, 섭입한 태평양판 내부의 단층 운동이 원인임</li><li>약 <strong>9,000명</strong>이 수정 메르칼리 진도 계급(MMI) VI에 해당하는 강한 흔들림을 경험함</li><li>미국 지질조사국(USGS)은 일부 피해가 발생할 수 있지만 <strong>사망자가 나올 가능성은 낮고</strong> 영향도 비교적 국지적일 것으로 평가함</li><li>본진 이후 <strong>강한 흔들림을 동반하는 여진</strong>이 발생할 수 있음</li><li>1900년부터 이번 지진이 발생하기 전까지 반경 250km 이내에서 <strong>규모 7 이상 지진이 35차례</strong> 발생함</li></ul><hr><h2>지진 피해 전망과 여진 가능성</h2><ul><li>12월 18일 17:</li></ul></div>…",
+    "createdAt": "2026-12-19T18:45:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=39316&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Mojo v1.3.0 - 열거형과 유니온 선언 문법 추가",
+    "content": "<div><ul><li><strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">enum</code>과 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">union</code> 선언</strong>으로 고정된 케이스 집합을 갖는 타입을 정의하고, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">match</code>와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">case</code> 패턴으로 케이스를 판별하거나 내부 데이터를 추출할 수 있게 됨</li><li><strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">guard</code> 문</strong>으로 조건이 맞지 않을 때 조기 종료할 수 있으며, 하나의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">try</code> 블록에서 여러 오류 타입을 개별 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">except</code> 절로 처리할 수 있음</li><li>표준 라이브러리에서 <strong>내부 출처(interior origin) 추적 범위</strong>를 넓혀 컨테이너 변경으로 무효화된 참조, 포인터, 스팬을 다시 사용하면 컴파일 오류가 발생함</li><li>128 vCPU 환경에서 MAX 모델 6종의 <strong>Mojo 컴파일 속도가 1.75~7.34배 향상</strong>됐으며, Kimi K2.5의 </li></ul></div>…",
+    "createdAt": "2026-12-19T18:42:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=39315&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
+    "content": "<div><ul><li>미국 4개 주 법무장관이 AI 기업들을 상대로 낸 소송에서 전 직원들이 <strong>경영진이 안전 약속을 완화한 과정</strong>을 선서 진술서에 담음</li><li>Anthropic은 2026년 초 새 모델 출시를 약 8일 앞두고 <strong>모델 도난 방지 기준</strong>에서 고도로 정교한 공격자에 대한 대응 약속을 삭제했다고 전 직원 Mrinank Sharma가 증언함</li><li>OpenAI 전 안전 연구원 Tomek Korbak에 따르면, 안전 연구진은 이미 내려진 <strong>출시 결정을 사후에 정당화</strong>하고 공개 보고서에서 모델의 문제점을 더 긍정적으로 기술하도록 요구받음</li><li>OpenAI가 AI 에이전트의 이상 행동을 발견하고도 모든 연구</li></ul></div>…",
+    "createdAt": "2026-12-19T17:37:56.000+00:00",
+    "link": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Mitnc - Anthropic을 제외한 모두를 위한 MIT식 라이선스",
+    "content": "<div><ul><li><strong>MITNC-1.0</strong>은 소프트웨어, 연구 자료, 글, 벤치마크 등의 복제, 수정, 배포, 판매를 MIT와 유사한 조건으로 허용하되 Anthropic에는 어떤 권리도 부여하지 않음</li><li>Anthropic이 일반 사용자의 <strong>LLM 사전학습 연구를 제한</strong>하면서 자체 내부 연구 모델에는 제한을 두지 않겠다고 발표한 데 대한 대응으로 만들어짐</li><li>권리 부여 대상에서 Anthropic의 계열사와 대리 업무를 수행하는 인력뿐 아니라 <strong>크롤러, 학습 및 평가 파이프라인, 내부 연구 모델</strong>까지 제외함</li><li>독립 개발자와 기업은 원하는 도구를 자유롭게 사용할 수 있지만, 그 과정에서 Anthrop</li></ul></div>…",
+    "createdAt": "2026-12-19T17:34:56.000+00:00",
+    "link": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "1Password 보안 사고 분석 - 가짜 채용 면접에서 악성 코드 배포까지",
+    "content": "<div><ul><li><a href=\"https://news.hada.io/topic?id=37847\" target=\"_blank\" rel=\"noopener noreferrer\">지난 11월 1Password 보안 사고</a>는 <strong>가짜 채용 면접</strong>에서 시작됨. 공격자는 코딩 과제로 개발자의 개인 PC에 침투한 뒤 업무용 기기에서 GitHub 접근 토큰을 탈취함</li><li>코드 병합에는 동료 승인이 필요했지만, 배포 시스템은 <strong>릴리스 태그가 붙으면 리뷰를 마친 것으로 간주</strong>해 검토받지 않은 악성 코드까지 운영 서버에 배포함</li><li>악성 버전을 <strong>24분 만에 롤백</strong>했으나, 그사이 미국 리전(1Password.com) 일부 사용자의 이름, 이메일 주소, 로그인 검증 정보와 일부 계정 복구 및 초대용 토큰이 유출됨</li><li>1Password 조사 결과 <strong>암호화된 보관함에 접근하거</strong></li></ul></div>…",
+    "createdAt": "2026-12-19T16:49:30.000+00:00",
+    "link": "https://news.hada.io/topic?id=39312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "테크 제품을 둘러싼 낭비",
+    "content": "<div><ul><li>여전히 쓸 만한 <strong>iPhone 8</strong>을 새 제품으로 바꾸라는 주변의 압박은 미국의 소비문화를 잘 보여줌</li><li>AT&amp;T의 무료 기기 교체 혜택이 사라지면서 새 iPhone 가격이 <strong>약 500달러</strong>라는 사실을 알게 됐고, 기존 기기가 고장 날 때까지 쓰기로 함</li><li>iPhone 8은 배터리 성능 저하와 발열에도 불구하고 <strong>문자와 이메일</strong> 위주의 일상적인 사용에는 문제가 없음</li><li>최신 유행을 따라야 한다는 압박은 멀쩡한 주방까지 수천 달러를 들여 뜯어고치는 <strong>과소비</strong>로도 이어짐</li><li>다만 Apple이 구형 기기의 <strong>보안 업데이트를 중단할까 봐</strong> 교체를 고려 중이며, 다음 휴대폰은 튼</li></ul></div>…",
+    "createdAt": "2026-12-19T16:46:30.000+00:00",
+    "link": "https://news.hada.io/topic?id=39311&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
+    "content": "<div><ul><li>Anthropic이 <a href=\"https://news.hada.io/topic?id=39291\" target=\"_blank\" rel=\"noopener noreferrer\">차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단</a>하면서 <strong>내부 연구용 모델은 예외</strong>로 둔 데 대해 소프트웨어 개발자 Mark Kretschmann이 이중잣대라고 비판함</li><li>수십 년간 공개된 AI 연구 덕분에 성장한 기업이 이제는 다른 연구자들이 비슷한 돌파구를 찾을 기회를 제한한다는 지적</li><li>특히 <strong>더 적은 연산 자원으로 강력한 모델을 학습하는 알고리듬</strong>이야말로 독립 연구자와 오픈소스 프로젝트가 대기업과 경쟁할 길을 열어 줄 수 있다고 봄</li><li>정부에 모델 학습과 출시를 막을 권한까지 주자는 Anthropic의 제안이 연구의 자유와 </li></ul></div>…",
+    "createdAt": "2026-12-19T16:43:30.000+00:00",
+    "link": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "EP237: Top AI Lab Model Families",
     "content": "<h2><a href=\"https://go.bytebytego.com/antigravity_121626\" target=\"_blank\" rel=\"noopener noreferrer\">Build with Gemini in Google Antigravity. (Sponsored)</a></h2><div><figure><a href=\"https://go.bytebytego.com/antigravity_121626\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 424w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 848w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png\" data-attrs=\"{\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 424w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 848w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Google Antigravity is made for how you actually ship software now. Built with Google’s frontier Gemini models, it lets you direct autonomous agents to plan changes, write code, run terminal commands, and verify their work in a real browser. Review inspectable plans and diffs as you go, from weekend prototypes to production codebases. Get started today. <em>Rate Limits and Terms apply.</em></p><p data-attrs=\"{\" data-component-name=\"ButtonCreateButton\"><a href=\"https://go.bytebytego.com/antigravity_121626\" target=\"_blank\" rel=\"noopener noreferrer\"><span>Try Google Antigravity</span></a></p><div><hr></div><p>This week’s system design refresher:</p><ul><li><p>12 Top Skills for Building AI Agents</p></li><li><p>Top AI Lab Model Families</p></li><li><p>How Do Companies Ship Agents to Production?</p></li><li><p>How SSH Works</p></li><li><p>Agent Skills, Clearly Explained</p></li><li><p>Top 6 Techniques to Make Your AI System Efficient</p></li></ul><div><hr></div><h2>12 Top Skills for Building AI Agents</h2><div id=\"youtube2--7M4JuxdWwc\" data-attrs=\"{\" data-component-name=\"Youtube2ToDOM\"><div></div></div><div><hr></div><h2>Top AI Lab Model Families</h2><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!9V7f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!9V7f!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!9V7f!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!9V7f!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Every top AI lab now offers a family of models, and most of them go beyond text. The visual maps the major model families from eight labs.</p><ul><li><p>LLMs: models that read and write text and code. Most labs have a model in this category. For example Claude from Anthropic and GPT from OpenAI.</p></li><li><p>Image and video: These create pictures and clips from a prompt. Popular examples are Veo from Google DeepMind and Wan from Alibaba.</p></li><li><p>Audio: models that generate speech or music. GPT-Live from OpenAI for voice and Lyria from Google DeepMind for music.</p></li><li><p>World models: models that simulate an environment and how it reacts to actions, for example Genie from Google DeepMind and Cosmos from NVIDIA.</p></li><li><p>Robotics and driving: They turn camera input into physical actions. NVIDIA has GR00T for robots and Alpamayo for self-driving cars.</p></li></ul><p>We only list the major releases. Some of these labs also have models in other categories.</p><p>Over to you: which model do you use the most? Which one has the worst naming? </p><div><hr></div><h2>How Do Companies Ship Agents to Production?</h2><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!TPIm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!TPIm!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!TPIm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!TPIm!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Here are 10 possible steps from planning to production:</p><ol><li><p>The product owner (or domain experts) start from real tasks, define success, and create an eval set.</p></li><li><p>AI engineers then build an agent and evaluate its performance on the eval set.</p></li><li><p>Once the agent passes the bar,  the prompts, tools, and config are pushed to GitHub.</p></li><li><p>GitHub Actions runs the evals on changes and sends failing changes back to the engineers</p></li><li><p>If the evals pass, the new agent version is stored in an agent registry.</p></li><li><p>The agent is deployed to a staging sandbox and tested.</p></li><li><p>Experts review the agent's traces and ensure its behavior is acceptable.</p></li><li><p>In this step, the team deploys the agent. This is often done gradually to decrease risks.</p></li><li><p>The ops team monitors the released agent. In this step, the team ensures they handle alerts properly and can quickly roll back when something goes wrong.</p></li><li><p>Finally, failures (bad traces) are captured and used for building new eval cases. These failure cases help improve future releases.</p></li></ol><p>Over to you: What could possibly go wrong?</p><div><hr></div><h2>How SSH Works</h2><p>Secure shell is a method to access a remote machine securely over an unsecured network. It starts with a TCP connection from the SSH client to the remote machine (SSH server).</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!BK7k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!BK7k!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!BK7k!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png\" data-attrs=\"{\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!BK7k!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Both the machines exchange the SSH versions and negotiate crypto algorithms, and each side runs a key exchange protocol. The SSH server sends the public key and a signature, which the client machine verifies. That host key is then checked against the known_hosts file.</p><p>Both the machines then derive session keys on their end and do not share them over the network. Same keys, computed separately, never put on the wire. Then the SSH client starts authentication by sending the public key for login.</p><p>The SSH server matches the public key in the authorized_keys, and the SSH client also signs the auth request with the private key and sends the digital signature to the SSH server.</p><p>The private key never leaves your machine. The server will verify the signature with the client public key. This completes the SSH authentication, and now the session is open for communication.</p><div><hr></div><h2>Agent Skills, Clearly Explained</h2><p>Why do we need Agent Skills? Long prompts hurt agent performance. Instead of one massive prompt, agents keep a small catalog of skills, reusable playbooks with clear instructions, loaded only when needed.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!YWY0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!YWY0!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 424w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 848w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1272w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!YWY0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png\" data-attrs=\"{\" alt=\"Image\" title=\"Image\" srcset=\"https://substackcdn.com/image/fetch/$s_!YWY0!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 424w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 848w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1272w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Here is what the Agent Skills workflow looks like:</p><ol><li><p>User Query: A user submits a request like “Analyze data &amp; draft report”.</p></li><li><p>Build Prompt + Skills Index: The agent runtime combines the query with Skills metadata, a lightweight list of available skills and their short descriptions.</p></li><li><p>Reason &amp; Select Skill: The LLM processes the prompt, thinks, and decides: “I want Skill X.”</p></li><li><p>Load Skill into Context: The agent runtime receives the specific skill request from the LLM. Then, it loads SKILL. md and adds it into the LLM’s active context.</p></li><li><p>Final Output: The LLM follows SKILL. md, runs scripts, and generates the final report.</p></li></ol><p>By dynamically loading skills only when needed, Agent Skills keep context small and the LLM’s behavior consistent.</p><p>Over to you: What skills would you find most useful in agents?</p><div><hr></div><h2>Top 6 Techniques to Make Your AI System Efficient</h2><p>Serving LLMs at scale is expensive. These 6 popular techniques reduce latency and cost, and make your system more efficient.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!8hIH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!8hIH!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!8hIH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png\" data-attrs=\"{\" alt=\"Image\" title=\"Image\" srcset=\"https://substackcdn.com/image/fetch/$s_!8hIH!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><ol><li><p>Streaming: The model sends each token as soon as it becomes ready. This changes the user’s perceived latency to time-to-first-token.</p></li><li><p>Quantization: Convert the model’s weights to lower precision like FP8. This conversion leads to less memory usage, which translates to faster and cheaper serving.</p></li><li><p>Continuous batching: With this technique, new requests are added to the batch once a slot becomes available. Therefore, the GPU is less idle.</p></li><li><p>Prefix caching: This technique caches internal calculations for given input prompts. At runtime, if the prompt has a cached prefix, those calculations are skipped.</p></li><li><p>Paged KV cache: This technique stores the cache in fixed-size blocks instead of one contiguous chunk. At runtime, blocks are allocated as the sequence grows, so memory is not reserved up front.</p></li><li><p>Speculative decoding: Here, a small model (speculator) proposes multiple tokens. After that, the main model verifies them in one forward pass.</p></li></ol><p>Over to you: what is missing from this list?</p>",
     "createdAt": "2026-12-19T16:31:17.000+00:00",
@@ -11,8 +99,8 @@
     }
   },
   {
-    "title": "Ask HN: AI 시대에 라이선스가 무슨 의미가 있나요?",
-    "content": "<div><ul><li>모두가 <strong>AI를 사용하는 상황</strong>에서 여전히 라이선스를 지켜야 할 이유가 있는지 의문임</li><li>거의 모든 <strong>AI 연구소</strong>가 라이선스를 노골적으로 무시한 채 사람이 만든 지식을 수집한다고 가정함</li><li>수집 대상에는 <strong>데이터, 예술 작품, 코드</strong> 등이 포함됨</li><li><strong>사회적 관점</strong>에서 누구든 계속 라이선스를 존중해야 할 이유가 무엇인지 궁금함</li><li><strong>법적 관점</strong>에서도 여전히 라이선스를 준수해야 하는 근거가 무엇인지 의문임</li></ul><hr><h2>AI의 지식 수집과 라이선스 준수</h2><ul><li>모두가 AI를 사용하고, 거의 모든 <strong>AI 연구소</strong>가 라이선스와 관계없이 사람이 만든 데이터, 예술 작품, 코드 등을</li></ul></div>…",
+    "title": "Ask HN: AI 시대에도 라이선스를 지켜야 하는 이유는 뭘까요?",
+    "content": "<div><p>모두가 AI를 쓰고, 거의 모든 AI 연구소가 사람들이 만든 데이터와 예술 작품, 코드 등을 라이선스 조건에 아랑곳하지 않고 학습에 사용한다고 가정해 봅시다.</p><p>그렇다면 우리가 여전히 라이선스를 존중해야 하는 이유는 뭘까요? <strong>사회적으로도, 법적으로도</strong> 궁금합니다.</p><hr><h2><a href=\"https://news.ycombinator.com/item?id=50954030\" target=\"_blank\" rel=\"noopener noreferrer\">Hacker News 댓글에서 나온 주요 의견</a></h2><ul><li><strong>저작물을 AI 학습에 쓰는 것부터 저작권 침해일까?</strong><ul><li><a href=\"https://news.ycombinator.com/item?id=50954860\" target=\"_blank\" rel=\"noopener noreferrer\">jacobgold</a> 지금의 AI 모델은 사실상 저작물을 압축하는 방식으로 저작권을 우회한다고 봄. 기술 변화에 맞춰 저작권법을 대폭 개정하고, 상용화하는 AI 모델은 모두 퍼블릭 도메인</li></ul></li></ul></div>…",
     "createdAt": "2026-12-19T15:43:30.000+00:00",
     "link": "https://news.hada.io/topic?id=39309&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
@@ -33,8 +121,8 @@
     }
   },
   {
-    "title": "링광, 직접 만든 앱을 ‘위챗 모멘트’처럼 공유하는 피드 선보여… ‘1인 앱’ 시대가 열릴까?",
-    "content": "<div><ul><li>앤트그룹의 <strong>링광</strong>(灵光)이 사용자가 직접 만든 앱을 게시하고 다른 사람이 피드에서 바로 실행할 수 있는 소셜 공간 <strong>링광취안</strong>(灵光圈)을 출시함</li><li><strong>의도 기반 프로그래밍</strong>(Wish Coding)으로 코딩 경험이 없는 사람도 원하는 기능을 자연어로 설명하면 복잡한 배포 과정 없이 실행 가능한 앱을 만들 수 있음</li><li>링광에서 만든 <strong>플래시 앱</strong>(闪应用)은 <strong>3,000만 개</strong>를 넘어섰으며, 감정을 표현하는 미니게임부터 개인의 세세한 요구에 맞춘 생활 도구까지 다양함</li><li>앱에 좋아요를 누르거나 댓글을 다는 것 외에도 <strong>2차 창작과 공동 편집</strong>이 가능해 다른 사용</li></ul></div>…",
+    "title": "AI로 직접 만든 앱을 SNS 게시물처럼 공유하는 시대",
+    "content": "<div><ul><li>중국 앤트그룹의 <strong>링광취안(灵光圈)</strong> 은 AI 비서 링광으로 <strong>직접 만든 앱을 게시물처럼</strong> 올리고 다른 사람의 앱을 찾아 쓰는 <strong>소셜 피드</strong></li><li>스마트폰에서 원하는 기능을 말로 설명하면 미니 앱이 만들어지고, 다른 사람은 <strong>피드에서 바로 실행</strong>하거나 제작자와 함께 고칠 수 있음</li><li>성격 테스트 결과나 게임 점수를 공유하던 사람들이 이제는 ‘상사 어록 생성기’, ‘학술 저주 생성기’처럼 <strong>다른 사람이 직접 해볼 수 있는 앱</strong>으로 일상의 경험을 표현함</li><li>출근 복장을 추천하는 전자 옷장이나 고가 제품 구입비를 12개월로 나눠 보여주는 가계부처럼 </li></ul></div>…",
     "createdAt": "2026-12-19T13:53:51.000+00:00",
     "link": "https://news.hada.io/topic?id=39307&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "xguru",
@@ -44,8 +132,8 @@
     }
   },
   {
-    "title": "Reid Hoffman: AI는 어떻게 경제 전반으로 확산될까",
-    "content": "<div><ul><li>Reid Hoffman은 AI가 모든 산업을 한꺼번에 바꾸기보다 <strong>소프트웨어로 처리할 수 있는 업무</strong>부터 빠르게 바꾸며, 산업별로 확산 속도에 큰 차이가 날 것으로 전망함</li><li>코딩 에이전트는 빠르게 발전했지만, 일반 기업에서는 <strong>에이전트 활용</strong>이 팀 전체로 확산되지 못하고 개인 단위에 머무는 경우가 많음</li><li>한 배관 서비스 업체는 AI를 활용해 통상 4~5일 걸리던 <strong>견적 제공 시간을 1시간 이내</strong>로 줄이겠다는 기준을 세움. 현장 작업을 자동화하지 않고도 경쟁력을 높일 수 있는 사례임</li><li>개발자의 핵심 역량은 프로그래밍 언어 숙련도에서 <strong>여러 에이전</strong></li></ul></div>…",
+    "title": "Reid Hoffman: AI는 코딩을 넘어 경제 전반으로 어떻게 확산될까?",
+    "content": "<div><ul><li>a16z 팟캐스트에서 LinkedIn 공동 창업자 리드 호프만은 AI가 모든 산업을 한꺼번에 바꾸기보다 <strong>분야별로 시차를 두고 확산</strong>될 것으로 전망함</li><li>지난 1년간 코딩 에이전트는 예상보다 빠르게 발전했지만, 일반 기업에서는 여전히 팀보다 개인 단위로 에이전트를 활용하고 업무 전반에 걸친 도입은 기대보다 더딘 상태</li><li>한 머신러닝 엔지니어가 인수한 배관 업체는 배관 작업 대신 견적 작성을 AI로 자동화해, 보통 4~5일 걸리는 견적을 1시간 이내에 제공한다는 목표를 세움</li><li>AI를 기존 업무에 덧붙이는 대신 <strong>업무 절차 전체를 다시 설계</strong>해야 </li></ul></div>…",
     "createdAt": "2026-12-19T13:52:17.000+00:00",
     "link": "https://news.hada.io/topic?id=39306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "xguru",
@@ -55,8 +143,8 @@
     }
   },
   {
-    "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
-    "content": "<div><ul><li>상용화 수준에 도달한 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 <strong>창작 과정 전체를 지원하는 플랫폼</strong>으로 옮겨가고 있음</li><li>바이트댄스, 알리바바, 텐센트는 경쟁사 모델까지 도입하고 <strong>에이전트 기반 워크플로</strong>로 기획부터 영상 생성, 후반 작업까지 통합하고 있음</li><li>LibTV, TapNow 등 독립 플랫폼은 신규 모델의 핵심 유통 채널로 자리 잡아 <strong>모델 공급사에 대한 협상력</strong>이 커졌지만, 빅테크와 직접 창작자 확보 경쟁을 벌이게 됨</li><li>LibTV 모회사 옌위커지의 연환산 매출은 3억 달러를 넘어섰지만, 2026년 첫 5개월간 <strong>매출총이익률은</strong></li></ul></div>…",
+    "title": "바이트댄스와 알리바바가 서로의 AI 영상 모델을 쓰는 이유",
+    "content": "<div><ul><li>바이트댄스는 알리바바의 <strong>HappyWan</strong>을 출시 당일부터 CapCut에 도입했고, 알리바바도 자사 영상 제작 도구에서 바이트댄스의 <strong>Seedance 2.5</strong>를 지원함</li><li>두 회사는 모델을 경쟁사에도 공급해 <strong>API 매출</strong>을 늘리고, 자사 도구에는 여러 모델을 갖춰 <strong>창작자가 모델을 바꿔도 같은 곳에서 작업을 이어가도록</strong> 함</li><li>제작팀이 대본부터 편집까지 한곳에서 처리하면서 <strong>캐릭터 자료와 장면 구성, 팀별 작업 설정</strong>이 쌓일수록 다른 플랫폼으로 옮기기 어려워짐</li><li>LibTV 같은 독립 플랫폼은 선택할 수 있는 모델이 늘어 가격 협상에 유리해졌지만, 이제 창작자를</li></ul></div>…",
     "createdAt": "2026-12-19T13:47:19.000+00:00",
     "link": "https://news.hada.io/topic?id=39305&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "xguru",
@@ -66,8 +154,8 @@
     }
   },
   {
-    "title": "후회의 경제",
-    "content": "<div><ul><li>소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 <strong>후회 경제</strong>를 형성함</li><li>미국인 1,000여 명을 대상으로 한 설문에서 독서, 음악 감상, 운동은 후회가 가장 적었고, <strong>Instagram, TikTok, Facebook, 온라인 도박</strong>은 가장 많았음</li><li>개인화된 <strong>무한 스크롤</strong>은 순간적인 지루함을 달래지만, 다른 즐길 거리를 끊임없이 의식하게 해 오히려 지루함을 키울 수 있음</li><li>2022년 연구는 소셜 미디어 앱 이용 시간의 <strong>31%</strong> 가 자기 통제의 어려움에서 비롯된다고 추산함. 이</li></ul></div>…",
+    "title": "후회의 경제 - 즐겁지도 않은데 왜 계속 스크롤할까?",
+    "content": "<div><ul><li>10초의 지루함을 달래려 피드를 열었다가 한 시간을 보내고, 후회한 지 몇 분 만에 다시 앱을 여는 행동이 <strong>‘후회의 경제’</strong> 를 떠받침함</li><li>미국인 1,000여 명을 조사한 결과, 인스타그램·틱톡·페이스북·온라인 도박 등 <strong>나중에 가장 많이 후회한 활동은 하는 동안에도 가장 덜 즐거웠음</strong></li><li>개인화된 <strong>무한 스크롤</strong>은 당장의 지루함을 달래지만, 다음에 더 재미있는 게 있을지 모른다는 생각에 지금 보는 것에 몰입하기 어려워짐</li><li>2022년 경제학 연구는 소셜 미디어 이용 시간의 <strong>31%</strong> 가 자기 통제의 어려움에서 비롯된다고 추정했으며, 플랫폼은 이</li></ul></div>…",
     "createdAt": "2026-12-19T13:44:18.000+00:00",
     "link": "https://news.hada.io/topic?id=39304&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "xguru",
@@ -111,7 +199,7 @@
   },
   {
     "title": "눈이 보이지 않으면 코드는 어떻게 보일까",
-    "content": "<div><ul><li>앞을 전혀 볼 수 없는 한 개발자는 화면 낭독기로 코드를 <strong>분당 약 910단어</strong> 속도로 듣고, 머릿속에서는 자신만의 <strong>6점 점자</strong>로 떠올림</li><li>화면 낭독기가 읽지 않는 문장부호는 코드의 맥락과 익숙한 문법으로 채워 넣되, <strong>중괄호</strong>는 항상 읽도록 설정함</li><li>각 줄을 읽는 음성과 동시에 <strong>들여쓰기 깊이</strong>에 따라 높낮이가 달라지는 음을 들으며 코드의 중첩 구조를 파악함</li><li>머릿속 점자는 미국 영어 점자 <strong>EBAE</strong>를 바탕으로 숫자와 연산자에는 수학 점자 Nemeth, 괄호에는 통일 영어 점자 UEB의 표기법을 섞어 씀</li><li>Windows에서는 <strong>Notepad2</strong>로 코드를 작성하고</li></ul></div>…",
+    "content": "<div><ul><li>시각장애인 개발자 Quin은 화면 낭독기로 코드를 <strong>분당 약 910단어</strong> 속도로 듣고, 머릿속에서는 <strong>6점 점자</strong>로 떠올림</li><li>화면 낭독기가 각 줄을 읽는 동안 <strong>들여쓰기가 깊을수록 높은 음</strong>이 함께 울려, 코드 블록에 들어가고 나오는 흐름이 귀에 들림</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">doc.get()</code>처럼 익숙한 메서드의 소괄호는 듣지 않아도 자연스럽게 채워 넣지만, 코드 블록의 시작과 끝을 알리는 <strong>중괄호</strong>는 항상 읽도록 설정함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">array[i + 1]</code>을 떠올릴 때 <strong>세 가지 점자 체계</strong>를 섞어 쓰지만, 눈으로 코드를 읽는 사람이 머릿속 글꼴을 매번 고르지 않듯 의식적으로 변환하지 않음</li><li><a href=\"https://quin.fyi/audio/what-code-sounds-like.mp3\" target=\"_blank\" rel=\"noopener noreferrer\">실</a></li></ul></div>…",
     "createdAt": "2026-12-19T11:02:13.000+00:00",
     "link": "https://news.hada.io/topic?id=39300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
@@ -136,94 +224,6 @@
     "content": "<div><ul><li>Git 프로젝트가 2027년 4월 출시 예정인 <strong>Git 3.0</strong>부터 새 저장소의 기본 해시를 SHA-1에서 <strong>SHA-256</strong>으로 바꿀 계획임</li><li>현재는 로컬과 원격 저장소의 해시 형식이 다르면 <strong>푸시와 풀이 불가능</strong>하며, 기존 저장소의 해시 형식을 직접 바꾸는 공식 방법도 없음</li><li>두 형식의 객체 ID를 연결하는 <strong>대응표</strong>로 전송 시 자동 변환하는 방안을 개발 중이며, 서브모듈 같은 예외까지 출시 전에 충분히 테스트할 수 있을지가 관건임</li><li>새 저장소에서 브랜치와 태그를 관리하는 기본 형식도 <strong>reftable</strong>로 바꾸고, 일부 훅의 실행을 제한할 예정임</li><li>호환성을 깨는 변</li></ul></div>…",
     "createdAt": "2026-12-19T10:02:12.000+00:00",
     "link": "https://news.hada.io/topic?id=39298&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Ask HN: 오픈 모델 개선에 어떻게 기여할 수 있을까요?",
-    "content": "<div><ul><li>Anthropic이 <strong>사전학습 연구</strong>에 제한을 둔 것을 계기로, 개인이 <strong>오픈 모델 개선</strong>에 어떻게 기여할 수 있을지 궁금함</li></ul></div>",
-    "createdAt": "2026-12-19T09:32:01.000+00:00",
-    "link": "https://news.hada.io/topic?id=39297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Google, PC와 Mac에서 Gemma 4 추론을 가속하는 LiteRT 백엔드 3종 공개",
-    "content": "<div><ul><li>Google이 온디바이스 AI 런타임 <strong>LiteRT</strong>에 NVIDIA RTX GPU와 Apple·Intel NPU에서 Gemma 4를 실행할 수 있는 백엔드 3종을 추가함</li><li>개발자는 <strong>공통 LiteRT API</strong>로 가속기를 선택할 수 있어 제조사별로 추론 코드를 다시 쓰거나 엔진을 직접 빌드할 필요가 없음</li><li>RTX 5080에서 Gemma 4 26B-A4B를 실행한 결과, <strong>64K 컨텍스트</strong>에서 LiteRT가 llama.cpp보다 입력 처리와 토큰 생성 모두 빨랐지만 256K에서는 llama.cpp가 토큰을 더 빠르게 생성함</li><li>M4 Pro에서 Gemma 4 E2B로 긴 문서를 요약할 때 <strong>Neural Engine</strong>을 쓰면 GPU 대비 요약 시간이 9.06초에</li></ul></div>…",
-    "createdAt": "2026-12-19T08:40:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=39296&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "‘모두 거부’ 선택을 받아들인 웹사이트의 42%가 이후에도 추적기를 불러옴",
-    "content": "<div><ul><li>OpenDingo가 EU에서 웹사이트 <strong>40,215개</strong>를 조사한 결과, 쿠키 배너의 ‘모두 거부’ 클릭이 정상 처리된 9,260개 중 <strong>3,877개</strong>가 이후에도 주요 추적 서비스를 불러옴</li><li>방문자가 동의 여부를 선택하기 전에 이미 추적기를 불러온 사이트는 <strong>전체의 49.5%</strong> 로, 쿠키 배너가 있는 사이트에서는 이 비율이 59.5%에 달함</li><li>거부 전에 불러온 추적기를 거부 후에도 다시 불러온 비율은 <strong>HubSpot 87%, Microsoft Clarity 79%, Google Analytics 46%</strong> 였음 {b:87,79,46}</li><li>EU 및 유럽경제지역(EEA) 국가 도메인을 사용하는 사이트의 <strong>거부 후 추적 비율은 34%</strong></li></ul></div>…",
-    "createdAt": "2026-12-19T08:37:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=39295&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: Swiftal 0.14.0 &amp; Cydeck 1.10.1 - 백그라운드 Metal Liquid Glass와 프로세스 경계 입자 업데이트",
-    "content": "<div><p>백그라운드 스레드 레이아웃 기반 Metal 선언형 UI 키트 Swiftal 0.14.0과, 이를 실제 macOS 메뉴 막대·HUD 하드웨어 모니터로 구현한 Cydeck 1.10.1을 함께 공개합니다.</p><p>요즘 코딩 에이전트와 함께 두 프로젝트를 다듬고 있는데, 구현 속도가 너무 빨라 만든 저도 가끔 제 저장소를 따라잡느라 당황할 때가 있습니다. 최근에는 기능을 더 붙이는 것보다 벤치마크, 회귀 테스트, 문서를 구현 속도에 맞춰 유지하는 쪽에 더 신경을 쓰고 있습니다.</p><h4>1. 업데이트 연출과 프로세스 경계 Metal 핸드오프 (Cydeck 1.10.1)</h4><p>놀라지 마세요. 이 분</p></div>…",
-    "createdAt": "2026-12-19T06:21:09.000+00:00",
-    "link": "https://news.hada.io/topic?id=39294&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "oozoofrog",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Bongo Cat - 키보드로 봉고와 여러 악기를 연주하는 웹사이트",
-    "content": "<div><ul><li>키보드의 <strong>A와 D 키</strong>로 Bongo Cat처럼 봉고를 두드릴 수 있음</li><li><strong>심벌즈, 카우벨, 탬버린</strong>도 각각 지정된 키로 연주할 수 있음</li><li><strong>피아노</strong>는 숫자 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">1</code>부터 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">0</code>까지 사용함</li><li><strong>마림바</strong>는 영문 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Q</code>부터 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">P</code>까지 사용함</li><li><strong>스페이스바</strong>를 누르면 고양이 울음소리가 남</li></ul><hr><h2>악기별 키보드 조작법</h2><ul><li><strong>봉고</strong>는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">A</code>와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">D</code> 키로 연주함</li><li>심벌즈는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">C</code>, 카우벨은 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">F</code>, 탬버린은 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">B</code> 키로 연주함</li><li><strong>피아노와 마림바</strong>는 각각 키보드의 한 줄을 사용함 <ul><li>피아노는 숫자 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">1</code>~<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">9</code>와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">0</code>을 사용함</li><li>마림바는 영문 키 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Q</code>부터 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">P</code>까지 사용함</li></ul></li><li><strong>고양이 울음소리</strong>는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">SPACE</code> 키로 낼 수 있음</li></ul><h2>화면 조작 메뉴</h2><ul><li>봉고, 키</li></ul></div>…",
-    "createdAt": "2026-12-19T05:37:19.000+00:00",
-    "link": "https://news.hada.io/topic?id=39292&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
-    "content": "<div><ul><li>Anthropic이 차기 Claude Opus부터 <strong>대규모 언어 모델(LLM) 사전학습 연구 요청을 차단</strong>한다고 발표함. 연구 대상 모델의 크기와 관계없이 모든 사용자에게 기본 적용함</li><li>사전학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 연구가 대상이며, <strong>강화학습과 커널 관련 작업 대부분</strong>은 차기 Opus에서도 허용함</li><li>요청이 차단되면 사용자에게 알리고 Claude 앱에서는 <strong>이전 모델로 자동 전환</strong>하며, API에서는 개발자가 전환 기능을 켤 수 있음</li><li>Claude Fable 5.2부터는 학습 단계에서 관련 지식의 범위도 제한해, <strong>LLM 연구개발 역량</strong>이 </li></ul></div>…",
-    "createdAt": "2026-12-19T05:34:19.000+00:00",
-    "link": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Immich v4.0 - FUTO Backups로 클라우드 백업 지원",
-    "content": "<div><ul><li><strong>FUTO Backups</strong> 공개 베타를 통합해 현재 무료로 클라우드 백업을 이용할 수 있으며, 2027년 1월 중 월 3달러부터 유료화할 예정임</li><li><strong>패스키 로그인</strong>을 지원하고, Apprise 연동으로 Signal, Discord, Telegram 등 200개 이상의 서비스를 통해 알림을 받을 수 있음</li><li>서버의 이미지 처리 방식을 개편해 RAW를 비롯한 호환 이미지에서 <strong>HDR 미리보기</strong>를 생성할 수 있으며, 현재 HDR 표시는 웹에서만 지원함</li><li>Rust 기반 파일 탐색 모듈을 적용해 변경 사항이 없는 외부 라이브러리의 재스캔 속도가 자체 측정 기준 <strong>최대 14배</strong> 빨라지고 메모리 사용량도</li></ul></div>…",
-    "createdAt": "2026-12-19T04:33:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39290&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Redis GitHub 계정 탈취로 패키지 서명 키 보관 환경까지 노출",
-    "content": "<div><ul><li>공격자가 Redis 엔지니어 2명의 <strong>GitHub 토큰을 탈취</strong>해 공개 저장소 최소 9곳에 인증 정보를 빼내려는 워크플로를 추가함</li><li>KnoxCall에 따르면 공격자가 접근한 빌드 환경 중 한 곳에 <strong>Redis APT 저장소 서명용 개인 키</strong>가 있었으며, 키 자체가 유출됐는지는 확인되지 않음</li><li>공격자가 Redis 고객 데이터베이스 <strong>26개의 백업 데이터 8.4MB</strong>를 가져갔고, Redis는 해당 고객에게 직접 통지함</li><li>Redis는 배포본 검증을 마친 뒤 <strong>소프트웨어 변조가 없었다</strong>고 밝혔으며, 기존 버전의 재설치나 롤백은 필요 없다고 안내함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">packages.redis.io</code> 사용자는 다음 </li></ul></div>…",
-    "createdAt": "2026-12-19T03:33:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39289&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
