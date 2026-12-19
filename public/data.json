@@ -1,7 +1,139 @@
 [
   {
-    "title": "Git, 3.0 출시 준비 중",
-    "content": "<div><ul><li><strong>Git 3.0</strong>은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 <strong>SHA-256</strong>으로 변경할 계획임</li><li>현재 SHA-256 저장소와 SHA-1 저장소 간에는 <strong>푸시/풀이 불가능</strong>하며, 기존 저장소의 해시 형식을 제자리에서 변환하는 방법도 공식적으로 지원하지 않음</li><li>두 해시 형식의 객체 ID를 연결하는 <strong>변환 테이블</strong>로 상호운용성을 확보하는 방안을 논의 중이지만, 3.0 출시 전 충분한 테스트 시간을 확보할 수 있을지는 불확실함</li><li>Git 3.0에서는 참조 저장 방식도 <strong>reftable</strong>로 변경하고, 일부 훅 실행을 제한하며 폐기 예정 명령어 두 개를 제</li></ul></div>…",
+    "title": "EP237: Top AI Lab Model Families",
+    "content": "<h2><a href=\"https://go.bytebytego.com/antigravity_121626\" target=\"_blank\" rel=\"noopener noreferrer\">Build with Gemini in Google Antigravity. (Sponsored)</a></h2><div><figure><a href=\"https://go.bytebytego.com/antigravity_121626\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 424w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 848w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png\" data-attrs=\"{\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 424w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 848w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Google Antigravity is made for how you actually ship software now. Built with Google’s frontier Gemini models, it lets you direct autonomous agents to plan changes, write code, run terminal commands, and verify their work in a real browser. Review inspectable plans and diffs as you go, from weekend prototypes to production codebases. Get started today. <em>Rate Limits and Terms apply.</em></p><p data-attrs=\"{\" data-component-name=\"ButtonCreateButton\"><a href=\"https://go.bytebytego.com/antigravity_121626\" target=\"_blank\" rel=\"noopener noreferrer\"><span>Try Google Antigravity</span></a></p><div><hr></div><p>This week’s system design refresher:</p><ul><li><p>12 Top Skills for Building AI Agents</p></li><li><p>Top AI Lab Model Families</p></li><li><p>How Do Companies Ship Agents to Production?</p></li><li><p>How SSH Works</p></li><li><p>Agent Skills, Clearly Explained</p></li><li><p>Top 6 Techniques to Make Your AI System Efficient</p></li></ul><div><hr></div><h2>12 Top Skills for Building AI Agents</h2><div id=\"youtube2--7M4JuxdWwc\" data-attrs=\"{\" data-component-name=\"Youtube2ToDOM\"><div></div></div><div><hr></div><h2>Top AI Lab Model Families</h2><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!9V7f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!9V7f!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!9V7f!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!9V7f!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!9V7f!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Every top AI lab now offers a family of models, and most of them go beyond text. The visual maps the major model families from eight labs.</p><ul><li><p>LLMs: models that read and write text and code. Most labs have a model in this category. For example Claude from Anthropic and GPT from OpenAI.</p></li><li><p>Image and video: These create pictures and clips from a prompt. Popular examples are Veo from Google DeepMind and Wan from Alibaba.</p></li><li><p>Audio: models that generate speech or music. GPT-Live from OpenAI for voice and Lyria from Google DeepMind for music.</p></li><li><p>World models: models that simulate an environment and how it reacts to actions, for example Genie from Google DeepMind and Cosmos from NVIDIA.</p></li><li><p>Robotics and driving: They turn camera input into physical actions. NVIDIA has GR00T for robots and Alpamayo for self-driving cars.</p></li></ul><p>We only list the major releases. Some of these labs also have models in other categories.</p><p>Over to you: which model do you use the most? Which one has the worst naming? </p><div><hr></div><h2>How Do Companies Ship Agents to Production?</h2><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!TPIm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!TPIm!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!TPIm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!TPIm!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!TPIm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa212f67b-6f4c-48de-b63f-5b43a751df94_1270x1536.jpeg 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Here are 10 possible steps from planning to production:</p><ol><li><p>The product owner (or domain experts) start from real tasks, define success, and create an eval set.</p></li><li><p>AI engineers then build an agent and evaluate its performance on the eval set.</p></li><li><p>Once the agent passes the bar,  the prompts, tools, and config are pushed to GitHub.</p></li><li><p>GitHub Actions runs the evals on changes and sends failing changes back to the engineers</p></li><li><p>If the evals pass, the new agent version is stored in an agent registry.</p></li><li><p>The agent is deployed to a staging sandbox and tested.</p></li><li><p>Experts review the agent's traces and ensure its behavior is acceptable.</p></li><li><p>In this step, the team deploys the agent. This is often done gradually to decrease risks.</p></li><li><p>The ops team monitors the released agent. In this step, the team ensures they handle alerts properly and can quickly roll back when something goes wrong.</p></li><li><p>Finally, failures (bad traces) are captured and used for building new eval cases. These failure cases help improve future releases.</p></li></ol><p>Over to you: What could possibly go wrong?</p><div><hr></div><h2>How SSH Works</h2><p>Secure shell is a method to access a remote machine securely over an unsecured network. It starts with a TCP connection from the SSH client to the remote machine (SSH server).</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!BK7k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!BK7k!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!BK7k!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png\" data-attrs=\"{\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!BK7k!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!BK7k!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e3306-362f-49f6-b2ad-eef6c7c36340_2484x3002.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Both the machines exchange the SSH versions and negotiate crypto algorithms, and each side runs a key exchange protocol. The SSH server sends the public key and a signature, which the client machine verifies. That host key is then checked against the known_hosts file.</p><p>Both the machines then derive session keys on their end and do not share them over the network. Same keys, computed separately, never put on the wire. Then the SSH client starts authentication by sending the public key for login.</p><p>The SSH server matches the public key in the authorized_keys, and the SSH client also signs the auth request with the private key and sends the digital signature to the SSH server.</p><p>The private key never leaves your machine. The server will verify the signature with the client public key. This completes the SSH authentication, and now the session is open for communication.</p><div><hr></div><h2>Agent Skills, Clearly Explained</h2><p>Why do we need Agent Skills? Long prompts hurt agent performance. Instead of one massive prompt, agents keep a small catalog of skills, reusable playbooks with clear instructions, loaded only when needed.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!YWY0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!YWY0!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 424w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 848w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1272w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!YWY0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png\" data-attrs=\"{\" alt=\"Image\" title=\"Image\" srcset=\"https://substackcdn.com/image/fetch/$s_!YWY0!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 424w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 848w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1272w, https://substackcdn.com/image/fetch/$s_!YWY0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3431f7-a501-473e-9ad0-5dfd0861d3c3_2360x2960.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Here is what the Agent Skills workflow looks like:</p><ol><li><p>User Query: A user submits a request like “Analyze data &amp; draft report”.</p></li><li><p>Build Prompt + Skills Index: The agent runtime combines the query with Skills metadata, a lightweight list of available skills and their short descriptions.</p></li><li><p>Reason &amp; Select Skill: The LLM processes the prompt, thinks, and decides: “I want Skill X.”</p></li><li><p>Load Skill into Context: The agent runtime receives the specific skill request from the LLM. Then, it loads SKILL. md and adds it into the LLM’s active context.</p></li><li><p>Final Output: The LLM follows SKILL. md, runs scripts, and generates the final report.</p></li></ol><p>By dynamically loading skills only when needed, Agent Skills keep context small and the LLM’s behavior consistent.</p><p>Over to you: What skills would you find most useful in agents?</p><div><hr></div><h2>Top 6 Techniques to Make Your AI System Efficient</h2><p>Serving LLMs at scale is expensive. These 6 popular techniques reduce latency and cost, and make your system more efficient.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!8hIH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!8hIH!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!8hIH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png\" data-attrs=\"{\" alt=\"Image\" title=\"Image\" srcset=\"https://substackcdn.com/image/fetch/$s_!8hIH!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 424w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 848w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1272w, https://substackcdn.com/image/fetch/$s_!8hIH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11e2ea11-7a54-4e06-b5c2-de141a0b64fb_2484x3002.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><ol><li><p>Streaming: The model sends each token as soon as it becomes ready. This changes the user’s perceived latency to time-to-first-token.</p></li><li><p>Quantization: Convert the model’s weights to lower precision like FP8. This conversion leads to less memory usage, which translates to faster and cheaper serving.</p></li><li><p>Continuous batching: With this technique, new requests are added to the batch once a slot becomes available. Therefore, the GPU is less idle.</p></li><li><p>Prefix caching: This technique caches internal calculations for given input prompts. At runtime, if the prompt has a cached prefix, those calculations are skipped.</p></li><li><p>Paged KV cache: This technique stores the cache in fixed-size blocks instead of one contiguous chunk. At runtime, blocks are allocated as the sequence grows, so memory is not reserved up front.</p></li><li><p>Speculative decoding: Here, a small model (speculator) proposes multiple tokens. After that, the main model verifies them in one forward pass.</p></li></ol><p>Over to you: what is missing from this list?</p>",
+    "createdAt": "2026-12-19T16:31:17.000+00:00",
+    "link": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+    "author": "ByteByteGo",
+    "site": {
+      "id": "ca913be8-276c-4183-aa91-3ecb39b7637b",
+      "name": "ByteByteGo Newsletter"
+    }
+  },
+  {
+    "title": "Ask HN: AI 시대에 라이선스가 무슨 의미가 있나요?",
+    "content": "<div><ul><li>모두가 <strong>AI를 사용하는 상황</strong>에서 여전히 라이선스를 지켜야 할 이유가 있는지 의문임</li><li>거의 모든 <strong>AI 연구소</strong>가 라이선스를 노골적으로 무시한 채 사람이 만든 지식을 수집한다고 가정함</li><li>수집 대상에는 <strong>데이터, 예술 작품, 코드</strong> 등이 포함됨</li><li><strong>사회적 관점</strong>에서 누구든 계속 라이선스를 존중해야 할 이유가 무엇인지 궁금함</li><li><strong>법적 관점</strong>에서도 여전히 라이선스를 준수해야 하는 근거가 무엇인지 의문임</li></ul><hr><h2>AI의 지식 수집과 라이선스 준수</h2><ul><li>모두가 AI를 사용하고, 거의 모든 <strong>AI 연구소</strong>가 라이선스와 관계없이 사람이 만든 데이터, 예술 작품, 코드 등을</li></ul></div>…",
+    "createdAt": "2026-12-19T15:43:30.000+00:00",
+    "link": "https://news.hada.io/topic?id=39309&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "GitLab.com, 양자내성 SSH 키 지원 시작",
+    "content": "<div><ul><li><strong>OpenSSH 10.6 이상</strong>을 사용하면 GitLab.com에서 코드를 푸시하고 풀 때 키 교환, 서버 인증, 사용자 인증 모두에 양자내성 암호를 적용할 수 있음</li><li>충분히 강력한 양자컴퓨터가 등장하면 공격자가 기존 RSA, ECDSA, Ed25519 <strong>공개키에서 개인키를 알아내</strong> 다른 사용자 명의로 코드를 푸시할 위험이 있음</li><li>새 SSH 알고리듬은 <strong>ML-KEM 또는 ML-DSA</strong>를 기존 암호 기술과 결합한 하이브리드 방식으로, 공격자가 두 알고리듬을 모두 깨야 함</li><li>OpenSSH 10.0부터 양자내성 키 교환이 기본이지만, <strong>호스트 키와 사용자 키</strong>는 별도로 등록하고 SSH 설정에서 </li></ul></div>…",
+    "createdAt": "2026-12-19T15:40:31.000+00:00",
+    "link": "https://news.hada.io/topic?id=39308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "링광, 직접 만든 앱을 ‘위챗 모멘트’처럼 공유하는 피드 선보여… ‘1인 앱’ 시대가 열릴까?",
+    "content": "<div><ul><li>앤트그룹의 <strong>링광</strong>(灵光)이 사용자가 직접 만든 앱을 게시하고 다른 사람이 피드에서 바로 실행할 수 있는 소셜 공간 <strong>링광취안</strong>(灵光圈)을 출시함</li><li><strong>의도 기반 프로그래밍</strong>(Wish Coding)으로 코딩 경험이 없는 사람도 원하는 기능을 자연어로 설명하면 복잡한 배포 과정 없이 실행 가능한 앱을 만들 수 있음</li><li>링광에서 만든 <strong>플래시 앱</strong>(闪应用)은 <strong>3,000만 개</strong>를 넘어섰으며, 감정을 표현하는 미니게임부터 개인의 세세한 요구에 맞춘 생활 도구까지 다양함</li><li>앱에 좋아요를 누르거나 댓글을 다는 것 외에도 <strong>2차 창작과 공동 편집</strong>이 가능해 다른 사용</li></ul></div>…",
+    "createdAt": "2026-12-19T13:53:51.000+00:00",
+    "link": "https://news.hada.io/topic?id=39307&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Reid Hoffman: AI는 어떻게 경제 전반으로 확산될까",
+    "content": "<div><ul><li>Reid Hoffman은 AI가 모든 산업을 한꺼번에 바꾸기보다 <strong>소프트웨어로 처리할 수 있는 업무</strong>부터 빠르게 바꾸며, 산업별로 확산 속도에 큰 차이가 날 것으로 전망함</li><li>코딩 에이전트는 빠르게 발전했지만, 일반 기업에서는 <strong>에이전트 활용</strong>이 팀 전체로 확산되지 못하고 개인 단위에 머무는 경우가 많음</li><li>한 배관 서비스 업체는 AI를 활용해 통상 4~5일 걸리던 <strong>견적 제공 시간을 1시간 이내</strong>로 줄이겠다는 기준을 세움. 현장 작업을 자동화하지 않고도 경쟁력을 높일 수 있는 사례임</li><li>개발자의 핵심 역량은 프로그래밍 언어 숙련도에서 <strong>여러 에이전</strong></li></ul></div>…",
+    "createdAt": "2026-12-19T13:52:17.000+00:00",
+    "link": "https://news.hada.io/topic?id=39306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
+    "content": "<div><ul><li>상용화 수준에 도달한 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 <strong>창작 과정 전체를 지원하는 플랫폼</strong>으로 옮겨가고 있음</li><li>바이트댄스, 알리바바, 텐센트는 경쟁사 모델까지 도입하고 <strong>에이전트 기반 워크플로</strong>로 기획부터 영상 생성, 후반 작업까지 통합하고 있음</li><li>LibTV, TapNow 등 독립 플랫폼은 신규 모델의 핵심 유통 채널로 자리 잡아 <strong>모델 공급사에 대한 협상력</strong>이 커졌지만, 빅테크와 직접 창작자 확보 경쟁을 벌이게 됨</li><li>LibTV 모회사 옌위커지의 연환산 매출은 3억 달러를 넘어섰지만, 2026년 첫 5개월간 <strong>매출총이익률은</strong></li></ul></div>…",
+    "createdAt": "2026-12-19T13:47:19.000+00:00",
+    "link": "https://news.hada.io/topic?id=39305&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "후회의 경제",
+    "content": "<div><ul><li>소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 <strong>후회 경제</strong>를 형성함</li><li>미국인 1,000여 명을 대상으로 한 설문에서 독서, 음악 감상, 운동은 후회가 가장 적었고, <strong>Instagram, TikTok, Facebook, 온라인 도박</strong>은 가장 많았음</li><li>개인화된 <strong>무한 스크롤</strong>은 순간적인 지루함을 달래지만, 다른 즐길 거리를 끊임없이 의식하게 해 오히려 지루함을 키울 수 있음</li><li>2022년 연구는 소셜 미디어 앱 이용 시간의 <strong>31%</strong> 가 자기 통제의 어려움에서 비롯된다고 추산함. 이</li></ul></div>…",
+    "createdAt": "2026-12-19T13:44:18.000+00:00",
+    "link": "https://news.hada.io/topic?id=39304&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
+    "content": "<div><ul><li>OpenAI가 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자의 파악 정도를 측정</li><li>대량 반복 작업을 빼고도 에이전트의 설계 결정은 16배로 늘었고(같은 기간 사용량은 8배), 에이전트는 자기 결정 가운데 절반이 안 되는 것만 최종 답에 밝힘</li><li>연구자 94명에게 자기 작업에서 내려진 결정을 물은 결과 43%는 \"모름\", 답한 문항의 정답률은 45%(셋 중 하나를 고르는 문제라 무작위 기준 33%)</li><li>연구자가 나중에 이의를 제기한 결정은 약 6%이고, 이의 제기까지 걸린 시간의 </li></ul></div>…",
+    "createdAt": "2026-12-19T12:59:46.000+00:00",
+    "link": "https://news.hada.io/topic?id=39303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "tedkim",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Wix가 내 .com 도메인 이전 비용을 환불하고 계정을 잠근 뒤, 이제는 도메인 소유권까지 주장",
+    "content": "<div><ul><li>한 이용자가 수년간 보유한 <strong>.com 도메인</strong>을 Wix로 옮긴 뒤, 도메인 이전에만 사용한 <strong>신규 계정</strong>이 차단됨</li><li>Wix는 <strong>이전 비용을 환불</strong>했으므로 이제 도메인이 이용자가 아닌 Wix 소유라고 주장함</li><li>본인 확인을 위해 <strong>신분증과 은행 카드 사진</strong>을 이메일로 보내라고 요구하고, 안전한 업로드 링크 제공은 거부함</li><li>이용자가 요청받은 자료를 제출한 뒤에도 Wix는 <strong>계정 잠금 해제</strong>와 <strong>도메인 이전 인증 코드(EPP 코드) 발급</strong>을 모두 거부함</li><li><strong>ICANN</strong>에 민원을 접수했지만 답변은 <strong>2~3주에 한 번</strong>씩만 오고, Wix에 인증 코드를 요청했다는 추가 증거를 반복해서</li></ul></div>…",
+    "createdAt": "2026-12-19T12:32:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=39302&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: nest-ultrafast - NestJS 앱을 코드 수정 없이 실행 파일 하나로 빌드하기",
+    "content": "<div><p>NestJS 앱을 코드 수정 없이 실행 파일 하나로 만들어주는 빌드 도구를 만들고 있어서 소개드립니다. 아직 pre-alpha라 실서비스에 쓸 단계는 아니고, 피드백을 받고 싶어서 올립니다.</p><p><strong>어떤 도구인가요</strong></p><ul><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">nest build</code> 대신 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">npx nest-ultrafast build</code>를 쓰면 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">./dist/app</code> 실행 파일 하나가 나옵니다.</li><li>실행할 때 Node.js와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">node_modules</code>가 필요 없습니다. 기본 빌드는 미리 빌드한 엔진을 npm으로 받아 앱을 붙이는 방식이라 Rust 설치도 필요 없습니다.</li><li>Nest가 켜질 때마다 반복하던 일(모듈 훑기, 데코레이터 읽기, 의존성 연결)을 빌드할 때</li></ul></div>…",
+    "createdAt": "2026-12-19T11:44:29.000+00:00",
+    "link": "https://news.hada.io/topic?id=39301&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "junjuny0227",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "눈이 보이지 않으면 코드는 어떻게 보일까",
+    "content": "<div><ul><li>앞을 전혀 볼 수 없는 한 개발자는 화면 낭독기로 코드를 <strong>분당 약 910단어</strong> 속도로 듣고, 머릿속에서는 자신만의 <strong>6점 점자</strong>로 떠올림</li><li>화면 낭독기가 읽지 않는 문장부호는 코드의 맥락과 익숙한 문법으로 채워 넣되, <strong>중괄호</strong>는 항상 읽도록 설정함</li><li>각 줄을 읽는 음성과 동시에 <strong>들여쓰기 깊이</strong>에 따라 높낮이가 달라지는 음을 들으며 코드의 중첩 구조를 파악함</li><li>머릿속 점자는 미국 영어 점자 <strong>EBAE</strong>를 바탕으로 숫자와 연산자에는 수학 점자 Nemeth, 괄호에는 통일 영어 점자 UEB의 표기법을 섞어 씀</li><li>Windows에서는 <strong>Notepad2</strong>로 코드를 작성하고</li></ul></div>…",
+    "createdAt": "2026-12-19T11:02:13.000+00:00",
+    "link": "https://news.hada.io/topic?id=39300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "M5 Max 맥북 프로에서 리눅스로 사이버펑크 2077을 70 FPS로 구동",
+    "content": "<div><ul><li>M5 Max 맥북 프로의 리눅스 환경에서 <strong>사이버펑크 2077</strong> 내장 벤치마크를 실행해 2560×1600 High 설정에서 <strong>70.65 FPS</strong>를 기록함</li><li>업스케일링과 프레임 생성을 끈 상태에서 같은 기기의 macOS는 73.13 FPS를 기록해, 리눅스가 <strong>macOS 성능의 96.6%</strong> 에 도달함</li><li>70.65 FPS는 리눅스 실험 빌드로 5회 실행한 결과 중 가장 높은 평균 프레임률이며, <strong>5회 평균은 70.50 FPS</strong>였음</li><li>리눅스 커널과 Borealis GPU 드라이버, FEX, vkd3d-proton을 한 달간 최적화한 결과, 같은 설정에서 평균 프레임률이 <strong>초기 17.22 FPS의 약 4.1배</strong>로 높아짐</li><li>GPU가 쓰지 못하던</li></ul></div>…",
+    "createdAt": "2026-12-19T10:57:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=39299&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Git 3.0의 SHA-256 전환, 기존 저장소와의 호환성이 관건",
+    "content": "<div><ul><li>Git 프로젝트가 2027년 4월 출시 예정인 <strong>Git 3.0</strong>부터 새 저장소의 기본 해시를 SHA-1에서 <strong>SHA-256</strong>으로 바꿀 계획임</li><li>현재는 로컬과 원격 저장소의 해시 형식이 다르면 <strong>푸시와 풀이 불가능</strong>하며, 기존 저장소의 해시 형식을 직접 바꾸는 공식 방법도 없음</li><li>두 형식의 객체 ID를 연결하는 <strong>대응표</strong>로 전송 시 자동 변환하는 방안을 개발 중이며, 서브모듈 같은 예외까지 출시 전에 충분히 테스트할 수 있을지가 관건임</li><li>새 저장소에서 브랜치와 태그를 관리하는 기본 형식도 <strong>reftable</strong>로 바꾸고, 일부 훅의 실행을 제한할 예정임</li><li>호환성을 깨는 변</li></ul></div>…",
     "createdAt": "2026-12-19T10:02:12.000+00:00",
     "link": "https://news.hada.io/topic?id=39298&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
@@ -22,8 +154,8 @@
     }
   },
   {
-    "title": "새 LiteRT 가속기로 데스크톱에서 Gemma 4 더 빠르게 실행하기",
-    "content": "<div><ul><li>Google의 온디바이스 추론 런타임 <strong>LiteRT</strong>에 NVIDIA TensorRT RTX, Apple Core AI, Intel OpenVINO 기반의 GPU/NPU 가속 백엔드 3종이 추가됨</li><li>GeForce RTX 5080에서 Gemma 4 26B-A4B를 64k 컨텍스트로 실행한 결과, llama.cpp 대비 <strong>프리필은 1.6배, 디코딩은 1.4배</strong> 빨라졌으며 최대 256k 컨텍스트를 지원함</li><li>M4 Pro 탑재 MacBook Pro의 <strong>Apple Neural Engine</strong>에서 Gemma 4 E2B로 긴 문서를 요약하면 LiteRT 기본 GPU 백엔드보다 1.5배 빠르고 에너지 소비량은 13.2분의 1로 줄어듦</li><li>Intel Core Ultra 9 386H의 <strong>NPU</strong>에서 Gemma 4 12B를 실행하면</li></ul></div>…",
+    "title": "Google, PC와 Mac에서 Gemma 4 추론을 가속하는 LiteRT 백엔드 3종 공개",
+    "content": "<div><ul><li>Google이 온디바이스 AI 런타임 <strong>LiteRT</strong>에 NVIDIA RTX GPU와 Apple·Intel NPU에서 Gemma 4를 실행할 수 있는 백엔드 3종을 추가함</li><li>개발자는 <strong>공통 LiteRT API</strong>로 가속기를 선택할 수 있어 제조사별로 추론 코드를 다시 쓰거나 엔진을 직접 빌드할 필요가 없음</li><li>RTX 5080에서 Gemma 4 26B-A4B를 실행한 결과, <strong>64K 컨텍스트</strong>에서 LiteRT가 llama.cpp보다 입력 처리와 토큰 생성 모두 빨랐지만 256K에서는 llama.cpp가 토큰을 더 빠르게 생성함</li><li>M4 Pro에서 Gemma 4 E2B로 긴 문서를 요약할 때 <strong>Neural Engine</strong>을 쓰면 GPU 대비 요약 시간이 9.06초에</li></ul></div>…",
     "createdAt": "2026-12-19T08:40:11.000+00:00",
     "link": "https://news.hada.io/topic?id=39296&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
@@ -66,8 +198,8 @@
     }
   },
   {
-    "title": "Anthropic, Claude를 활용한 AI 연구에 대한 안전장치 확대",
-    "content": "<div><ul><li>Anthropic은 차기 Opus 모델부터 연구 대상 모델의 크기와 관계없이 <strong>대규모 언어 모델(LLM) 사전학습 연구</strong>를 차단할 예정임</li><li>Claude Fable 5.2 출시 이후 공개 모델의 학습 방식도 바꿔, LLM 연구개발 역량이 <strong>Claude Opus 5.5 수준</strong>을 크게 넘어서지 않도록 역량 향상 속도를 늦추고 있음</li><li>AI가 더 적은 연산으로 강력한 모델을 만드는 <strong>알고리듬</strong>을 찾아내면, 안전장치 없는 모델이 확산되거나 AI 발전이 인간의 통제를 벗어날 수 있다는 판단임</li><li>요청이 차단되면 사용자에게 알리고 <strong>이전 Claude 모델</strong>에서 작업을 이어갈 수 있도록 함. 일반 코</li></ul></div>…",
+    "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
+    "content": "<div><ul><li>Anthropic이 차기 Claude Opus부터 <strong>대규모 언어 모델(LLM) 사전학습 연구 요청을 차단</strong>한다고 발표함. 연구 대상 모델의 크기와 관계없이 모든 사용자에게 기본 적용함</li><li>사전학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 연구가 대상이며, <strong>강화학습과 커널 관련 작업 대부분</strong>은 차기 Opus에서도 허용함</li><li>요청이 차단되면 사용자에게 알리고 Claude 앱에서는 <strong>이전 모델로 자동 전환</strong>하며, API에서는 개발자가 전환 기능을 켤 수 있음</li><li>Claude Fable 5.2부터는 학습 단계에서 관련 지식의 범위도 제한해, <strong>LLM 연구개발 역량</strong>이 </li></ul></div>…",
     "createdAt": "2026-12-19T05:34:19.000+00:00",
     "link": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
@@ -88,131 +220,10 @@
     }
   },
   {
-    "title": "Redis, GitHub 침해 확인… 공격자가 탈취한 계정으로 패키지 서명 키 보관 환경까지 접근",
-    "content": "<div><ul><li>공격자가 <strong>Redis 엔지니어 2명의 GitHub 계정</strong>을 탈취해 공개 저장소 최소 9곳에 CI 시크릿을 빼내는 GitHub Actions 워크플로를 추가함</li><li>침해된 빌드 환경 중 한 곳에는 <strong>Redis APT 저장소 서명용 개인 키</strong>가 있었으나, 키 자체의 유출 여부는 확인되지 않았고 소프트웨어 변조 증거도 발견되지 않음</li><li>Redis는 이번 공격으로 <strong>고객 데이터베이스 26개에서 백업 데이터 8.4MB</strong>가 유출됐다고 확인함</li><li>Redis가 기존 서명 키를 폐기하고 <strong>AWS KMS에서 생성한 APT/RPM 전용 키</strong>로 교체하면서 기존 키를 고정해 둔 Docker 이미지와 CI 파이프라인에서 패키</li></ul></div>…",
+    "title": "Redis GitHub 계정 탈취로 패키지 서명 키 보관 환경까지 노출",
+    "content": "<div><ul><li>공격자가 Redis 엔지니어 2명의 <strong>GitHub 토큰을 탈취</strong>해 공개 저장소 최소 9곳에 인증 정보를 빼내려는 워크플로를 추가함</li><li>KnoxCall에 따르면 공격자가 접근한 빌드 환경 중 한 곳에 <strong>Redis APT 저장소 서명용 개인 키</strong>가 있었으며, 키 자체가 유출됐는지는 확인되지 않음</li><li>공격자가 Redis 고객 데이터베이스 <strong>26개의 백업 데이터 8.4MB</strong>를 가져갔고, Redis는 해당 고객에게 직접 통지함</li><li>Redis는 배포본 검증을 마친 뒤 <strong>소프트웨어 변조가 없었다</strong>고 밝혔으며, 기존 버전의 재설치나 롤백은 필요 없다고 안내함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">packages.redis.io</code> 사용자는 다음 </li></ul></div>…",
     "createdAt": "2026-12-19T03:33:02.000+00:00",
     "link": "https://news.hada.io/topic?id=39289&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
-    "content": "<div><p>Claude에서 네이버 메일을 찾아 읽고, 네이버 캘린더 일정을 조회·등록하고, 일정 장소까지 몇 시에 나서야 하는지 물어볼 수 있게 해 주는 MCP 서버입니다. Claude 데스크톱에서는 Releases의 설치 파일(.mcpb)을 더블클릭한 뒤 네이버 아이디와 애플리케이션 비밀번호만 넣으면 메일과 캘린더를 바로 쓸 수 있습니다. 다른 MCP 클라이언트는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">npx naver-mcp setup</code>으로 설정합니다.</p><p>제가 개인 메일과 일정을 네이버에서 관리하는데, 검색 API나 NAVER WORKS용 MCP는 있어도 개인 네이버 메일·캘린더를 다루는 것은 찾지 못해 직접 만들었습니다. 네이버가 공식으로 열어 둔 IMAP, SMTP, CalDAV, 네이버 클라우드 Maps만 사용하고, 메일 발송과 일정 삭제는 기본으로 꺼 두었습니다.</p><p>만들면서 확인한 네이버 쪽 동작 중 같은 서비스를 다루는 분께 도움이 될 만한 것만 적습니다.</p></div>…",
-    "createdAt": "2026-12-19T02:06:23.000+00:00",
-    "link": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "wpresign",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "평범한 파일에 숨은 데이터 - 사진의 GPS 좌표부터 PNG 한 장에 담긴 게임까지",
-    "content": "<div><ul><li>이미지 뷰어에서는 평범한 그림으로 보이는 PNG 파일에 <strong>화이트보드 편집 원본</strong>이나 실행 가능한 게임 하나를 통째로 담을 수 있음</li><li>Excalidraw는 PNG가 텍스트를 저장할 수 있도록 마련한 공간에 편집 정보를 넣고, PICO-8은 <strong>픽셀의 색상과 투명도 값</strong>을 조금씩 바꿔 게임 데이터를 기록함</li><li>게임 Celeste의 초기 버전을 담은 160×205픽셀짜리 카트리지 이미지에서 코드 영역의 압축을 풀면 <strong>Lua 코드 26,589자</strong>를 복원할 수 있음</li><li>PDF 전자 송장에 회계 프로그램이 읽을 XML을 첨부하거나, MP3에 재생기가 표시하지 않는 곡 해설을 넣을 수도 있</li></ul></div>…",
-    "createdAt": "2026-12-19T02:00:03.000+00:00",
-    "link": "https://news.hada.io/topic?id=39285&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Swarmholler - Anna’s Archive와 다른 도서 및 논문 카탈로그를 오프라인으로 검색",
-    "content": "<div><ul><li>Anna’s Archive 데이터베이스 덤프와 다른 카탈로그로 <strong>SQLite 인덱스</strong>를 구축해 브라우저나 터미널에서 네트워크 연결 없이 검색할 수 있음</li><li>파일을 선택하면 해당 파일이 담긴 <strong>토렌트</strong>를 찾아 필요한 조각을 내려받고 카탈로그의 해시와 대조해 검증함</li><li>DOI가 있는 논문은 로컬 인덱스를 구축하기 전에도 <strong>OpenAlex</strong>를 통해 오픈 액세스 PDF를 찾을 수 있음</li><li>기본 카탈로그의 첫 빌드에서는 <strong>1,186만 건</strong>의 레코드를 1.71 GiB SQLite 파일에 저장했으며, 빌드 중에는 약 11 GiB의 여유 공간이 필요함</li><li>자료 보관 방식에 따라 <strong>200 kB 논문 한 편에</strong></li></ul></div>…",
-    "createdAt": "2026-12-19T01:53:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39284&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
-    "content": "<div><ul><li><strong>chonk.cpp</strong>는 llama.cpp를 수정해 49.72GiB 모델 중 44.6GiB의 전문가 가중치를 시스템 RAM에 두고, GPU에는 필요한 전문가를 캐싱해 추론하는 프로젝트</li><li><strong>v1에서 초당 107.92토큰</strong>을 기록한 조건은 반복된 텍스트 4,096토큰을 입력하고 128토큰을 생성하는 테스트로, 입력 처리 시간을 제외한 3회 디코딩 속도의 중앙값임</li><li><strong>v1.1</strong>은 Q8_0 양자화와 MTP-2를 활성화한 상태에서 4K, 16K, 32K 컨텍스트의 프롬프트 처리 속도가 v1 대비 <strong>3.6~4.2배</strong> 빨라짐</li><li>32K 컨텍스트에서는 디코딩 속도가 초당 67.63토큰에서 <strong>79.33토큰으로 17.3% 향상</strong>됐으며, Q6</li></ul></div>…",
-    "createdAt": "2026-12-19T01:50:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
-    "content": "<div><ul><li>Eugene Yan이 NeurIPS 2026 워크숍 기조연설에서 AI에 일을 맡길 때 <strong>매번 성공하는 과제가 얼마나 되는지</strong>, 결과를 검토하고 고치는 데 사람의 시간이 얼마나 드는지 평가하자고 제안함</li><li>ThinkingBox에서 1회 평균 성공률은 GPT-5.4가 65%로 GPT-6 Astra의 58%보다 높았지만, <strong>20회 모두 성공한 과제</strong>는 각각 128개와 231개로 순위가 뒤집힘</li><li>평가 자체도 불안정해 LiveMCPBench의 95개 과제를 같은 에이전트와 채점 모델로 23회 평가했을 때 최저 58%, 최고 77%를 기록함</li><li>모델이 실수해도 채점기가 통과시키는 경우도 있음. 이메일에 완료 3건</li></ul></div>…",
-    "createdAt": "2026-12-19T01:50:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "CockroachDB, 새 버전부터 소스 코드 비공개로 전환",
-    "content": "<div><ul><li>Cockroach Labs가 <strong>CockroachDB</strong>와 고성능 스토리지 엔진 <strong>Pebble</strong>의 개발을 비공개 저장소로 옮기고, 새 버전의 소스 코드 공개를 중단함</li><li>AI로 공개 코드의 <strong>취약점을 발견하고 악용하는 속도</strong>가 보안 패치 배포 속도를 앞지를 수 있다고 판단함</li><li>AI를 활용한 <strong>소프트웨어 기능 복제</strong>가 쉬워지는 가운데 저작권 등 기존 법적 보호 장치의 불확실성도 커진 점이 결정에 영향을 미침</li><li>기존 공개 저장소는 계속 열람할 수 있지만 더 이상 업데이트되지 않으며, CockroachDB 핵심 코드에 대한 <strong>외부 코드 기여</strong>도 받지 않음</li><li><strong>CockroachDB Software Licens</strong></li></ul></div>…",
-    "createdAt": "2026-12-19T01:47:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39281&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic이 형식 검증한 Rattle 파서의 버그 3가지",
-    "content": "<div><ul><li>Anthropic의 Rust 계열 언어 <strong>Rattle</strong>은 파서와 문법 명세의 일치 여부를 검증했지만, 명세 자체가 설계 의도와 달리 세 종류의 프로그램을 거부하는 것으로 보임</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">match</code> 분기 앞에 힌트를 붙이면 <strong>힌트의 닫는 괄호 다음 토큰</strong>까지 검사해 문자, 문자열, 바이트 리터럴로 시작하는 분기를 거부함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">spec</code>처럼 <strong>계약 절을 시작하는 단어</strong>를 상위 트레이트 이름으로 쓰면, 계약 절이 올 수 없는 위치에서도 파서가 바운드 해석을 중단함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">impl Copy</code> 뒤에 오는 <strong>타깃별 계약 절</strong>의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">for</code>를 파서가 새 바운드의 시작으로 잘못 해석함</li><li><strong>형식 검증</strong>으로 파서가 </li></ul></div>…",
-    "createdAt": "2026-12-19T01:44:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39280&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "GTA VI, 이제 Linux에서 30 FPS로 플레이 가능",
-    "content": "<div><ul><li>PortWatch VI에는 GTA VI의 PC 실행 상태가 ‘<strong>아직 불가</strong>’로 표시되며, Hacker News 제목과 달리 본문에서는 <strong>Linux에서 30 FPS</strong>로 실행한 결과를 확인할 수 없음</li><li>유출된 <strong>Xbox Series 빌드</strong>의 재컴파일, 에뮬레이션, PC 이식을 시도하는 프로젝트들의 진행 상황을 동일한 기준으로 평가함</li><li><strong>PortWatch Lab</strong> 커뮤니티가 각 빌드를 직접 테스트하고, 최소 3명의 테스터가 도달한 단계만 인정함</li><li>전체 점수의 <strong>30%</strong> 는 플레이 가능한 상태에 이르기까지의 단계별 진행도에, 나머지 <strong>70%</strong> 는 프레임률, 그래픽 품질, 메모리 사용량에 따라 매김</li><li>진행률 <strong>1</strong></li></ul></div>…",
-    "createdAt": "2026-12-19T01:41:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39279&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI 검색의 ‘새로운’ SEO 기법 7가지, 뿌리는 웹보다 오래됐다",
-    "content": "<div><ul><li>AI 검색 최적화의 핵심 원리는 수십 년 전 도서관학, 인지심리학, 정보 검색 연구에서 나왔고, 달라진 건 이를 <strong>대규모로 적용할 수 있게 된 점</strong>임</li><li>다른 출처의 인용을 바탕으로 신뢰도를 판단하는 방식은 1873년 미국에서 후속 판결이 기존 판례를 어떻게 인용했는지 기록한 목록까지 거슬러 올라감</li><li>Ahrefs가 7만 5,000개 브랜드를 분석한 결과, Google AI Overviews 노출과의 상관계수는 웹상의 <strong>브랜드 언급</strong>이 0.664로 백링크의 0.218보다 약 3배였음</li><li>AI 검색은 ‘최고의 러닝화’를 평발용, 트레일용, 100달러 미만 등으로 나눠 검색할 </li></ul></div>…",
-    "createdAt": "2026-12-19T01:40:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39278&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "45분 만에 첫 웹사이트를 만든 DoorDash, AI 시대에는 어떻게 개발할까? [영상]",
-    "content": "<div><ul><li>DoorDash 공동 창업자 <strong>Andy Fang</strong>이 Y Combinator(YC) CEO <strong>Garry Tan</strong>과 Startup School Taipei에서 초기 배달 수요를 검증한 과정과 AI가 바꾼 개발 방식을 이야기함</li><li>창업팀은 45분 만에 만든 웹사이트에 PDF 메뉴와 전화번호를 올리고 직접 배달하며, 배달을 안 하던 식당의 음식도 사람들이 주문하는지부터 확인함</li><li>Fang은 지금도 사업의 성패를 가를 가설부터 시험하되, AI로 개발이 빨라진 만큼 초기 제품을 몇 주씩 시험하고 조금씩 고치는 주기는 더 짧아져야 한다고 봄</li><li>DoorDash에서는 한 팀이 한 분기 동안 맡았을 마이그레이션을 </li></ul></div>…",
-    "createdAt": "2026-12-19T01:30:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39277&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
-    "content": "<div><ul><li>금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 <strong>Abraham Thomas</strong>가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리</li><li>Claude Code는 소프트웨어 엔지니어들이 매일 직접 쓰며 다듬은 제품으로, 다른 산업에서 같은 성과를 내려면 현장마다 다른 예외와 업무 관행을 파악해야 함</li><li>스타트업은 <strong>경쟁사 모델까지 작업별로 조합</strong>하고 더 나은 모델이 나올 때마다 교체해 모델 기업 간 경쟁을 제품 개선에 활용할 수 있음</li><li>Claude로 업무 도구를 직접 만든 한 CFO도 회사가 커지자 장애를 알아챌 수 있을지, 보안</li></ul></div>…",
-    "createdAt": "2026-12-19T01:20:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39276&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -1020,17 +1031,6 @@
     "site": {
       "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
       "name": "Korean FE article"
-    }
-  },
-  {
-    "title": "The Life of a Database Row: What Really Happens Behind the Scenes",
-    "content": "<p>An INSERT, UPDATE, or DELETE might look like a small operation when looking at it from the outside. You add a row, change some values, or remove something that is no longer needed. But inside the database, such a request can involve memory, transaction logs, indexes, older row versions, and background cleanup. Also, other machines might be involved.</p><p>It’s the responsibility of the database to make these pieces work together while letting you run concurrent queries and dealing with crashes. This is why a committed row can still be waiting for its data page to reach disk, and a deleted row might continue to take up storage space.</p><p>In this article, we’ll look at the life of a row in the database with respect to these operations. Here’s what we’ll cover:</p><ul><li><p>What is a row</p></li><li><p>How insert operations work</p></li><li><p>The role of WAL</p></li><li><p>How update operations work</p></li><li><p>How delete operations work</p></li><li><p>Vacuum and compaction</p></li><li><p>How replication and backup work</p></li><li><p>How database commits generate work</p></li></ul><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!TuUD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!TuUD!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 424w, https://substackcdn.com/image/fetch/$s_!TuUD!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 848w, https://substackcdn.com/image/fetch/$s_!TuUD!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 1272w, https://substackcdn.com/image/fetch/$s_!TuUD!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!TuUD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!TuUD!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 424w, https://substackcdn.com/image/fetch/$s_!TuUD!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 848w, https://substackcdn.com/image/fetch/$s_!TuUD!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 1272w, https://substackcdn.com/image/fetch/$s_!TuUD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feab652-770f-41a7-80d3-ea2ec66b8b0f_2650x3068.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><h2>What is a Row?</h2>\n      <p>\n          <a href=\"https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really\" target=\"_blank\" rel=\"noopener noreferrer\">\n              Read more\n          </a>\n      </p>\n   ",
-    "createdAt": "2026-11-26T16:30:34.000+00:00",
-    "link": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
-    "author": "ByteByteGo",
-    "site": {
-      "id": "ca913be8-276c-4183-aa91-3ecb39b7637b",
-      "name": "ByteByteGo Newsletter"
     }
   },
   {
