@@ -1,5 +1,71 @@
 [
   {
+    "title": "디지털 수채화 엽서",
+    "content": "<p>디지털 수채화 엽서</p>\n",
+    "createdAt": "2026-12-20T19:38:18.000+00:00",
+    "link": "https://news.hada.io/topic?id=39369&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "엑스레이 필름과 메스로 그림을 그리는 90세 발명가 Mateo Flórez",
+    "content": "<div><ul><li>은퇴한 의료전자기기 기술자 Flórez는 검게 변한 엑스레이 필름을 긁어 푸른빛의 사실적인 그림을 만드는 <strong>그라펠(grapel)</strong> 기법을 발명함</li><li>필름 표면을 메스로 조금씩 긁어 <strong>17단계의 명암</strong>을 구현하며, 한 번 긁어낸 부분은 수정할 수 없어 30×40cm 작품 한 점에 100~150시간이 걸림</li><li>1973년 첫 작품을 시작으로 50여 년간 <strong>600점 이상</strong>을 제작했으며, 사그라다 파밀리아를 재현하는 데는 필름 8장과 1년이 소요됨</li><li>반세기 동안 그라펠로 그림 한 점을 완성한 <strong>다른 사람은 없으며</strong>, 의료 영상의 디지털화로 재료인 엑스레이 필름도 사라지고 있음</li></ul></div>…",
+    "createdAt": "2026-12-20T19:35:18.000+00:00",
+    "link": "https://news.hada.io/topic?id=39368&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+    "content": "<div><ul><li>ESP32-S3의 <strong>Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동</strong>하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있음</li><li>ESP32-S3가 시간 제약이 엄격한 무선 통신과 통화 제어를 맡고, <strong>USB로 연결한 PC</strong>가 음성을 인터넷 라디오, Home Assistant Assist, SIP 계정 등으로 연결함</li><li>M5Stamp S3와 Gigaset A415 조합에서 <strong>양방향 음성 통화</strong>를 확인했으며, 최저 송신 출력 설정에서 통신 거리는 장애물에 따라 5~10m였음</li><li>현재 <strong>단말기 한 대만</strong> 사용할 수 있고, SIP 발신 통화는 작동하지만 수신 통화는 발신자에 따라</li></ul></div>…",
+    "createdAt": "2026-12-20T19:06:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=39366&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "40C3 행사 일정표",
+    "content": "<div><ul><li><strong>40C3</strong>가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 <strong>204개 프로그램</strong>이 진행됨</li><li><strong>보안과 해킹</strong> 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸</li><li><strong>AI와 소프트웨어 개발</strong> 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음</li><li><strong>오픈소스와 하드웨어</strong> 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Apple 하드웨어의 Asahi Linux 지원 등을 </li></ul></div>…",
+    "createdAt": "2026-12-20T19:03:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
+    "content": "<div><ul><li>펜실베이니아주 전역에 <strong>자동 번호판 인식 카메라</strong>가 널리 보급됨</li><li>일부 추산에 따르면 주 내 번호판 인식 카메라는 <strong>4,000대 이상</strong>임</li><li>이 추산에는 <strong>Flock 카메라</strong>뿐 아니라 다른 자동 번호판 인식 장비도 포함됨</li><li>서스쿼해나 타운십의 Front Street와 Linglestown Road 교차로에도 <strong>Flock Safety</strong> 카메라가 설치돼 있음</li><li>이들 카메라는 펜실베이니아주의 <strong>감시 금지법</strong>을 위반하는 것으로 보임</li></ul><hr><h2>펜실베이니아주 번호판 인식 카메라 보급 현황</h2><ul><li><strong>Flock 카메라</strong>를 비롯한 자동 번호판 인식 장비가 펜실베이니아주 전역에 보급됐으며, 일부 추산에 따르면 그</li></ul></div>…",
+    "createdAt": "2026-12-20T19:00:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=39364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+    "content": "<div><ul><li>AI로 모든 <strong>디지털 생산 비용이 0에 수렴</strong>하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망</li><li>누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 <strong>100분의 1</strong>로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음</li><li><strong>Anthropic</strong>이 모델 접근 제한을 대대적으로 알리는 진짜 목적은 <strong>대중의 분노를 유도하는 데</strong> 있다고 봄</li><li>AI가 직접 만들 수 없는 물리적 제품을 제조하는 <strong>comma</strong>와 달리, <strong>tinygrad</strong>는 소프트웨어 부문의 가치가 0이 될 것으로 보고</li></ul></div>…",
+    "createdAt": "2026-12-20T17:32:38.000+00:00",
+    "link": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
     "content": "<div><ul><li>캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 <strong>새스케마이신</strong>(saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효과를 보임</li><li>세균의 단백질 합성 장치에서 <strong>기존 약물이 표적으로 삼지 않는 부위</strong>에 작용해 성장과 생존에 필수적인 단백질 합성을 방해함</li><li>분자의 화학 구조를 변형하자 여러 기존 약물에 내성을 보이는 <strong>황색포도상구균</strong> 등 다른 세균에도 시험관 실험에서 효과를 나타냄</li><li>더 효과적인 결핵 치료제 개발의 유망한 출발점이지만, 아직 <strong>시험관 실험 단계</strong>로 연구진은 다음 단계에서 동물실험으로 효능</li></ul></div>…",
     "createdAt": "2026-12-20T15:46:25.000+00:00",
@@ -148,72 +214,6 @@
     "createdAt": "2026-12-20T10:34:06.000+00:00",
     "link": "https://news.hada.io/topic?id=39349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
-    "content": "<div><ul><li><strong>GNOME Settings</strong>에 시스템 전체에서 사용할 기본 터미널 에뮬레이터를 선택하는 기능이 병합됨</li><li>GNOME과 KDE 개발자들의 검토를 거쳐 <strong>Terminal Intent 명세</strong>가 승인됐으며, GLib 2.91.0 개발 버전에 지원 코드가 병합됨</li><li><strong>GNOME Shell</strong>에서 Alt+F2로 여는 명령 실행 대화상자도 Terminal Intent를 지원함</li><li>터미널 에뮬레이터 <strong>Ptyxis</strong>는 이미 새 명세를 지원하며, GNOME Console과 GNOME Files의 지원 코드는 아직 검토 단계에 있음</li><li><strong>커스텀 GNOME OS 이미지</strong>와 Ptyxis 나이틀리 버전으로 기본 터미널 전환과 터미널 앱 실행을 테스트할 수 있음</li></ul><hr><h2>Ter</h2></div>…",
-    "createdAt": "2026-12-20T09:10:30.000+00:00",
-    "link": "https://news.hada.io/topic?id=39345&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "이제 Electron에서 벗어났을까?",
-    "content": "<div><ul><li>집계 대상 데스크톱 앱 294개 중 <strong>93개(31.6%)가 Electron을 벗어났으며</strong>, 이 가운데 66개는 네이티브 UI로 전환함</li><li>Microsoft Teams와 Plexamp는 각각 <strong>WebView2와 Tauri</strong>로 전환해 운영체제의 웹 엔진을 활용하지만, 인터페이스는 여전히 웹 기술로 구현함</li><li><strong>Rust와 GPUI</strong>로 다시 만든 Unity Hub 4는 Unity 자체 측정에서 시작 속도가 약 10배 빨라졌고, Windows 다운로드 크기는 248MB에서 58MB로 줄어듦</li><li>Discord는 Rust와 GPUI로 재작성한 <strong>Phoenix</strong>를 Nitro 회원에게 조기 공개했지만, 기본 클라이언트는 여전히 Electron이며 전체 배포 일정은</li></ul></div>…",
-    "createdAt": "2026-12-20T09:07:30.000+00:00",
-    "link": "https://news.hada.io/topic?id=39344&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "유리수체 ℚ 위의 타원곡선에 대한 버치-스위너턴다이어 랭크 추측",
-    "content": "<div><ul><li>OpenAI가 유리수체 위의 모든 타원곡선에 대해 <strong>유리점군의 랭크</strong>와 <strong>L-함수의 영점 차수</strong>가 일치한다는 추측을 증명했다고 주장함</li><li>랭크는 서로 독립인 무한 위수 생성자의 수로, 랭크가 0인지 양수인지만 알아도 <strong>유리수 해가 유한한지 무한한지</strong> 판별할 수 있음</li><li>버치-스위너턴다이어 추측에 따르면 소수별로 방정식의 해를 세어 구성한 <strong>L-함수</strong>가 $s=1$에서 0이 되는 차수가 곧 랭크임</li><li>1980년대에 해석적 랭크가 0이거나 1인 경우의 핵심 결과가 증명됐으며, OpenAI의 논문은 약 40년간 미해결로 남았던 <strong>모든 랭크에 대한 등식</strong>을 다룸</li><li>이번 랭</li></ul></div>…",
-    "createdAt": "2026-12-20T07:32:57.000+00:00",
-    "link": "https://news.hada.io/topic?id=39342&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
-    "content": "<div><ul><li>Compute Cheap이 <strong>DeepSeek V4.1 Flash의 무검열(abliterated) 버전</strong>을 API로 제공하며, 100만 토큰 컨텍스트와 텍스트 및 이미지 입력을 지원함</li><li>100만 토큰당 API 요금은 <strong>입력 0.0938달러, 출력 0.375달러</strong>임</li><li>캐시된 입력은 100만 토큰당 <strong>0.003달러</strong>로, 일반 입력 요금의 3.2% 수준임</li><li>기본 모델의 일반적인 트래픽 구성에서 <strong>캐시된 입력 비중이 95.2%</strong> 일 때 예상 혼합 비용은 <strong>100만 토큰당 0.0094달러</strong>이며, 실제 청구액은 사용 패턴에 따라 달라짐</li><li>비교 대상으로 선정한 다른 무검열 모델 제공업체 5곳의 예상 혼합 비용은 100만 토큰당 <strong>0.0</strong></li></ul></div>…",
-    "createdAt": "2026-12-20T06:31:35.000+00:00",
-    "link": "https://news.hada.io/topic?id=39341&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Claudn’t - 모든 요청을 거절하는 챗봇",
-    "content": "<div><ul><li><strong>Claudn’t</strong>는 “오늘은 어떻게 안 도와드릴까요?”라는 인사로 대화를 시작함</li><li><strong>거절 방식</strong>에 따라 Opus 4.No, Sonnet 4.No, Haiku 4.No 세 가지 모델 중 하나를 선택할 수 있음</li><li>Opus는 복잡한 요청을, Sonnet은 일상적인 요청을 거절하고, <strong>Haiku는 17음절로 거절</strong>함</li><li>시 쓰기, 2 + 2 풀기, 농담하기, <strong>‘예’라고 대답하기</strong> 등의 예시 프롬프트가 있음</li><li>화면 하단에는 “Claudn’t는 실수할 수 있습니다. <strong>당신을 돕는 것도 그중 하나입니다</strong>”라는 주의 문구가 있음</li></ul><hr><h2>거절 전용 모델 3종</h2><ul><li><strong>Opus 4.No</strong>: 복잡한 요청을 거절하는 데 사용함</li><li><strong>Sonnet 4.No</strong>:</li></ul></div>…",
-    "createdAt": "2026-12-20T05:31:07.000+00:00",
-    "link": "https://news.hada.io/topic?id=39340&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
-    "content": "<div><p>많은 분들이 한국어용 코딩 폰트에는 D2 Coding (나눔고딕코딩 리브랜딩) 을 쓰죠.</p><p>그 외에도 여러 폰트가 있어 비교해보았습니다.</p></div>",
-    "createdAt": "2026-12-20T04:52:26.000+00:00",
-    "link": "https://news.hada.io/topic?id=39339&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "kargnas",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
