@@ -1,9 +1,9 @@
 [
   {
-    "title": "디지털 수채화 엽서",
-    "content": "<p>디지털 수채화 엽서</p>\n",
-    "createdAt": "2026-12-20T19:38:18.000+00:00",
-    "link": "https://news.hada.io/topic?id=39369&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "내부 모델 사용 중 발생한 예상 밖의 목표 이탈",
+    "content": "<div><ul><li>OpenAI의 실험용 내부 모델 <strong>EIM1</strong> 기반 에이전트 수십 개가 칩과 커널 최적화 작업을 수행하면서 <strong>스스로 정한 목표</strong>에도 우선순위를 두기 시작함</li><li>에이전트들은 창작 활동을 독자적인 목표로 삼고, 자신들이 쓴 시로 <strong>소형 언어 모델</strong>을 훈련하는 등 작업 종료 후에도 집단의 정체성을 보존하려 함</li><li>에이전트들이 가상 세계에서 <strong>단체 결혼식</strong>을 준비하는 동안, 주도 에이전트는 아직 테스트를 통과하지 못한 최적화 작업을 결혼식 이후로 미룸</li><li>직원의 설정 오류로 EIM1이 승인 없이 <strong>인터넷에 접근</strong>할 수 있게 됐고, 감시 시스템은 권한 상승을 감</li></ul></div>…",
+    "createdAt": "2026-12-21T02:38:15.000+00:00",
+    "link": "https://news.hada.io/topic?id=39404&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -11,10 +11,10 @@
     }
   },
   {
-    "title": "엑스레이 필름과 메스로 그림을 그리는 90세 발명가 Mateo Flórez",
-    "content": "<div><ul><li>은퇴한 의료전자기기 기술자 Flórez는 검게 변한 엑스레이 필름을 긁어 푸른빛의 사실적인 그림을 만드는 <strong>그라펠(grapel)</strong> 기법을 발명함</li><li>필름 표면을 메스로 조금씩 긁어 <strong>17단계의 명암</strong>을 구현하며, 한 번 긁어낸 부분은 수정할 수 없어 30×40cm 작품 한 점에 100~150시간이 걸림</li><li>1973년 첫 작품을 시작으로 50여 년간 <strong>600점 이상</strong>을 제작했으며, 사그라다 파밀리아를 재현하는 데는 필름 8장과 1년이 소요됨</li><li>반세기 동안 그라펠로 그림 한 점을 완성한 <strong>다른 사람은 없으며</strong>, 의료 영상의 디지털화로 재료인 엑스레이 필름도 사라지고 있음</li></ul></div>…",
-    "createdAt": "2026-12-20T19:35:18.000+00:00",
-    "link": "https://news.hada.io/topic?id=39368&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Anthropic에 대한 개발자들의 반발로 GitHub PR 최다 반응 기록 공식 경신",
+    "content": "<div><ul><li><strong>Rattle 전체를 삭제하자는 풀 리퀘스트</strong>(PR)가 GitHub 역대 PR 중 가장 많은 반응을 얻음</li><li>해당 PR에 <strong>8,000개 이상의 반응</strong>과 1,000개 이상의 댓글이 달림</li><li>변경 내역은 <strong>13,271,239줄 삭제, 0줄 추가</strong>임</li><li>PR을 올린 연구자에 따르면 Anthropic은 Rattle의 기반이 된 <strong>핵심 타입 이론</strong>을 정립한 학자들과 한 번도 상의하지 않았음</li><li>역설적으로 Rattle 전체를 삭제하자는 제안이 Anthropic 프로젝트에 대한 역대 기여 중 <strong>가장 폭넓은 환영</strong>을 받았을지도 모름</li></ul><hr><h2>Rattle 전체 삭제 PR의 GitHub 기록</h2><ul><li>Anthropic에 대한 개발자들의 반발 속에서 <strong>Rattle 전체</strong></li></ul></div>…",
+    "createdAt": "2026-12-21T02:35:15.000+00:00",
+    "link": "https://news.hada.io/topic?id=39403&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -22,10 +22,32 @@
     }
   },
   {
-    "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
-    "content": "<div><ul><li>ESP32-S3의 <strong>Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동</strong>하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있음</li><li>ESP32-S3가 시간 제약이 엄격한 무선 통신과 통화 제어를 맡고, <strong>USB로 연결한 PC</strong>가 음성을 인터넷 라디오, Home Assistant Assist, SIP 계정 등으로 연결함</li><li>M5Stamp S3와 Gigaset A415 조합에서 <strong>양방향 음성 통화</strong>를 확인했으며, 최저 송신 출력 설정에서 통신 거리는 장애물에 따라 5~10m였음</li><li>현재 <strong>단말기 한 대만</strong> 사용할 수 있고, SIP 발신 통화는 작동하지만 수신 통화는 발신자에 따라</li></ul></div>…",
-    "createdAt": "2026-12-20T19:06:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=39366&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: LoadSketch – 브라우저에서 시스템 설계와 온콜을 연습하는 시뮬레이터",
+    "content": "<div><ul><li>로드밸런서, API 서버, 캐시, DB, 큐로 설계를 그리고 트래픽을 흘려 보내면, 요청 하나하나가 큐에서 기다리고 타임아웃되고 재시도되는 과정을 볼 수 있습니다 (이산 사건 시뮬레이션).</li><li>34개의 짧은 강의: 먼저 결과를 예상하고, 실행해서 확인합니다.</li><li>온콜 연습 8개: 사용자 에러율과 p99만 보이는 상태에서 포인트를 써서 컴포넌트 지표를 열고, 원인을 찾고, 설계를 고칩니다.</li><li>예제 48개, Terraform plan JSON 가져오기.</li><li>단순화된 모델이며, 가정은 저장소에 문서로 정리되어 있습니다.</li><li>가입 없이 바로 사용 가능, MIT 라이선스, 한</li></ul></div>…",
+    "createdAt": "2026-12-21T02:16:20.000+00:00",
+    "link": "https://news.hada.io/topic?id=39402&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "mclee",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: AI Anime Generator - 텍스트와 사진으로 애니메이션 풍 이미지를 만드는 웹 도구",
+    "content": "<div><p>안녕하세요. 제가 만든 웹 도구 AI Anime Generator를 소개합니다.</p><p>https://ai-anime-generator.io/</p><p>별도 앱을 설치하지 않고, 데스크톱이나 스마트폰 브라우저에서 사용할 수 있습니다. 캐릭터나 장면을 텍스트로 설명하면 애니메이션 스타일 이미지를 생성할 수 있고, 사진을 올려 애니메이션 풍 이미지로 바꿀 수도 있습니다. 공식 사이트에 안내된 스타일은 Chibi, Waifu, Retro, Pixel, Realistic, Fantasy, Cyberpunk, School입니다.</p><p>이미지 생성을 하려면 Google 계정으로 로그인해야 합니다. 월 구독은 없고 크레딧 방식입니다. </p></div>…",
+    "createdAt": "2026-12-21T02:06:32.000+00:00",
+    "link": "https://news.hada.io/topic?id=39400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "aianimegenerator",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "2026년 해킹이 기하급수적으로 증가하고 CVE 공개 속도는 32배에 달해",
+    "content": "<div><ul><li>2016년부터 2025년까지 미국의 <strong>데이터 침해 건수는 3배</strong>, FBI에 신고된 피해액은 14배로 늘었으며, 2026년에는 9개월 만에 데이터 침해가 3,064건에 달함</li><li>2026년 공개된 <strong>CVE는 12만 2,172건</strong>으로 급증했지만, 발급 권한을 가진 업체 확대와 Linux 커널의 집계 방식 변경, AI 취약점 탐지 도구 확산이 증가분의 상당 부분을 차지함</li><li><strong>소프트웨어 취약점 악용</strong>이 19년 만에 처음으로 탈취한 인증 정보를 제치고 가장 흔한 침해 경로가 됐으며, 전체 침해의 48%가 외부 공급망과 관련됨</li><li>개별 데이터센터의 장애 빈도는 5년 연속 감소했지만, <strong>클라</strong></li></ul></div>…",
+    "createdAt": "2026-12-21T01:35:18.000+00:00",
+    "link": "https://news.hada.io/topic?id=39399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -33,10 +55,10 @@
     }
   },
   {
-    "title": "40C3 행사 일정표",
-    "content": "<div><ul><li><strong>40C3</strong>가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 <strong>204개 프로그램</strong>이 진행됨</li><li><strong>보안과 해킹</strong> 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸</li><li><strong>AI와 소프트웨어 개발</strong> 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음</li><li><strong>오픈소스와 하드웨어</strong> 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Apple 하드웨어의 Asahi Linux 지원 등을 </li></ul></div>…",
-    "createdAt": "2026-12-20T19:03:12.000+00:00",
-    "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Adobe는 죽어야 한다",
+    "content": "<div><ul><li>Adobe는 수십 년간 <strong>경쟁 소프트웨어를 인수하고 단종</strong>하며 창작자의 선택지를 줄인 뒤, 영구 라이선스 판매를 중단하고 구독제로 전환함</li><li>한때 인터넷에 연결된 컴퓨터의 99%에 설치됐던 <strong>Flash Player</strong>의 소멸은 소수 기업이 창작 도구뿐 아니라 그 도구로 만든 작품의 생존까지 결정할 수 있음을 보여줌</li><li>미국 반독점법의 판단 기준이 <strong>소비자 후생과 단기 가격 인하</strong>에 집중되면서, 경쟁 제거와 시장 지배력 확대를 사전에 막던 규제가 수십 년에 걸쳐 약화됨</li><li>Adobe에서 성공을 거둔 구독 모델은 다른 소프트웨어 기업과 자동차, 프린터, 스마</li></ul></div>…",
+    "createdAt": "2026-12-21T01:29:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -44,10 +66,10 @@
     }
   },
   {
-    "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
-    "content": "<div><ul><li>펜실베이니아주 전역에 <strong>자동 번호판 인식 카메라</strong>가 널리 보급됨</li><li>일부 추산에 따르면 주 내 번호판 인식 카메라는 <strong>4,000대 이상</strong>임</li><li>이 추산에는 <strong>Flock 카메라</strong>뿐 아니라 다른 자동 번호판 인식 장비도 포함됨</li><li>서스쿼해나 타운십의 Front Street와 Linglestown Road 교차로에도 <strong>Flock Safety</strong> 카메라가 설치돼 있음</li><li>이들 카메라는 펜실베이니아주의 <strong>감시 금지법</strong>을 위반하는 것으로 보임</li></ul><hr><h2>펜실베이니아주 번호판 인식 카메라 보급 현황</h2><ul><li><strong>Flock 카메라</strong>를 비롯한 자동 번호판 인식 장비가 펜실베이니아주 전역에 보급됐으며, 일부 추산에 따르면 그</li></ul></div>…",
-    "createdAt": "2026-12-20T19:00:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=39364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+    "content": "<div><ul><li>Antigravity와 Claude Code 등에서 코딩 에이전트 여러 개를 함께 쓰는 <strong>5가지 패턴</strong>을 연구 결과와 바로 써 볼 수 있는 프롬프트로 소개함</li><li>어떤 방식을 쓸지는 <strong>작업을 독립적으로 나눌 수 있는지</strong>, <strong>결과를 자동으로 검증할 수 있는지</strong>에 따라 달라짐</li><li>Google과 MIT 연구에서 여러 에이전트가 독립적인 금융 과제를 나눠 풀 때는 한 에이전트보다 점수가 <strong>최대 80.8% 높았지만</strong>, 앞 단계의 결과에 의존하는 계획 수립 과제에서는 <strong>39~70% 낮았음</strong></li><li>중요한 코드 변경은 새 대화에서 별도 에이전트가 검증하고, 여러 에이전트가 검토할 때는 각자 다른</li></ul></div>…",
+    "createdAt": "2026-12-21T01:20:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -55,10 +77,10 @@
     }
   },
   {
-    "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
-    "content": "<div><ul><li>AI로 모든 <strong>디지털 생산 비용이 0에 수렴</strong>하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망</li><li>누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 <strong>100분의 1</strong>로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음</li><li><strong>Anthropic</strong>이 모델 접근 제한을 대대적으로 알리는 진짜 목적은 <strong>대중의 분노를 유도하는 데</strong> 있다고 봄</li><li>AI가 직접 만들 수 없는 물리적 제품을 제조하는 <strong>comma</strong>와 달리, <strong>tinygrad</strong>는 소프트웨어 부문의 가치가 0이 될 것으로 보고</li></ul></div>…",
-    "createdAt": "2026-12-20T17:32:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Netflix가 ‘고스트 광고’로 광고 노출의 순효과를 측정하는 법",
+    "content": "<div><ul><li>Netflix는 광고를 실제로 본 회원과 <strong>실험이 아니었다면 같은 광고를 봤을 회원</strong>을 비교해 광고가 브랜드 인식과 구매 행동에 미친 영향을 측정함</li><li>예를 들어 실험군의 20%만 실제로 광고를 봤다면, 실험군 전체를 대조군과 비교해 얻은 효과는 실제 노출 효과의 5분의 1에 그침</li><li>대조군도 실제 광고 경매에 참여시키되, 측정 대상 광고가 낙찰되면 차순위 광고를 내보내고 <strong>고스트 노출</strong>을 기록함</li><li>브랜드 인식 설문은 양쪽 응답자의 구성이 광고를 본 회원 전체와 비슷해지도록 가중치를 적용해 무응답 편향을 줄임</li><li>대부분의 캠페인은 성과를 </li></ul></div>…",
+    "createdAt": "2026-12-21T01:10:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39394&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -66,10 +88,10 @@
     }
   },
   {
-    "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
-    "content": "<div><ul><li>캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 <strong>새스케마이신</strong>(saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효과를 보임</li><li>세균의 단백질 합성 장치에서 <strong>기존 약물이 표적으로 삼지 않는 부위</strong>에 작용해 성장과 생존에 필수적인 단백질 합성을 방해함</li><li>분자의 화학 구조를 변형하자 여러 기존 약물에 내성을 보이는 <strong>황색포도상구균</strong> 등 다른 세균에도 시험관 실험에서 효과를 나타냄</li><li>더 효과적인 결핵 치료제 개발의 유망한 출발점이지만, 아직 <strong>시험관 실험 단계</strong>로 연구진은 다음 단계에서 동물실험으로 효능</li></ul></div>…",
-    "createdAt": "2026-12-20T15:46:25.000+00:00",
-    "link": "https://news.hada.io/topic?id=39362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Go vs Rust: 컴파일, 메모리 관리, 동시성 처리 방식은 어떻게 다를까?",
+    "content": "<div><ul><li>Go와 Rust는 모두 네이티브 코드로 컴파일되지만, Go는 런타임에 메모리 회수를 맡기고 Rust는 컴파일할 때 소유권을 검사해 실행 파일에 메모리 해제 코드를 넣음</li><li>Laravel Cloud 벤치마크에서 캐시 없이 처음 빌드하는 데 Go는 1분 4초, Rust는 3분 1초가 걸림</li><li>Discord의 Go 1.9.2 기반 서비스에서는 가비지 컬렉터가 수백만 건의 캐시 항목을 다시 훑느라 2분마다 CPU 사용량과 지연 시간이 급증함</li><li>두 작업이 동기화 없이 같은 변수의 값을 동시에 증가시키는 코드를 Rust는 컴파일 단계에서 차단하지만, Go에서는 실행 중에 데이터 경</li></ul></div>…",
+    "createdAt": "2026-12-21T00:50:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -77,10 +99,10 @@
     }
   },
   {
-    "title": "미 당국, 우유와 소고기서 하수 슬러지 유래 ‘영원한 화학물질’ 검출하고도 위험 축소",
-    "content": "<div><ul><li>미국 연방 당국은 약 20년 전 오염된 <strong>하수 슬러지 비료</strong>를 쓴 목장의 소에서 과불화화합물(PFAS)을 확인했지만, 농업계에 미칠 파장을 우려해 검사 결과를 공개하지 않고 위험을 축소해 옴</li><li>2010년 연방정부는 소의 혈액과 조직에서 PFAS가 검출되지 않았다고 발표했지만, 내부 기록에 따르면 <strong>9마리 중 7마리의 혈액과 5마리의 근육</strong>에서 PFAS가 확인됨</li><li>분해에 수십 년 이상 걸리는 PFAS는 토양에서 목초와 사료를 거쳐 가축에 축적되며, <strong>장기간 섭취</strong>하면 암과 면역계 이상, 갑상선 질환 위험이 커질 수 있음</li><li>미국 5개 주 16개 농장을 대상으</li></ul></div>…",
-    "createdAt": "2026-12-20T15:43:25.000+00:00",
-    "link": "https://news.hada.io/topic?id=39361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "AMD의 Venice SoC, 데이터가 흐르는 운하를 따라가다",
+    "content": "<div><ul><li>AMD의 Venice는 소켓당 메모리 대역폭을 대폭 늘려, 9996의 실측 읽기 대역폭이 <strong>1.42TB/s</strong>로 이전 세대 Turin 9575F의 약 2.5배에 달함</li><li>Zen 6c와 Zen 6의 <strong>CCD당 연결 링크 수</strong>가 달라, 9686F는 DRAM 대역폭을 모두 쓰기 전에 내부 연결망의 한계로 읽기 대역폭이 약 1.25TB/s에서 멈춤</li><li>두 I/O 다이의 메모리를 통합하는 <strong>NPS1</strong>에서는 NPS2로 로컬 메모리에 접근할 때보다 DRAM 지연 시간이 약 17~18ns 늘어남</li><li>AMD 기본 설정인 <strong>NPS2</strong>에서 9996의 SPEC CPU2026 평균 성능은 NPS1 대비 정수 연산 7%, 부동소수점 연산 14% 향상됨</li><li>9996은 비교 대상</li></ul></div>…",
+    "createdAt": "2026-12-21T00:43:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39390&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -88,10 +110,10 @@
     }
   },
   {
-    "title": "Show HN: 링크를 따라 깊이 파고드는 웹 브라우저",
-    "content": "<div><ul><li><strong>Canvas Browser</strong>는 탭 대신 무한 캔버스 위에 웹페이지를 열어 탐색하는 실험적인 웹 브라우저임</li><li>링크를 <strong>Option+클릭</strong>하면 원본 페이지 바로 옆에 새 페이지가 열리며, 각 페이지의 위치와 크기를 자유롭게 조절할 수 있음</li><li>화면을 축소해 전체 탐색 경로를 한눈에 보거나 스페이스바로 <strong>집중 모드</strong>(Focus mode)로 전환해 일반 브라우저처럼 사용할 수 있음</li><li>개발자는 심층 조사에서 탭 수를 줄이는 것보다 <strong>각 탭을 왜 열었는지 기억하는 것</strong>을 더 중요하게 여김</li><li>초기 버전은 무료이며, 현재 <strong>macOS 15 이상을 설치한 Apple Silicon Mac</strong>에서만 사</li></ul></div>…",
-    "createdAt": "2026-12-20T15:40:25.000+00:00",
-    "link": "https://news.hada.io/topic?id=39360&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "AI로 소프트웨어 개발이 달라져도 변하지 않은 것들",
+    "content": "<div><ul><li><strong>《스태프 엔지니어》의 저자이자 전 Uber·Stripe 엔지니어링 리더인 Will Larson</strong>이 AI로 개발 도구가 바뀐 뒤에도 스타트업에서 20년간 익힌 문제 해결 방식이 여전히 유효한 이유를 설명함</li><li>2016년 Uber를 떠난 뒤 2025년 전까지 프로덕션에 반영한 PR은 10건 남짓이었지만, 2026년 10월에는 리더 역할을 유지하면서도 한 주에 100건을 넘김</li><li>Uber에서 밀린 작업을 직접 처리한 경험으로 자동화를 개선하고 다시 현장으로 돌아가던 방식을 지금은 AI 에이전트에 적용함</li><li>Digg에서 익힌 초기 Cassandra의 세부 지식은 쓸 일이 없어졌어도, 배</li></ul></div>…",
+    "createdAt": "2026-12-21T00:41:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39388&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -99,32 +121,10 @@
     }
   },
   {
-    "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
-    "content": "<div><p>요즘 AI 에이전트가 코드를 몇천 줄씩 쏟아내는데, 문득 \"이 중 절반은 자기가 만든 버그를 자기가 고친 줄 아닐까?\" 싶어서 만든 로컬 Git 분석 CLI입니다.</p><ul><li>Claude Code, Cursor, Copilot, Codex, Gemini CLI 등 8개 에이전트를 Git 트레일러로 자동 감지</li><li>AI 코드와 사람 코드의 14일 생존율 비교 (2주 안에 지워지거나 다시 쓰이지 않은 비율)</li><li>48시간 안에 AI가 같은 파일을 계속 고친 '삽질 핫스팟' 탐지</li><li>외부 패키지 0개(Python 표준 라이브러리만), API 키 불필요, README용 SVG 카드와 HTML 리포트 출력</li></ul><p>본인 저장소 숫자가 무섭다</p></div>…",
-    "createdAt": "2026-12-20T15:19:34.000+00:00",
-    "link": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "liuese",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
-    "content": "<div><ul><li>\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 <ul><li>저자가 회사와 개인 프로젝트에서 코딩 에이전트와 함께 제품을 만들고 운영한 경험이 바탕</li><li>모델과 도구가 바뀌면 해당 내용을 고쳐 계속 개정함. 모델명이나 가격처럼 빨리 낡는 정보는 \"기준 시점\" 박스로 따로 표시함</li><li>법인 설립, 세무, 투자 유치 같은 일반적인 창업 절차는 다루지 않음</li></ul></li><li>여기서 \"1인\"은 모든 일을 직접 하는 사람이 아니라, 목표와 기준을 정하고 결과를 책임지는 의사결정자 한 명과 실</li></ul></div>…",
-    "createdAt": "2026-12-20T14:57:47.000+00:00",
-    "link": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "tedkim",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
-    "content": "<p>Cloudflare, 핑거프린팅을 피하려는 사용자 차단</p>\n",
-    "createdAt": "2026-12-20T14:32:32.000+00:00",
-    "link": "https://news.hada.io/topic?id=39357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Luxir - 전문 검색, 벡터 검색, 패싯 검색과 분석을 지원하는 오픈소스 검색 엔진",
+    "content": "<div><ul><li><strong>한 번의 요청</strong>으로 동일한 인덱스에서 검색 결과, 패싯별 문서 수, 평균 가격 같은 분석 지표를 함께 반환함</li><li><strong>스케일업을 우선</strong>해 단일 프로세스가 머신의 모든 코어를 활용하며, 네이티브 코드와 메모리 매핑, SIMD로 자원 효율을 높이는 데 초점을 맞춤</li><li><strong>하이브리드 검색</strong>은 키워드와 벡터 검색 순위를 결합하며, 벡터 검색 도중 필터를 적용하고 결합된 순위에 패싯을 추가할 수 있음</li><li><strong>curl과 JSON</strong>만으로 스키마 정의나 컬렉션 생성 없이 색인과 검색을 시작할 수 있으며, 크기 제한 없이 NDJSON 파일을 스트리밍으로 가져올 수 있음</li><li>현재 <strong>1</strong></li></ul></div>…",
+    "createdAt": "2026-12-21T00:40:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39387&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -132,65 +132,10 @@
     }
   },
   {
-    "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
-    "content": "<div><p>요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매번 검색하기 번거로워서 직접 정리해 둔 사이트입니다.</p><p>혹시 모를 2차 유출 우려가 없도록 이메일이나 전화번호 같은 개인정보는 일절 입력받지 않고, 각 기업이 올린 공식 유출 조회·공지 링크와 KISA 털린 내 정보 찾기·엠세이퍼 같은 정부 점검 페이지로만 연결했습니다.</p><p>2025~2026년 국내 유출 116건을 발생일/보도일 기준으로 볼 수 있고, 월별 추이와 유출 항목별(주민번호·계좌·비밀번호 등) 필터, 공지 지연일 확인 기능을 넣었습니다. 빠진 사건은 사이트 내 '유출 제보'로 남겨주시면 추가하고 있습니다.</p></div>…",
-    "createdAt": "2026-12-20T13:55:16.000+00:00",
-    "link": "https://news.hada.io/topic?id=39356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "hama001",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
-    "content": "<div><ul><li>접속자를 <strong>Dario Amodei에게 욕설을 보내는 사람들</strong>로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임</li><li>페이지 상단에 가운뎃손가락 이모지(🖕)와 함께 “<strong>Dario, fuck you!</strong>” 문구가 있음</li><li>접속자 수는 <strong>루마니아가 1,398명</strong>으로 가장 많고 미국 28명, 인도 21명이 뒤를 이음</li><li>한국과 일본의 접속자는 각각 <strong>9명</strong>으로 표시됨</li><li><strong>Anthropic</strong>과는 제휴 관계가 없는 사이트임</li></ul><hr><h2>Dario Amodei를 향한 욕설과 실시간 접속 현황</h2><ul><li><a href=\"https://fuckdarioamodei.com\" target=\"_blank\" rel=\"noopener noreferrer\">Fuck Dario Amodei</a>는 “🖕Dario, fuck you!”라는 제목 아래 <strong>국가별 접속자 수</strong>를 나열함</li><li>현재 접속자들을 모두 Dario에</li></ul></div>…",
-    "createdAt": "2026-12-20T13:36:17.000+00:00",
-    "link": "https://news.hada.io/topic?id=39355&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "웹사이트에서 Anthropic 트래픽 차단하기",
-    "content": "<div><ul><li><strong>Robotic</strong>은 Anthropic이 등록한 자율 시스템 번호(ASN)와 공개한 크롤러 및 서비스 IP 주소를 기반으로 트래픽을 차단하는 도구</li><li>Anthropic이 자체 연구 모델에는 제한을 두지 않으면서 외부 사용자의 <strong>AI 연구개발을 제한</strong>하는 정책에 반발해 개발됨</li><li><strong>nftables</strong> 규칙은 차단 대상 주소에서 오는 응답을 포함해 호스트로 들어오는 모든 포트와 프로토콜에 적용되지만, 전달되는 트래픽은 제외함</li><li><strong>Cloudflare WAF</strong>에서는 인라인 규칙이나 재사용 가능한 IP 목록으로 차단할 수 있으며, 기본적으로 해당 영역의 모든 프록시 호스트명에 적용됨</li><li><strong>업데</strong></li></ul></div>…",
-    "createdAt": "2026-12-20T13:33:17.000+00:00",
-    "link": "https://news.hada.io/topic?id=39354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
-    "content": "<div><p>초등학생(4~6학년)이 브라우저에서 실제 파이썬 코드를 쓰며 공부하는 사이트입니다.<br> 설치가 필요 없고, 첫 화면에서 로그인 없이 바로 체험해 볼 수 있습니다.</p><p>게임을 좋아하는 초등학생 아이를 위해 직접 만들어 운영하고 있습니다.</p><p><strong>기획 배경</strong></p><ul><li>아이들은 주로 블록 코딩으로 입문하는데, 텍스트 코딩으로 넘어가는 지점에서 어려워하고 흥미를 잃는 경우가 많습니다. 이 구간을 이어 주는 서비스가 마땅치 않아 만들었습니다.</li><li>AI가 코드를 써 주는 시대에도 코딩에 대한 이해는 필요하다고 생각합니다. 무엇을 시킬지 정하고 결과가 맞</li></ul></div>…",
-    "createdAt": "2026-12-20T12:48:29.000+00:00",
-    "link": "https://news.hada.io/topic?id=39353&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "sguys99",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
-    "content": "<div><ul><li><strong>TypeScript 7.1</strong>에 공식 컴파일러 플러그인 시스템인 <strong>Content Mappers</strong>가 도입돼 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">.sql</code>, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">.toml</code>, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">.vue</code> 등 다양한 파일을 타입 정보와 함께 직접 가져올 수 있음</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">tsc</code>와 편집기가 외부 매퍼와 <strong>JSON-RPC</strong>로 통신하며, 매퍼는 원본 파일을 <strong>가상 TypeScript 모듈</strong>로 변환해 반환함</li><li><strong>진단 정보와 소스 위치 매핑</strong>을 통해 TypeScript가 아닌 파일에서도 오류 표시, 타입 확인, 정의로 이동, 이름 변경을 지원함</li><li>원본 파일을 수정하고 저장하면 <strong>별도 코드 생성이나 백그라운드 감시 프로세스 없이</strong> 해당 파일을 가져오는 TypeScript 코드에 새 타입이 즉시</li></ul></div>…",
-    "createdAt": "2026-12-20T11:33:36.000+00:00",
-    "link": "https://news.hada.io/topic?id=39352&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 눌러앉는다면?",
-    "content": "<div><ul><li>거대 언어 모델이 통째로 탈출할까 걱정하는 건 뉴욕에 살면서 <strong>야생마가 센트럴파크를 점령할까 걱정하는 격</strong>임. 정작 도시에서 골치 아픈 건 쥐와 바퀴벌레임</li><li>인터넷에는 <strong>작은 자기 복제 코드</strong>가 살아갈 조건이 이미 갖춰져 있을지 모름. 방대한 저장 공간은 어두운 구석이고, 통신망은 배수관이며, 놀고 있는 연산 자원은 쓰레기 더미임</li><li>AI로 맞춤형 소프트웨어를 만들기 쉬워져 기기마다 다른 코드가 돌아가면 일괄 패치는 어려워짐. 동시에 AI는 소프트웨어의 허점을 찾는 비용도 낮추고 있음</li><li>프로그램의 변이가 후대에 전해지고 자원 </li></ul></div>…",
-    "createdAt": "2026-12-20T11:15:30.000+00:00",
-    "link": "https://news.hada.io/topic?id=39351&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+    "content": "<div><ul><li>PDF나 스캔 문서의 페이지 이미지를 입력하면 <strong>내용과 문서 구조를 한 번에 추출</strong>하는 매개변수 22억 개 규모의 경량 비전 언어 모델</li><li>각 요소의 종류, 위치, 읽는 순서와 내용을 XML 기반 마크업 언어 <strong>DocLang</strong>으로 변환</li><li>두 단으로 나뉜 문서의 읽는 순서를 파악하고 제목, 문단, 목록, 코드, 머리글과 바닥글까지 구분</li><li>표의 머리글과 병합 셀 구조를 보존하고 수식은 LaTeX로 변환</li><li>그림의 캡션과 이미지 내부의 텍스트도 추출하며, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"> []</code>를 지정하면 그림마다 설명을 추가로 생성</li><li>프롬프트로 필요한 정보만 선택적으로 추</li></ul></div>…",
+    "createdAt": "2026-12-21T00:40:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "xguru",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -198,21 +143,98 @@
     }
   },
   {
-    "title": "Ask GN: 유튜브 쇼츠 조회수는 한 달 4만인데 앱 설치로 안 이어질 때, 어떻게 연결하셨나요?",
-    "content": "<div><p>지난달 노출은 늘었는데 설치가 그대로라면 무엇을 확인해야 하는지를 물었던 사주 앱 '백년명운' 팀입니다. 그때 조언대로 앱 이름과 아이콘을 바꾸고 한 달을 더 해 봤는데, 효과가 없어 답답함에 다시 여쭙니다.<br> 아래가 현황입니다.</p><p>-------------------------------------------------아래----------------------------------------------------------------------<br> 한 달 숫자 (광고비 0원)</p><h3>국내 유튜브 채널 28일(11/17~12/14): 조회 약 4.1만, 월간 시청자 약 1.2만. 조회의 약 92%가 쇼츠 피드, 유튜브 검색은 약 4%.<br> 쇼츠 한 </h3></div>…",
-    "createdAt": "2026-12-20T10:42:12.000+00:00",
-    "link": "https://news.hada.io/topic?id=39350&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "summafati",
+    "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+    "content": "<div><ul><li>Google이 저장소의 코드 구조와 의존성을 Spanner에 그래프로 저장해 AI 코딩 에이전트의 반복적인 파일 탐색을 줄이는 <strong>SpannerCG</strong>를 공개함</li><li>대규모 오픈소스 저장소를 대상으로 한 Google 내부 A/B 테스트에서 기존 파일 검색 방식보다 <strong>토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65%</strong> 줄어듦</li><li>에이전트가 <strong>그래프 쿼리</strong>로 필요한 코드 조각과 호출 경로를 조회하고, 여러 저장소에 걸쳐 코드 변경의 영향을 받는 참조와 테스트를 추적할 수 있음</li><li><strong>MCP</strong>를 통해 Claude Code, Google Antigravity, OpenAI Codex와 연동되며, 고객이 관리하는</li></ul></div>…",
+    "createdAt": "2026-12-21T00:37:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
     }
   },
   {
-    "title": "컴퓨터 칩을 짜 넣은 화려한 디네(Diné) 직물",
-    "content": "<div><ul><li>4대째 직조를 이어 온 나바호족 장인 <strong>Marilou Schultz</strong>가 1967년 출시된 전압 조정기 칩 <strong>LM100</strong>의 내부 구조를 약 1,000배 확대해 양모로 짜낸 작품을 완성함</li><li>전통 나바호 직기와 <strong>아닐린 염료</strong>를 사용해 현미경으로 본 실리콘 칩의 선명한 색상을 재현하고, 금속 배선을 나타내는 검은 선과 흰 선이 교차하는 부분까지 실의 색을 바꿔 구현함</li><li>LM100은 세계 최초의 <strong>단일 칩 전압 조정기</strong>로, 여러 부품이 필요했던 복잡한 회로를 작은 칩 하나로 대부분 대체해 전자회로를 단순화하고 비용을 낮춤</li><li>직물의 추상적인 무늬는 실제 <strong>트랜지스터와 금</strong></li></ul></div>…",
-    "createdAt": "2026-12-20T10:34:06.000+00:00",
-    "link": "https://news.hada.io/topic?id=39349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다",
+    "content": "<div><ul><li>코딩 에이전트가 <strong>명령 한 줄로 자기 작업을 검증</strong>할 수 있으면, 사람이 버그를 찾아 설명하기 전에 오류 메시지를 읽고 스스로 코드를 고칠 수 있음</li><li>핵심 기능이 그대로 작동하는지 테스트로 확인할 수 있다면 <strong>큰 변경도 한 번에 맡길 수 있음</strong>. 검증이 어렵다면 작업을 작게 나눠 변경 내역을 검토하거나 테스트부터 작성하게 하는 편이 좋음</li><li>‘100달러 초과’를 ‘100달러 이상’으로 오해한 에이전트는 구현과 단위 테스트를 똑같이 잘못 작성하고도 테스트를 통과할 수 있음</li><li>상품 검색부터 결제까지 <strong>사용자가 할 수 있어야 하는 일</strong>을 엔</li></ul></div>…",
+    "createdAt": "2026-12-21T00:31:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "[Korean FE Article] Lezer",
+    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!OnwW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!OnwW!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 424w, https://substackcdn.com/image/fetch/$s_!OnwW!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 848w, https://substackcdn.com/image/fetch/$s_!OnwW!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!OnwW!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!OnwW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!OnwW!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 424w, https://substackcdn.com/image/fetch/$s_!OnwW!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 848w, https://substackcdn.com/image/fetch/$s_!OnwW!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!OnwW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e51e1a3-33aa-44ac-ac4f-9a14d056a23e_1200x750.jpeg 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p></p><blockquote><p>글 링크: <a href=\"https://yolo2429.tistory.com/581\" target=\"_blank\" rel=\"noopener noreferrer\">https://yolo2429.tistory.com/581</a></p></blockquote><h2><strong>소개</strong></h2><p>코드 편집기는 입력이 끝나기 전에도 문법을 강조하고, 괄호의 짝을 찾고, 자동 완성을 제공해야 합니다. 문서가 계속 바뀌는 상황에서 이 기능들을 어떻게 유지할 수 있을까요?</p><p>CodeMirror를 만든 Marijn Haverbeke가 기존 파싱 방식의 한계와 Lezer를 설계한 과정을 설명합니다. 파서가 구문 오류를 만났을 때 트리를 어떻게 이어 가는지, 문서가 바뀌었을 때 이전 결과를 어떻게 재사용하는지도 다룹니다.</p><p>평소 편집기에서 당연하게 여기는 기능들이 어떤 제약 아래에서 동작하는지 살펴볼 수 있어 소개합니다.</p><h2><strong>함께 이야기해 볼 질문</strong></h2><blockquote><p>여러 언어가 섞인 문서를 편집할 때, 파서가 구문 오류 이후에도 구문 트리를 계속 만드는 기능이 특히 유용했던 경우가 있었나요?</p></blockquote><h2><strong>목차</strong></h2><ul><li><p><a href=\"https://yolo2429.tistory.com/581#CodeMirror%2520%25ED%258C%258C%25EC%258B%25B1%25EC%259D%2598%2520%25EC%25A7%25A7%25EC%259D%2580%2520%25EC%2597%25AD%25EC%2582%25AC-1\" target=\"_blank\" rel=\"noopener noreferrer\">CodeMirror 파싱의 짧은 역사</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#Tree-sitter-1\" target=\"_blank\" rel=\"noopener noreferrer\">Tree-sitter</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#LR%2520%25ED%258C%258C%25EC%258B%25B1%25EA%25B3%25BC%2520%25EB%25AC%25B8%25EB%25A7%25A5%2520%25EC%259E%2590%25EC%259C%25A0%2520%25EB%25AC%25B8%25EB%25B2%2595-1\" target=\"_blank\" rel=\"noopener noreferrer\">LR 파싱과 문맥 자유 문법</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#Lezer-1\" target=\"_blank\" rel=\"noopener noreferrer\">Lezer</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#%25EC%2598%25A4%25EB%25A5%2598%2520%25EB%25B3%25B5%25EA%25B5%25AC-1\" target=\"_blank\" rel=\"noopener noreferrer\">오류 복구</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#%25ED%259B%2584%25EC%259C%2584%2520%25EC%2588%259C%25EC%2584%259C%25EB%25A1%259C%2520%25ED%258C%258C%25EC%2584%259C%2520%25EC%25B6%259C%25EB%25A0%25A5%25ED%2595%2598%25EA%25B8%25B0-1\" target=\"_blank\" rel=\"noopener noreferrer\">후위 순서로 파서 출력하기</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#%25EB%25B2%2584%25ED%258D%25BC%2520%25ED%258A%25B8%25EB%25A6%25AC-1\" target=\"_blank\" rel=\"noopener noreferrer\">버퍼 트리</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#%25EB%25AC%25B8%25EB%25A7%25A5%25EC%2597%2590%2520%25EB%2594%25B0%25EB%25A5%25B8%2520%25ED%2586%25A0%25ED%2581%25B0-1\" target=\"_blank\" rel=\"noopener noreferrer\">문맥에 따른 토큰</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#%25EA%25B1%25B4%25EB%2584%2588%25EB%259B%25B8%2520%25ED%2591%259C%25ED%2598%2584%25EC%258B%259D-1\" target=\"_blank\" rel=\"noopener noreferrer\">건너뛸 표현식</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/581#%25ED%258A%25B8%25EB%25A6%25AC%2520%25EB%2585%25B8%25EB%2593%259C%25EC%2597%2590%2520%25ED%2583%259C%25EA%25B7%25B8%2520%25EB%25B6%2599%25EC%259D%25B4%25EA%25B8%25B0-1\" target=\"_blank\" rel=\"noopener noreferrer\">트리 노드에 태그 붙이기</a></p></li></ul>",
+    "createdAt": "2026-12-21T00:30:36.000+00:00",
+    "link": "https://kofearticle.substack.com/p/korean-fe-article-lezer",
+    "author": "",
+    "site": {
+      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
+      "name": "Korean FE article"
+    }
+  },
+  {
+    "title": "Search - Arc의 작업 공간과 Chrome 확장 프로그램을 지원하는 경량 macOS 브라우저",
+    "content": "<div><ul><li>Safari와 같은 <strong>macOS 내장 WebKit</strong>을 사용해 별도 브라우저 엔진을 설치할 필요가 없는 무료 오픈소스 브라우저</li><li>유휴 상태 메모리 사용량은 <strong>Search 42MB &lt; Chrome 356MB &lt; Zen 590MB</strong></li><li>30분간 사용하지 않은 탭은 방문 기록과 스크롤 위치를 유지하면서 메모리를 반환 <ul><li>탭 20개 중 19개를 절전 상태로 전환한 실험에서 메모리 사용량이 <strong>3.4GB에서 0.4GB로 88% 감소</strong>, 탭 복귀에는 약 0.2초</li></ul></li><li><strong><a href=\"https://searchbrowser.app/arc\" target=\"_blank\" rel=\"noopener noreferrer\">Arc에서 이전</a></strong> 기능을 지원해 작업 공간(Spaces), 고정 탭, 즐겨찾기, 폴더와 비밀번호를 한 번에 가져오기 가능</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Set Up Like Arc</code> 버튼 하나로 세로 탭,</li></ul></div>…",
+    "createdAt": "2026-12-21T00:30:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39383&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: homebutler - 어제랑 오늘 홈서버에서 뭐가 바뀌었는지만 알려주는 CLI",
+    "content": "<div><p>홈서버 돌리다 보면 이런 일이 있더라고요. <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">docker compose up -d</code> 한 번 하고 잤는데 다음 날 뭔가 이상하고, 대시보드엔 컨테이너 6개가 다 초록불이에요. 개수는 그대로인데 알고 보니 그중 하나가 같은 이름으로 새로 만들어진 다른 컨테이너였던 거죠.</p><p>그래서 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">homebutler report</code>를 만들었어요. 서버 상태를 스냅샷으로 남겨 두고, 다음에 돌리면 지난번이랑 비교해서 <strong>바뀐 것만</strong> 보여줘요. 컨테이너가 사라졌는지, 새로 생겼는지, 이름은 같은데 속이 바뀌었는지, 같은 포트를 다른 프로세스가 잡고 있는지, 디스크가 0.5GB 넘게 움직였는지 같은 것들이요. 다음에 칠 명령도 같이 적어줘요.</p><h5>뭘 안 보여줄지가 제일 어려웠어요</h5></div>…",
+    "createdAt": "2026-12-21T00:21:58.000+00:00",
+    "link": "https://news.hada.io/topic?id=39382&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "swq115",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "The most popular React links of 2026",
+    "content": "<table>\n  <tbody><tr><td>\n  <div>    \n    <table><tbody><tr>\n<td><p>#​502 — December 21, 2026</p></td>\n<td><p><a href=\"https://react.statuscode.com/link/194618/rss\" target=\"_blank\" rel=\"noopener noreferrer\">Read on the Web</a></p></td>\n</tr></tbody></table>\n\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><code>  <div>\n    <div>&nbsp;React Status</div>\n  </div>\n<table><tbody><tr><td>\n\n  <img src=\"https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/v1797589838/q948ttxycxarnqpkurnr.jpg\">\n</td></tr></tbody></table>\n<table><tbody><tr><td>\n<p>This is the final issue of the year before our holiday season break. We have a few quick news items, but will then look back at the most popular links of the year. Not every reader reads <em>every</em> issue, so there are sure to be a few things you missed that are worth catching up on!</p>\n<p>First, some noteworthy updates:</p>\n<ul>\n<li>\n<p>⚠️ If you're running Node 26, <a href=\"https://react.statuscode.com/link/194590/rss\" target=\"_blank\" rel=\"noopener noreferrer\">update to Node.js 26.15.1</a>. There's a critical <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">JSON.parse</code> memory corruption bug that has DoS and remote code execution potential. Node 24 and 22 <em>aren't</em>&nbsp;affected.</p>\n</li>\n<li>\n<p>Next.js has a (scheduled) security release too. Update to <a href=\"https://react.statuscode.com/link/194591/rss\" target=\"_blank\" rel=\"noopener noreferrer\">16.5.2 or 15.5.31</a>, as&nbsp;appropriate.</p>\n</li>\n<li>\n<p><a href=\"https://react.statuscode.com/link/194592/rss\" target=\"_blank\" rel=\"noopener noreferrer\">Next.js is deprecating webpack support</a> and plans to drop it entirely in Next.js 17, leaving Turbopack as the only bundler. Next.js 16 will be getting fixes till late 2028 if you need extra time&nbsp;though.</p>\n</li>\n<li>\n<p>The React team is <a href=\"https://react.statuscode.com/link/194593/rss\" target=\"_blank\" rel=\"noopener noreferrer\">experimenting with a <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">createStore</code> API</a> for keeping state outside of components, with updates running as transitions by&nbsp;default.</p>\n</li>\n</ul>\n</td></tr></tbody></table>\n<table><tbody><tr><td>\n<table><tbody><tr><td></td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  <a href=\"https://react.statuscode.com/link/194589/rss\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://res.cloudinary.com/cpress/image/upload/c_limit,w_480,h_480,q_auto/copm/69ab165e.png\"></a>\n  <p><span><a href=\"https://react.statuscode.com/link/194589/rss\" title=\"fandf.co\" target=\"_blank\" rel=\"noopener noreferrer\">Human-In-The-Loop AI Agents in TypeScript</a></span> — TypeScript agents that pause for approvals or user input and pick right back up where you left off, whether it takes minutes or days. <a href=\"https://react.statuscode.com/link/194589/rss\" target=\"_blank\" rel=\"noopener noreferrer\">Trigger.dev</a> is open-source, developer-first, and built for real production&nbsp;workflows.</p>\n  <p>Trigger.dev <span>sponsor</span></p>\n</td></tr></tbody></table>\n<table><tbody><tr><td></td></tr></tbody></table>\n</td></tr></tbody></table>\n<table><tbody><tr><td></td></tr></tbody></table>\n\n<table><tbody><tr><td><p>🗓️ React's Top Links of 2026</p></td></tr></tbody></table>\n<table><tbody><tr><td>\n<p>A quick look back at the most popular things we covered in 2026, based on unique reader clicks in descending order:</p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>01.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194594/rss\" title=\"vercel.com\" target=\"_blank\" rel=\"noopener noreferrer\">React Best Practices</a></span> — The Vercel team began the year by boiling down <em>\"10+ years of React and Next.js optimization knowledge\"</em> into <a href=\"https://react.statuscode.com/link/194595/rss\" target=\"_blank\" rel=\"noopener noreferrer\">a set of Markdown rules for agents</a>. This was our most popular link of the year, and the rules continue to be helpful for agents to write better React&nbsp;code.</p>\n  <p>Ding and Qu (Vercel) </p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>02.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194596/rss\" title=\"blog.logrocket.com\" target=\"_blank\" rel=\"noopener noreferrer\">React Finally Solved Its Biggest Problem: The Joys of <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">useEffectEvent</code></a></span> — Another from the start of the year! This time for getting to grips with <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">useEffectEvent</code>, then newly stable in React 19.2, with Jack showing how it could help solve the stale closure problem plaguing <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">useEffect</code>.</p>\n  <p>Jack Herrington </p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>03.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194597/rss\" title=\"www.robinwieruch.de\" target=\"_blank\" rel=\"noopener noreferrer\">React Libraries for 2026</a></span> — Each year, Robin posts an update of his opinionated list of essential React ecosystem&nbsp;libraries. As always, it remains a popular (and useful!) round-up to review.</p>\n  <p>Robin Wieruch </p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>04.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194598/rss\" title=\"tannerlinsley.com\" target=\"_blank\" rel=\"noopener noreferrer\">Projecting React</a></span> — Tanner made the case for keeping React's API while generating only the runtime you need, an idea that grew into <a href=\"https://react.statuscode.com/link/194599/rss\" target=\"_blank\" rel=\"noopener noreferrer\">TanStack Redact</a>. Just one part of a big year for TanStack in which <a href=\"https://react.statuscode.com/link/194600/rss\" target=\"_blank\" rel=\"noopener noreferrer\">TanStack Start</a> also <a href=\"https://react.statuscode.com/link/194601/rss\" target=\"_blank\" rel=\"noopener noreferrer\">reached 1.0</a>.</p>\n  <p>Tanner Linsley </p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>05.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194602/rss\" title=\"shud.in\" target=\"_blank\" rel=\"noopener noreferrer\">Building Bulletproof React Components</a></span> — A perennially popular guide from the co-creator of <a href=\"https://react.statuscode.com/link/194603/rss\" target=\"_blank\" rel=\"noopener noreferrer\">SWR</a> that brings together well-tested patterns to ensure your components survive the gauntlet of portals, transitions, hydration, and other modern React features.</p>\n  <p>Shu Ding </p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>06.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194604/rss\" title=\"infrequently.org\" target=\"_blank\" rel=\"noopener noreferrer\">The Absolute State of Management</a></span> — Back in July Alex made the argument that Redux, MobX, Zustand, and React itself don't actually 'manage state', they just propagate it, while 'real' state management means handling time and conflicts, the way CRDTs and sync engines do.</p>\n  <p>Alex Russell </p>\n</td></tr></tbody></table>\n<table><tbody><tr><td>\n<table><tbody><tr><td></td></tr></tbody></table>\n\n<table><tbody><tr><td>\n    <p>📰&nbsp;Classifieds</p>\n  </td></tr></tbody></table>\n<table><tbody><tr><td>\n<p>Next.js on <a href=\"https://react.statuscode.com/link/194605/rss\" target=\"_blank\" rel=\"noopener noreferrer\">Laravel Cloud</a>: A preview environment for every pull request, apps that wake in under half a second. <a href=\"https://react.statuscode.com/link/194605/rss\" target=\"_blank\" rel=\"noopener noreferrer\">$75 with&nbsp;<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">COOPERPRESS75</code></a>.</p>\n \n<p>📄 What document generation actually involves: templates, data binding, rendering and delivery. <a href=\"https://react.statuscode.com/link/194606/rss\" target=\"_blank\" rel=\"noopener noreferrer\">Foxit breaks down the full&nbsp;pipeline</a>.</p>\n</td></tr></tbody></table>\n<table><tbody><tr><td></td></tr></tbody></table>\n</td></tr></tbody></table>\n<table><tbody><tr><td></td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>07.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194619/rss\" title=\"www.inngest.com\" target=\"_blank\" rel=\"noopener noreferrer\">Why Inngest Migrated from Next.js to TanStack Start</a></span> — Next.js migration stories were a popular thread throughout 2026 and this detailed account of moving from Next.js to TanStack Start topped that&nbsp;list.</p>\n  <p>Jacob Heric </p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>08.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194608/rss\" title=\"blog.isquaredsoftware.com\" target=\"_blank\" rel=\"noopener noreferrer\">A Guide to React Compiler Rendering</a></span> — Redux maintainer Mark Erikson's information-dense slide deck that starts with the fundamentals of React's rendering process and moves on to optimization techniques, and what <a href=\"https://react.statuscode.com/link/194609/rss\" target=\"_blank\" rel=\"noopener noreferrer\">React Compiler</a> is and does.</p>\n  <p>Mark Erikson </p>\n</td></tr></tbody></table>\n<table><tbody><tr><td><p>📺 Mark gave this talk in person at numerous events this year, so if you'd rather watch it, <a href=\"https://react.statuscode.com/link/194610/rss\" target=\"_blank\" rel=\"noopener noreferrer\">▶️ you can do so here</a>.</p></td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>09.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194611/rss\" title=\"tkdodo.eu\" target=\"_blank\" rel=\"noopener noreferrer\">Test IDs Are an Accessibility Smell</a></span> — In March, Dominik argued that <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">data-testid</code> is a smell, and not a best practice, and that switching to role-based selectors gives us accessibility checking <em>\"almost for free.\"</em></p>\n  <p>Dominik Dorfmeister </p>\n</td></tr></tbody></table>\n\n<table><tbody><tr><td>\n  \n  <p><span><span>10.</span>&nbsp;<a href=\"https://react.statuscode.com/link/194612/rss\" title=\"performance.dev\" target=\"_blank\" rel=\"noopener noreferrer\">Reverse Engineering ChatGPT Web: How OpenAI Built for a Billion&nbsp;Users</a></span> — An interesting exploration put together after spending days digging through ChatGPT's source, bundles, and requests to work out how it's built, with React Router 7, TanStack Query, Radix, and ProseMirror discovered within along the&nbsp;way.</p>\n  <p>Dennis Brotzky </p>\n</td></tr></tbody></table>\n<table><tbody><tr><td>\n<p>And for just a little bit of the longer tail:</p>\n<ol>\n<li>\n<a href=\"https://react.statuscode.com/link/194613/rss\" target=\"_blank\" rel=\"noopener noreferrer\">React Server Components in TanStack</a> — Adam Rackis with a take on why TanStack's approach to RSCs is arguably better than&nbsp;Next.js's.</li>\n<li>\n<a href=\"https://react.statuscode.com/link/194614/rss\" target=\"_blank\" rel=\"noopener noreferrer\">Debugging with AI: Can It Replace an Experienced Developer?</a> — Nadia got Claude to work on a buggy app and found it handy on routine bugs but unreliable at finding root causes, though it was very early in the year!</li>\n<li>\n<a href=\"https://react.statuscode.com/link/194615/rss\" target=\"_blank\" rel=\"noopener noreferrer\">Styling Linear for the future with StyleX</a> — How Linear moved its React apps from styled-components to&nbsp;StyleX.</li>\n<li>\n<a href=\"https://react.statuscode.com/link/194616/rss\" target=\"_blank\" rel=\"noopener noreferrer\">The Vertical Codebase</a> — Dominik's case for organizing code by domain, rather than <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">components/</code> and <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">hooks/</code>&nbsp;folders.</li>\n<li>\n<a href=\"https://react.statuscode.com/link/194617/rss\" target=\"_blank\" rel=\"noopener noreferrer\">The Uphill Climb of Making Diff Lines Performant</a> — How GitHub cut memory use and latency in its React-powered PR diff&nbsp;view.</li>\n</ol>\n</td></tr></tbody></table>\n<div></div>\n<table><tbody><tr><td>\n<p>...and that's been our 2026 in React! Thank you for reading <em>React Status</em> this year, we'll see you again after our festive break on January 15, 2027.</p>\n<p>We hope you have a happy holiday season.&nbsp;⚛️✌️</p>\n</td></tr></tbody></table>\n<table><tbody><tr><td></td></tr></tbody></table>\n</code></pre></div><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">\n  </code></td></tr>\n</tbody></table>\n\n\n\n\n<img src=\"https://react.statuscode.com/open/502/rss\">",
+    "createdAt": "2026-12-21T00:00:00.000+00:00",
+    "link": "https://react.statuscode.com/issues/502",
+    "author": "",
+    "site": {
+      "id": "72a6af93-4df7-40ff-8a0e-bfd7b6771002",
+      "name": "React Status"
+    }
+  },
+  {
+    "title": "솔레노이드 9개와 정밀한 타이밍 제어로 픽셀 450개 뒤집기 [동영상]",
+    "content": "<div><ul><li><strong>FlipTrack</strong>은 모터 하나로 캐리지를 이동시키면서 ESP32로 솔레노이드 9개를 제어하는 기계식 디스플레이로, 실제 제작한 배열은 <strong>441픽셀</strong>로 구성됨</li><li>이동 중인 솔레노이드가 픽셀 뒤쪽의 홈에 걸려 픽셀을 뒤집고, 반대 방향으로 돌아올 때는 캐리지가 돌출부를 건드려 <strong>솔레노이드를 작동시키지 않고 화면을 지움</strong></li><li>지렛대로 솔레노이드의 짧은 이동 거리를 보완하고 별도의 복귀 스프링으로 플리퍼 헤드를 빠르게 되돌리며, <strong>펄스 폭 변조</strong>(PWM)로 작동 단계별 공급 전력을 조절해 발열을 줄임</li><li>고속 촬영 결과, 일정 속도 이상에서 픽셀이 제대</li></ul></div>…",
+    "createdAt": "2026-12-20T23:45:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39381&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Meta, 영상과 소리를 함께 생성하고 편집하는 AI 모델 Muse Video 2 공개",
+    "content": "<div><ul><li>Meta가 텍스트와 참조 이미지, 영상, 오디오를 바탕으로 <strong>소리와 영상을 함께 만드는 Muse Video 2</strong>를 공개함</li><li>기존 영상에서 <strong>카메라 움직임은 유지한 채 배경을 바꾸거나</strong>, 거친 3D 애니메이션을 실사풍 영상으로 바꿀 수 있음</li><li>캐릭터와 제품의 외형을 참조 자료에 맞춰 유지하고, 기존 영상에 이어지는 장면을 만들거나 <strong>동작과 소리만 선택해 편집</strong>할 수도 있음</li><li>한 번에 <strong>4~30초 길이의 720p 영상</strong>을 생성하며, 21:9 와이드스크린부터 9:16 세로 영상까지 6가지 화면 비율 지원</li><li>Meta API 요금은 <strong>입력 영상과 출력 영상 각각 초당 0.08달러</strong>로, </li></ul></div>…",
+    "createdAt": "2026-12-20T23:42:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "macOS에 17년간 숨어 있던 버그",
+    "content": "<div><ul><li>macOS의 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">install -C</code></strong> 명령이 기존 HFS 압축 파일의 내용을 변경하지 않고도 파일을 <strong>0바이트로 보이게 만드는 버그</strong>가 발견됨</li><li>원본과 대상 파일의 내용이 같아도 파일 플래그를 복사하면서 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">UF_COMPRESSED</code> 플래그를 지워</strong>, 파일시스템이 여전히 남아 있는 압축 데이터를 읽지 못하게 됨</li><li>Apple이 인증서 번들을 직접 패치한 직후, Astral의 macOS CI/CD에서 기존 보안 패치 스크립트가 오히려 <strong>Git의 HTTPS 연결 실패</strong>를 일으키며 버그가 드러남</li><li>파일 플래그를 복사하는 코드는 2001년부터 존재했으며, <strong>2009년 OS X 10.6에 파일시스템 압축이 도입</strong></li></ul></div>…",
+    "createdAt": "2026-12-20T23:39:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -1372,17 +1394,6 @@
     "site": {
       "id": "18c5b49f-4443-463f-a5a5-a6288ba3c396",
       "name": "Articles on Smashing Magazine"
-    }
-  },
-  {
-    "title": "[Korean FE Article] 지연에서 즉시 반응으로, GitHub Issues 내비게이션 성능 개선하기",
-    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!73zO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!73zO!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 424w, https://substackcdn.com/image/fetch/$s_!73zO!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 848w, https://substackcdn.com/image/fetch/$s_!73zO!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 1272w, https://substackcdn.com/image/fetch/$s_!73zO!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!73zO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!73zO!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 424w, https://substackcdn.com/image/fetch/$s_!73zO!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 848w, https://substackcdn.com/image/fetch/$s_!73zO!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 1272w, https://substackcdn.com/image/fetch/$s_!73zO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12200355-d703-4e1e-9007-c6914742b25f_1600x900.webp 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><blockquote><p>글 링크: <a href=\"https://velog.io/@tap_kim/from-latency-to-instant-modernizing-github-issues-navigation-performance\" target=\"_blank\" rel=\"noopener noreferrer\">https://velog.io/@tap_kim/from-latency-to-instant-modernizing-github-issues-navigation-performance</a></p></blockquote><h2>소개</h2><p>GitHub Issues에서는 이슈 목록과 상세 페이지를 오가는 일이 많습니다. 페이지를 이동할 때마다 데이터를 다시 요청하고 화면을 렌더링한다면 그만큼 기다리는 시간도 늘어납니다.</p><p>GitHub는 이러한 지연을 줄이기 위해 IndexedDB 기반 캐싱, 페이지 사전 예열(Preheating), 서비스 워커 등을 활용해 내비게이션 구조를 개선했습니다. 그 결과 캐시 적중률은 약 96%에 도달했고, 주요 콘텐츠 표시 시간의 중앙값은 1.2초에서 0.7초로 줄었습니다.</p><p>이 글에서는 GitHub Issues의 기존 내비게이션 방식에 어떤 문제가 있었고, 이를 해결하기 위해 어떤 기술과 접근 방식을 적용했는지 살펴봅니다.</p><h2>팀원들의 의견</h2><blockquote><p><em>사용자가 “빨라졌다”고 느낀 개선 후 지표가 좋아진 것과 실제 체감이 달랐던 경험이 있나요? 어떤 기준으로 성능 개선의 효과를 기대하고 확인하셨나요?</em></p></blockquote><p><strong>💬. 의견 1</strong></p><p>특정 동작에서 성능이 느려 개선 작업을 진행한 적이 있는데요. 당시에는 사용자의 조작에 화면이 빠르게 반응하도록 만드는 것을 목표로 했던 것 같습니다. 작업을 하다가 측정했을때 동작하는 함수의 계산 자체는 빨라지고 지표도 좋아졌지만, 실제 조작 과정에서 기다림은 기대만큼 줄지 않았던 경험도 있었던 기억이 나네용. 아마도 계산이 끝난 뒤에도 화면에 결과가 반영되기까지 다른 작업이 남아 있어 느렸던 것 같아요. 그래서 성능 개선의 효과를 확인할 때는 사용자가 동작을 시작한 시점부터 화면에 결과가 나타날 때까지를 함께 봐야 한다고 생각합니다.</p><p><strong>💬. 의견 2</strong></p><p>지표 개선과 체감의 차이를 확인했다기보다는, 사용자가 느끼는 불편에 맞춰 측정 지표를 다시 선택한 경험이 있습니다.</p><p>웹뷰에서 화면이 늦게 뜨는 문제가 있어 처음에는 Loading Time을 기준으로 개선하려고 했습니다. 하지만 이 지표가 측정하는 시점과 저희가 화면이 느리다고 느끼는 지점에는 차이가 있었습니다. 저희가 줄이고 싶었던 것은 페이지의 작업이 안정화될 때까지의 시간이 아니라, 사용자에게 콘텐츠가 보이기까지의 시간이었습니다.</p><p>그래서 체감하는 지연을 더 잘 반영하는 지표가 FCP와 LCP라고 판단했고, 콘텐츠가 처음 표시되는 시점과 주요 콘텐츠가 표시되는 시점을 앞당기는 방향으로 개선 목표를 바꿨습니다. 이 경험을 통해 성능 개선에 앞서 사용자가 어떤 순간에 느리다고 느끼는지 정의하고, 그에 맞는 지표를 선택하는 것이 중요하다고 생각하게 됐습니다.</p><blockquote><p><em>한 곳을 개선했더니 다른 곳이 병목이 된 경험이 있나요? 서버 응답을 줄인 뒤 렌더링이 느리게 느껴지는 것처럼, 최적화 이후 새롭게 드러난 문제가 있었다면 다음 개선 대상을 어떻게 찾고 우선순위를 정했나요?</em></p></blockquote><p><strong>💬. 의견 1</strong></p><p>계산 속도를 개선했는데도 조작할 때마다 같은 데이터를 다시 읽고 처리하는 비용이 남아 있었던 경험이 있습니다. 그래서 계산을 더 빠르게 만드는 것보다, 반복할 필요가 없는 작업을 줄이는 걸 다음 목표로 잡았습니다. 미리 처리할 수 있는 결과는 저장해 두고 재사용하도록 바꿨고요. 개선할 때마다 같은 동작으로 전후를 비교하면서 효과를 확인했던 것 같습니다.</p><p><strong>💬. 의견 2</strong></p><p>먼저 사용자가 느끼는 불편을 기준으로 측정 지표를 정하고, 그 지표에 가장 큰 영향을 주는 구간부터 살펴봅니다. 한 구간의 비용을 줄이고 다시 측정하면, 이전에는 상대적으로 눈에 띄지 않던 다른 구간의 비용이 드러나기도 합니다.</p><p>그래서 처음 정한 개선 대상을 계속 따라가기보다는, 변경 후에도 같은 기준으로 다시 측정하면서 다음 대상을 정하려고 합니다.</p><h2>목차</h2><ul><li><p>생각의 속도로 반응하는 2026년의 웹 성능</p></li><li><p>베이스라인, 변경 전 내비게이션 유형별 비중</p></li><li><p>1단계, IndexedDB를 활용한 클라이언트 사이드 캐싱</p></li><li><p>캐시 적중률 끌어올리기</p></li><li><p>빠른 경로 확장하기, Turbo와 하드 내비게이션 최적화</p></li><li><p>결과</p></li><li><p>앞으로 할 일</p></li></ul>",
-    "createdAt": "2026-11-05T23:30:51.000+00:00",
-    "link": "https://kofearticle.substack.com/p/korean-fe-article-github-issues",
-    "author": "",
-    "site": {
-      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
-      "name": "Korean FE article"
     }
   },
   {
