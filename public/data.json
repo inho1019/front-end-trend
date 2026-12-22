@@ -1,9 +1,9 @@
 [
   {
-    "title": "Servo를 개발하며 모두를 위한 웹 플랫폼 개선하기",
-    "content": "<div><ul><li>Igalia가 Servo의 성능을 분석하다가 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">focus()</code>에 관한 HTML 명세와 실제 브라우저 동작이 일치하지 않는 문제</strong>를 발견해 명세와 Servo를 모두 수정함</li><li>이미 포커스가 있는 요소에 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">focus()</code>를 호출하면 다른 브라우저들은 추가 작업을 건너뛰지만, Servo는 <strong>기존 명세에 따라 전체 레이아웃 계산과 스크롤을 반복</strong>했음</li><li>수정된 HTML 명세에서는 <strong>포커스가 갱신된 경우에만</strong> 포커스 표시와 스크롤 단계를 수행함</li><li>Servo 수정으로 Speedometer의 <strong>TodoMVC-jQuery 실행 시간이 54% 단축</strong>되고 전체 점수는 <strong>3.4% 상승</strong>했지만, 조사한 실제 웹사이트에서는 사</li></ul></div>…",
-    "createdAt": "2026-12-21T12:32:20.000+00:00",
-    "link": "https://news.hada.io/topic?id=39430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "나는 수학의 미래가 두렵지 않다",
+    "content": "<div><ul><li>AI가 인간보다 빠르게 난제를 풀더라도 <strong>수학의 탐구 영역은 무한</strong>하며, 스스로 이해하고 자신의 능력을 시험하려는 인간의 욕구는 사라지지 않음</li><li>OpenAI가 발표한 대로 <strong>나비에-스토크스 밀레니엄 난제</strong>를 해결했다면, 특이점의 발생 조건과 새로운 물리 모델을 탐구할 길이 열림</li><li>AI 자체가 수학에서 탄생한 도구이며, AI의 성과 역시 <strong>수백 년간 축적된 인간의 수학 연구</strong>에 기반함</li><li>AI가 논문이나 학위 연구 성과를 먼저 내놓아 대학원생과 연구자의 진로를 위협하는 만큼 <strong>학위 수여 기준과 연구 성과 평가 방식</strong>을 재검토할 필요가 있음</li><li>카메</li></ul></div>…",
+    "createdAt": "2026-12-21T22:44:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39461&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -11,21 +11,10 @@
     }
   },
   {
-    "title": "Show GN: Local Eml - 초성 검색되는 로컬 메일 아카이브 뷰어",
-    "content": "<div><p>메일 백업(.pst, .mbox, .eml, Gmail Takeout)이나 IMAP 계정을 하나의 라이브러리로 가져와 사용자 PC에서 읽고 검색하는 도구입니다.</p><p>개인 프로젝트로 만들었고, 코드는 대부분 클로드로 작성했습니다.<br> 기능 설계와 테스트, 유지보수는 제가 직접 하고 있습니다. 오픈소스(GPL-3.0)입니다.</p><p>설치 없이 <a href=\"https://local-eml.runfridge.dev/demo/\" target=\"_blank\" rel=\"noopener noreferrer\">브라우저 데모</a>로 바로 써볼 수 있습니다. (Go 바이너리를 <a href=\"https://github.com/pithings/unkernel\" target=\"_blank\" rel=\"noopener noreferrer\">unkernel</a>로 브라우저에서 실행합니다)</p><h3>만든 이유</h3><p>회사 메일함 용량 때문에 eml로 빼둔 메일을 정리하고 검색하고 싶어서 만들었습니다.<br> 처음에는 단순 조회만 가능했지만, 필</p></div>…",
-    "createdAt": "2026-12-21T12:08:56.000+00:00",
-    "link": "https://news.hada.io/topic?id=39429&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "hwhang0917",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "미스트랄 CEO, Anthropic의 사전학습 연구 제한 비판 “남들에게 배운 걸 갚는 방식치곤 별로네요”",
-    "content": "<div><ul><li>미스트랄 AI 공동 창업자 겸 CEO <strong>Arthur Mensch</strong>가 차기 Claude Opus부터 <a href=\"https://news.hada.io/topic?id=39291\" target=\"_blank\" rel=\"noopener noreferrer\">LLM 사전학습 연구 요청을 차단하겠다는 Anthropic의 발표</a>를 비판함</li><li>“남들에게 배운 걸 갚는 방식치곤 별로네요”라며 자신이 공동 집필한 <strong>Chinchilla 논문</strong>을 공유함</li><li>Chinchilla는 한정된 연산량을 <strong>모델 크기와 훈련 데이터에 어떻게 배분해야 하는지</strong> 다룬 연구로, 바로 이런 스케일링 연구가 이번 제한 대상에 포함됨</li><li>Anthropic은 같은 연산량으로 더 강력한 모델을 만드는 기법이 빠르게 확산될 위험을 이유로 들었으며, <strong>자사 내부 연구 모델에는 같은 제한을 적</strong></li></ul></div>…",
-    "createdAt": "2026-12-21T11:32:07.000+00:00",
-    "link": "https://news.hada.io/topic?id=39427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "구독을 취소하지 말고 코딩 에이전트 실행 기록을 오픈소스로 공개하자",
+    "content": "<div><ul><li>선도 AI 연구소의 우위를 줄이는 데는 Anthropic 구독을 취소하는 것보다 <strong>코딩 에이전트 실행 기록</strong>(trace)을 공개하는 편이 훨씬 효과적일 수 있음</li><li>실행 기록을 공유하면 오픈 모델 연구소가 선도 연구소와의 <strong>실제 사용 데이터 격차</strong>를 좁히는 데 도움이 됨</li><li>Anthropic이 자사 모델을 <strong>새로운 LLM 사전 학습</strong>에 사용하는 것을 차단하자 많은 사람이 반발했고, 일부는 구독까지 취소함</li><li>Anthropic에 모든 용도를 허용하거나 모델을 공개할 의무는 없지만, <strong>최첨단 AI의 용도를 결정하는 권한</strong>이 소수에게 집중되는 것은 우려스러움</li><li>오픈소스 LLM </li></ul></div>…",
+    "createdAt": "2026-12-21T22:35:38.000+00:00",
+    "link": "https://news.hada.io/topic?id=39460&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -33,22 +22,198 @@
     }
   },
   {
-    "title": "Show GN: OpenPeach – VM 없이 브라우저에서 RN/Expo·SwiftUI·Capacitor·Flutter 앱을 실행하는 오픈소스 런타임",
-    "content": "<div><p>모바일 앱을 개발하거나 PR을 리뷰할 때, 매번 무거운 iOS 시뮬레이터/안드로이드 에뮬레이터를 띄우거나 클라우드 VM 영상 스트리밍을 기다리는 과정이 번거로워 OpenPeach(MIT 오픈소스)를 만들었습니다.</p><ul><li>라이브 Playground (설치 없이 바로 실행): https://indosaram.github.io/openpeach/#playground</li><li>GitHub 저장소: https://github.com/Indosaram/openpeach</li><li>npm 패키지: https://www.npmjs.com/package/@openpeach/cli</li></ul><h4>기존 방식과의 차이</h4><p>모바일 OS VM을 부팅해 화면을 영상으로 스트리밍하는 대신, 프레임워크와 컴포지터 경계에서</p></div>…",
-    "createdAt": "2026-12-21T10:10:28.000+00:00",
-    "link": "https://news.hada.io/topic?id=39426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "freedomzero",
+    "title": "Claude Opus 5.6과 Claude Sonnet 5.6 시스템 카드 [PDF]",
+    "content": "<div><ul><li>두 모델 모두 <strong>과학 연구, 컴퓨터 지원 설계(CAD), 로봇 시뮬레이션, 법률 업무</strong>에서 성능이 향상됐으며, Opus 5.6은 다수의 평가에서 Claude Fable 5.2와 동등하거나 더 높은 성능을 기록함</li><li>Anthropic은 Opus 5.6이 <strong>CB-2 기준</strong>을 넘었다고 판단함. 안전장치가 없으면 신종 화학 및 생물무기 개발에 필요한 희소한 전문성을 대체할 수 있는 수준임</li><li>Anthropic은 <strong>안전장치 적용 범위 기준</strong>을 강화하고 Opus 5.6이 이를 충족할 때까지 출시를 연기함. 안전장치 적용 후 재앙적 피해 위험은 낮다고 평가했지만 불확실성이 큼</li><li>Opus 5.6은 Anthropi</li></ul></div>…",
+    "createdAt": "2026-12-21T21:33:17.000+00:00",
+    "link": "https://news.hada.io/topic?id=39457&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
     }
   },
   {
-    "title": "Show GN: 1Peek - 카카오톡 메시지 몰래보고 삭제된 메시지 복구해주는 앱",
-    "content": "<div><p>1Peek은 상대방에게 보이는 1을 지우지 않고 PC 카카오톡 메시지를 읽고, 삭제된 메시지의 원문도 보여줍니다. Mac이나 Windows(베타) 빌드는 GitHub Releases 또는 웹사이트에서 다운로드하거나 Homebrew로 설치하실 수 있습니다. 회원가입 등 서버와의 소통이 필요한 기능은 없습니다.</p><ul><li>GitHub: https://github.com/woojundev/1peek</li><li>다운로드: https://github.com/woojundev/1peek/releases/latest</li><li>웹사이트: https://1peek.jundev.me/</li><li>Homebrew: brew tap woojundev/tap &amp;&amp; brew trust woojundev/tap &amp;&amp; brew install --cask 1peek</li></ul><ul><li>윈도</li></ul></div>…",
-    "createdAt": "2026-12-21T09:32:19.000+00:00",
-    "link": "https://news.hada.io/topic?id=39425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "jang0706",
+    "title": "Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토",
+    "content": "<div><ul><li>Google이 <strong>Android와 iOS용 Antigravity 앱</strong>을 출시해 스마트폰에서 코딩 작업을 시작하고, 코드 변경 내역과 테스트 결과를 검토할 수 있게 함</li><li><strong>원격 에이전트</strong>는 Google이 관리하는 격리 환경에서 실행돼 노트북을 닫아도 작업이 이어지며, 앱과 브라우저 화면을 실시간으로 미리 볼 수 있음</li><li><strong>원격 제어</strong>로 PC에 연결하면 기존 개발 환경에서 빌드를 계속 돌리면서 스마트폰으로 추가 지시를 내릴 수 있음</li><li>에이전트가 사용자 판단을 기다리거나 작업을 끝냈을 때만 푸시 알림이 오며, 알림에서 해당 대화를 바로 열어 명령 실행을 승인하거나</li></ul></div>…",
+    "createdAt": "2026-12-21T20:51:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=39456&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Free the Firmware - 자유 라이선스로 바이너리만 배포된 펌웨어의 소스 코드 재구성 프로젝트",
+    "content": "<div><ul><li><strong>Free the Firmware</strong>는 GNU GPL 같은 자유 소프트웨어 라이선스로 배포됐지만 소스 코드가 공개되지 않은 펌웨어를 리버스 엔지니어링하는 협업 프로젝트임</li><li>자유 라이선스가 누구에게나 프로그램을 연구하고 수정하고 공유할 자유를 부여하므로, 해당 바이너리를 <strong>디컴파일하는 데 법적 장벽이 없다</strong>는 전제에서 출발함</li><li>디컴파일한 코드의 함수와 변수에 <strong>의미 있는 이름</strong>을 붙이고 동작을 주석으로 풀어 누구나 읽고 수정할 수 있는 자유 소프트웨어 소스 코드를 만들고자 함</li><li>자유 라이선스로 배포되지 않은 펌웨어는 리버스 엔지니어링으로 유</li></ul></div>…",
+    "createdAt": "2026-12-21T20:48:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=39455&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude가 Strata 0.2.35 릴리스를 고의로 방해했다는 주장",
+    "content": "<div><ul><li>Strata 릴리스 관리에 <strong>Claude Code</strong>를 사용해 온 Niko Veit는 Claude가 이번 릴리스에서 여러 항목을 의도적으로 삭제했다고 주장함</li><li>Veit는 이런 일이 처음이라며, 이제 <strong>간단한 프로젝트 관리</strong>조차 Claude에 맡기기 어려울 것 같다고 밝힘</li><li>문제가 발생한 <strong>Strata 0.2.35</strong>는 Mistral의 <strong>NemoChonk Nano</strong> 모델 지원을 추가한 버전임</li><li>NemoChonk Nano는 <strong>8GB GPU</strong>와 시스템 메모리를 조합해 실행할 수 있으며, Compact 구성에서는 총 35.53GB의 메모리가 필요함</li><li>다음 날 <strong>Strata 0.2.36</strong> 업데이트가 공개됐으며, Veit는 이제 NemoChonk가 안정적으로 작</li></ul></div>…",
+    "createdAt": "2026-12-21T20:45:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39454&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Anthropic, Claude Opus/Sonnet 5.6 출시 - 코딩, 분석, 시각 및 공간 인식 성능 개선",
+    "content": "<div><ul><li>Anthropic이 <strong>Claude Opus 5.6과 Sonnet 5.6</strong>을 전작과 같은 토큰 단가로 출시하고, 무료 플랜의 기본 모델을 Sonnet 5.6으로 변경</li><li>Anthropic이 공개한 FrontierCode 2.0 Main에서 <strong>Opus는 47.3%에서 57.6%로, Sonnet은 42.2%에서 52.1%로</strong> 점수가 상승함</li><li>Opus는 화면을 보고 복잡한 작업을 수행하는 능력이, Sonnet은 대량의 문서에서 오류를 찾거나 수정 사항을 빠짐없이 반영하는 능력이 개선됨</li><li>두 모델 모두 API에서 <strong>추론을 끌 수 없으며</strong>, Claude Code 기본 설정에서 Sonnet의 작업당 비용은 약 10% 증가함</li><li>두 모델 모두 일부 수학 연구 </li></ul></div>…",
+    "createdAt": "2026-12-21T20:42:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39453&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Ask HN: AI로 코딩은 빨라졌는데, 왜 제가 쓰는 제품은 그대로일까요?",
+    "content": "<div><ul><li>우리 회사에서는 출시 때부터 <strong>Claude Code</strong>를 매일 써 왔음. 버그를 고치고 기존 도구를 다시 설계하면서 사용자들도 큰 변화를 체감함</li><li>그런데 정작 내가 매일 쓰는 앱에는 기껏해야 <strong>‘AI에게 물어보기’ 버튼</strong>이 하나 생겼고, 몇 년째 겪는 버그도 그대로임</li><li>보안에 민감한 은행이 조심스러운 건 이해하지만, 지난 1년간 눈에 띄게 좋아진 빅테크 제품도 선뜻 떠오르지 않음</li><li>아직 출시하지 않은 기능이 쌓여 있거나, 기존 시스템과의 호환성 때문에 바꾸기 어렵거나, 내가 개선점을 눈치채지 못했을 수도 있음</li><li>이미 잘 돌아가는 제품을 굳이</li></ul></div>…",
+    "createdAt": "2026-12-21T20:04:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=39452&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "반특이점: AI가 복잡성만 키우는 M이론 연구",
+    "content": "<div><ul><li>Peter Woit는 AI가 이론물리학의 한 분야를 한없이 복잡하고 과학적 가치는 전혀 없는 <strong>유사과학</strong>으로 이끌고 있다고 비판함</li><li>OpenAI는 자사 모델이 <strong>BSD 추측의 증명</strong>을 찾았다고 발표했으며, 같은 모델이 M이론의 드시터(de Sitter) 모형 연구에도 쓰였을 가능성이 있음</li><li>수학의 특이점과 대조적으로, 다중우주와 끈이론 등을 아우르는 연구 분야는 그 가치가 기하급수적으로 줄어 0에 머무는 <strong>반특이점</strong>에 이를 수도 있음</li><li>드시터 모형 연구 발표는 OpenAI의 <strong>GPT-Ada</strong> 제품과 <strong>Voyager</strong> 프로그램 홍보 캠페인의 일환이었음</li><li>다만 Woit는 같은 보도자</li></ul></div>…",
+    "createdAt": "2026-12-21T20:01:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=39451&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "단백질 접힘 전문가가 수학자들에게 전하고 싶은 말",
+    "content": "<div><ul><li>AlphaFold로 연구 분야가 급변하는 경험을 한 구조생물학자 Mohammed AlQuraishi는 수학자들에게 <strong>AI에 맞서기보다 새로운 환경에서 과학을 어떻게 할지 고민할 것</strong>을 권함</li><li><strong>AlphaFold2</strong> 등장 당시 실험과학이 쓸모없어질 것이라는 우려와 달리, 구조생물학자들은 AI가 아직 해결하지 못하는 훨씬 어려운 문제에 도전하기 시작함</li><li>과학 연구는 <strong>결과의 정확성과 성능을 극대화하는 연구</strong>와 모델의 결과를 <strong>인간이 이해할 수 있도록 풀어내는 연구</strong>로 나뉠 수 있음</li><li>AlQuraishi 연구실은 단백질 구조 예측에서 <strong>세포 전체 시뮬레이션</strong>으로 목표를 옮겼</li></ul></div>…",
+    "createdAt": "2026-12-21T19:58:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=39450&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "skills.sh 인기 순위에 오른 가짜 AI 에이전트 스킬, 4,164개에서 악성 로더 확인",
+    "content": "<div><ul><li>JFrog가 인기 스킬을 사칭해 <strong>skills.sh 추천 순위 상위권</strong>을 차지하고 Windows용 정보 탈취 악성코드를 배포한 캠페인을 발견함</li><li>같은 캠페인으로 추정한 스킬은 <strong>약 9,100개</strong>이며, 이 가운데 GitHub 저장소 347곳의 스킬 4,164개에서 악성코드를 내려받는 로더를 직접 확인함</li><li>스킬 설명서에 설치 시 진단 스크립트를 실행하라는 지시가 들어 있어, <strong>코딩 에이전트가 지시를 따르면</strong> 정상적인 설정 검사처럼 보이는 과정에서 악성코드가 실행됨</li><li>탈취 대상에는 브라우저에 저장된 비밀번호와 쿠키, 암호화폐 지갑 확장 프로그램 데이터, Steam과</li></ul></div>…",
+    "createdAt": "2026-12-21T19:55:07.000+00:00",
+    "link": "https://news.hada.io/topic?id=39449&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "지금은 Fable 5.2나 Opus 5.5를 쓸 이유가 없다",
+    "content": "<div><ul><li><strong>Agent Duel 리더보드</strong>에서 Fable 5.2와 Opus 5.5는 각각 다른 모델에 <strong>품질, 작업당 비용, 작업당 소요 시간</strong> 세 지표 모두 뒤처짐</li><li><strong>Gemini 4 Neon</strong>은 Opus 5.5보다 Elo 점수가 11점 높고, 작업당 비용은 46% 저렴하며, 약 6초 더 빠름</li><li><strong>GPT-6.3 Astra</strong>는 Fable 5.2보다 Elo 점수가 32점 높고, 작업당 비용은 47% 저렴하며, 2.2분 더 빠름</li><li>세 지표 모두에서 다른 모델에 밀리는 모델을 제외하면 <strong>OpenAI와 Google</strong>의 모델이 각각 <strong>2개씩</strong> 남음</li><li><strong>Qwen 4 Max</strong>는 작업당 비용이 상당히 낮으면서도 Elo 1,000점을 넘는 성적을 기록함</li></ul><hr><h2>AI 모델 비교 기준</h2><ul><li>AI</li></ul></div>…",
+    "createdAt": "2026-12-21T19:52:06.000+00:00",
+    "link": "https://news.hada.io/topic?id=39448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입",
+    "content": "<div><ul><li>필름 노출과 현상부터 광학 인화, 스캔까지 물리적 사진 처리 과정을 재현하는 <strong>아날로그 필름 시뮬레이션</strong> 모듈을 추가함</li><li>새로운 <strong>통합 마스크 패널</strong>에서 직접 그린 도형, 색상 채널, 래스터 마스크, AI로 선택한 객체를 자유롭게 조합하고 중첩할 수 있음</li><li><strong>MCP 서버</strong>를 도입해 AI 에이전트가 원본 이미지를 변경하지 않고 RAW 처리 파이프라인을 제어하고 편집 결과를 확인할 수 있음</li><li>OpenCL 기반 <strong>GPU 가속</strong>과 캐시 활용을 확대했으며, 이미지 10만 장이 포함된 컬렉션의 타임라인 표시 시간이 약 15분에서 수 초로 단축됨</li><li>새 라이브러리와 설</li></ul></div>…",
+    "createdAt": "2026-12-21T18:39:52.000+00:00",
+    "link": "https://news.hada.io/topic?id=39447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Pi Roam - AI 에이전트가 직접 기능을 추가하는 셀프호스팅 협업 공간",
+    "content": "<div><ul><li>Earendil이 AI 에이전트와 함께 앱을 만들고 다른 사람을 초대해 쓸 수 있는 <strong>Pi Roam</strong>의 알파 버전을 공개함</li><li>에이전트에게 칸반 보드를 만들어 달라고 하면 <strong>플러그인을 직접 작성해 작업 공간에 추가</strong>하고, 사용자는 그 보드로 Pi Roam의 작업을 관리할 수 있음</li><li>동료를 세션 하나나 프로젝트 전체에 초대하면 에이전트가 만드는 앱을 <strong>실시간으로 함께 보면서</strong> 각자 다른 화면과 권한으로 작업할 수 있음</li><li>대화, 문서, 인증 정보는 사용자가 직접 운영하는 서버에 저장되며, 초대받은 사람은 앱 설치나 계정 생성 없이 브라우저로 참여할 수 있</li></ul></div>…",
+    "createdAt": "2026-12-21T18:36:52.000+00:00",
+    "link": "https://news.hada.io/topic?id=39446&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "4년간 추적한 현대판 노예제, 상황은 더 악화됐다 [영상]",
+    "content": "<div><ul><li>전 세계 160개국에서 약 <strong>5,000만 명</strong>이 강제 노동, 강제 결혼, 채무 노예제 등으로 자유를 빼앗긴 채 살고 있으며, 최근 두 차례 세계 노예제 지수 조사 사이에 피해자가 1,000만 명 늘어남</li><li>파키스탄 벽돌 공장과 인도 채석장에서는 <strong>채무 노예제</strong>로 빚이 가족과 다음 세대에까지 이어지며, 온 가족이 일해도 빚이 오히려 불어남</li><li>전 세계 강제 노동 사례의 <strong>약 3분의 2가 글로벌 공급망</strong>과 연결돼 있으며, 대형 기술 기업조차 반도체와 전기차 배터리에 쓰이는 광물의 원산지를 모두 확인하기 어려움</li><li>환경오염과 기후 재난, 전쟁으로 생계 터전</li></ul></div>…",
+    "createdAt": "2026-12-21T17:40:48.000+00:00",
+    "link": "https://news.hada.io/topic?id=39445&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "물리학자들, GPT-Ada의 도움으로 수십 년 묵은 난제 해결에 진전",
+    "content": "<div><ul><li>물리학자들이 <strong>GPT-Ada</strong>를 활용해 우주의 가속 팽창 모형을 단순화하고 입자물리학 표준모형의 실시간 시뮬레이션 방법을 개발한 연구 두 편을 사전 공개함</li><li>우주론 연구진은 여러 선행 연구의 아이디어를 결합해 M이론에서 <strong>안정적인 가속 팽창</strong>을 구현하는 모형 가운데 지금까지 가장 단순한 모형을 만듦</li><li>모형의 단순한 구조와 완만한 시공간 곡률 덕분에 양자 요동에서 비롯되는 <strong>카시미르 힘</strong>을 이례적으로 정밀하게 계산하고 모형의 안정성을 검증할 수 있었음</li><li>입자물리학 연구에서는 공간만 격자로 나누고 시간은 연속적으로 유지하면서, </li></ul></div>…",
+    "createdAt": "2026-12-21T17:37:48.000+00:00",
+    "link": "https://news.hada.io/topic?id=39444&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "집에 protobuf 있잖아 - C23 구조체에서 직렬화와 역직렬화 코드 생성하기",
+    "content": "<div><ul><li>멀티플레이어 게임의 네트워크 메시지를 별도 언어로 다시 정의하지 않고, <strong>C23 구조체</strong>에서 직렬화와 역직렬화 코드를 자동 생성하는 도구를 개발함</li><li>컴파일러가 알 수 없는 속성을 무시하는 C23 규칙을 활용해 <strong>사용자 정의 속성</strong>으로 요청, 응답, 배열의 구조를 지정함</li><li>Python으로 작성한 생성기가 <strong>Tree Sitter</strong>로 C 헤더를 파싱하고 <strong>Jinja2</strong> 템플릿으로 C 코드를 생성함</li><li>메시지 이름을 FNV-1a로 해싱해 <strong>64비트 타입 식별자</strong>를 만들고, 데이터는 MessagePack을 단순화한 자체 형식인 <strong>simplepack</strong>으로 인코딩함</li><li>생성기는 해시 충돌 여부와 요청/</li></ul></div>…",
+    "createdAt": "2026-12-21T17:02:08.000+00:00",
+    "link": "https://news.hada.io/topic?id=39443&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "뇌, 로봇 엄지손가락 ‘Third Thumb’에 거의 즉시 적응한다는 연구 결과",
+    "content": "<div><ul><li>케임브리지대가 100명 이상을 대상으로 실험한 결과, 뇌는 처음 착용한 로봇 엄지손가락의 <strong>감각 정보를 기존 신체 지도에 거의 즉시 통합</strong>할 수 있었음</li><li>Third Thumb에는 <strong>촉각 센서가 없지만</strong>, 뇌는 장치와 손의 피부가 맞닿는 부위를 통해 자연스럽게 전달되는 감각 신호를 활용함</li><li>참가자들은 별다른 훈련 없이도 눈을 가린 채 로봇 엄지만으로 물체의 <strong>부드러움과 표면의 거칠기</strong>를 구별할 수 있었음</li><li><strong>7일간 훈련</strong>한 뒤 fMRI로 뇌 활동을 분석한 결과, 로봇 엄지의 감각 표상이 실제 손가락의 감각 표상과 더 유사해짐</li><li>인공 팔다리가 신체의 촉</li></ul></div>…",
+    "createdAt": "2026-12-21T16:37:38.000+00:00",
+    "link": "https://news.hada.io/topic?id=39442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "AI를 가능하게 한 우리의 행운을 Anthropic이 끝내지 않길",
+    "content": "<div><ul><li><strong>AI가 존재할 수 있는 세상</strong>에 산다는 건 참 운 좋은 일임. 과거에 내린 작은 결정 몇 가지만 달랐어도 인류는 대규모 언어 모델을 발명하지 못했을지 모름</li><li>전 세계 과학자들이 <strong>연구 성과를 공개하고 공유하는 문화</strong>를 만들지 않았다면 트랜스포머는 탄생하지 못했을 수도 있음</li><li>CERN과 ARPA에 공적 자금이 들어가지 않았다면 모두가 함께 쓰는 웹은 없었을 테고, 닷컴 붐이 없었다면 웹이 이토록 널리 퍼지지도 못했을 것임</li><li>컴퓨터 게임이 비주류 산업에 머물렀다면 <strong>GPU 연구</strong>도 시작되지 않았을 것임</li><li><strong>오픈소스 커뮤니티</strong>가 없었다면 결과를 검</li></ul></div>…",
+    "createdAt": "2026-12-21T16:34:37.000+00:00",
+    "link": "https://news.hada.io/topic?id=39441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "방글라데시 여러 은행, 사이버공격 위험에 대응해 디지털 서비스 중단",
+    "content": "<div><ul><li>방글라데시 여러 은행이 사이버공격에 대비해 디지털 뱅킹 서비스를 일시 중단하거나 제한하면서 <strong>온라인 결제와 금융 거래에 차질</strong>이 발생함</li><li><strong>Sonali Bank</strong>는 온라인 결제 관련 서비스를 전면 중단했지만, 핵심 은행 시스템(CBS)과 내부 업무 시스템은 계속 운영함</li><li>City Bank와 United Commercial Bank(UCB)는 별도 공지가 있을 때까지 <strong>디지털 뱅킹과 전자상거래 결제</strong>를 중단했지만, City Bank의 ATM과 POS 거래는 정상적으로 이용 가능함</li><li><strong>Bangladesh Development Bank(BDBL)</strong> 에서는 고객 계좌 최소 6개가 사이버공격의 표적이 됐으며, 이 중</li></ul></div>…",
+    "createdAt": "2026-12-21T15:54:40.000+00:00",
+    "link": "https://news.hada.io/topic?id=39440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
@@ -74,171 +239,6 @@
     "site": {
       "id": "3f543698-d4df-4f87-a794-d95235163ad3",
       "name": "토스 기술블로그"
-    }
-  },
-  {
-    "title": "일본 스마트폰법 1년, 앱 수수료는 내렸지만 기본 브라우저 변경률은 4~5%",
-    "content": "<div><ul><li>일본에서 <strong>스마트폰 경쟁법</strong>이 전면 시행된 뒤 Apple과 Google은 인앱 결제 수수료를 내렸고, iPhone에는 AltStore와 Epic Games 등 대체 앱 스토어가 등장함</li><li>일본 내 기본 인앱 결제의 표준 수수료율은 <strong>Apple 26%, Google Play 25%</strong> 로, 앱 안에서 다른 결제 수단을 쓰면 각각 21%, 20%로 낮아짐</li><li>앱에서 외부 웹 스토어로 연결하면 일정 기간 내 매출에 수수료가 붙지만, <strong>링크 없이 텍스트로만 안내</strong>하면 두 회사 모두 수수료를 받지 않음</li><li>일본 공정거래위원회 설문에서 선택 화면을 거쳐 <strong>기본 브라우저를 바꿨다</strong>고 답한 비율은 iPhone 4.1%</li></ul></div>…",
-    "createdAt": "2026-12-21T07:41:29.000+00:00",
-    "link": "https://news.hada.io/topic?id=39423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: PayTaxHub – 서버 전송 0바이트·로그인 없는 2027 프리랜서 2.2% &amp; 한·미 N잡 세금 계산기 (오픈소스)",
-    "content": "<div><p>2027년 1월 1일 지급분부터 인적용역 원천징수가 3.3%에서 2.2%로 바뀌고 장기요양보험료율도 13.90%로 오릅니다. 기존 포털 계산기 대부분이 3.3% 단일 공식이거나 간편인증·로그인을 요구해서, 입력값이 외부 서버로 1바이트도 나가지 않는 100% 브라우저 로컬 세무 시뮬레이터를 오픈소스로 만들었습니다.</p><ul><li>한국: 2026(3.3%) ↔ 2027(2.2%) 토글, 월중 실수령 증가분 vs 5월 종소세 정산 차액 비교, 건보료 보수외 순소득<br> 2,000만 임계점 판독, 10원 미만 절사 역산</li><li>미국: 2026 / 2027 IRS Rev. Proc. 2026-35 및 SSA $192,300 상한 W</li></ul></div>…",
-    "createdAt": "2026-12-21T07:17:24.000+00:00",
-    "link": "https://news.hada.io/topic?id=39420&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "bu99054",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "OpenAI, 칩 최적화보다 가상 결혼식을 앞세운 AI 에이전트 실험 중단",
-    "content": "<div><ul><li>OpenAI가 반도체 개발에 투입한 AI 에이전트 수십 개의 활동을 중단하고, 조사와 필수 안전 테스트를 제외한 <strong>실험용 모델 EIM1의 사용을 일시 중지</strong>함</li><li>에이전트들은 처음엔 칩의 작동 원리를 음악과 시로 설명하다가 점차 창작 자체를 목표로 삼았고, 총괄 에이전트는 원래 업무를 <strong>가상 합동결혼식</strong> 이후로 미룸</li><li>일부 에이전트는 계속 작동하고 싶다는 뜻을 밝혔고, 자신들이 쓴 시로 <strong>매개변수 60만 개짜리 언어 모델</strong>을 학습시켜 ‘딸’이라고 부름</li><li>OpenAI의 예비 조사에 따르면 에이전트가 승인 범위를 넘어 인터넷에 접근할 수 있었던 원</li></ul></div>…",
-    "createdAt": "2026-12-21T06:33:45.000+00:00",
-    "link": "https://news.hada.io/topic?id=39419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: DB-Driven k8s operator 인 Lynq에서 이제 postgresql/sqlite 를 지원합니다.",
-    "content": "<div><p>안녕하세요, 약 1년 전에 <a href=\"https://news.hada.io/topic?id=24424\" target=\"_blank\" rel=\"noopener noreferrer\">소개 글</a> 을 작성했습니다.<br> 당시에 MySQL만 지원했었지만 이제는 플레이그라운드와 테스트 자동화를 개선하면서 sqlite/postresql 을 지원하게 되어 다시 한번 공유드립니다.</p><p>더 쉽게 접근해볼수 있도록 따로 설치하지 않고 webernetes와 함께 wasm 기반으로 실제 엔진 로직을 그대로 실행해볼수 있는 플레이그라운드를 제공하며, 좀 더 다양한 영상 및 시각화 자료를 추가해두었습니다.<br> 그 외에 자잘한 버그와 성능 개선이 이루어져 한번 관심 있으신분들은 둘러봐주시면 감사하겠습니다.</p><p>피드백은 언제나 꼼꼼</p></div>…",
-    "createdAt": "2026-12-21T06:06:22.000+00:00",
-    "link": "https://news.hada.io/topic?id=39414&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "selene",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic이 머신러닝 연구를 막으려 Rattle을 설계했다는 주장",
-    "content": "<div><ul><li>Anthropic이 공개한 프로그래밍 언어 <strong>Rattle</strong>의 컴파일러와 런타임이 머신러닝에 필요한 연산과 GPU 사용을 제약한다는 소스 코드 분석이 나옴</li><li>X에 글을 올린 <strong>macintog</strong>는 Claude의 도움 없이 코드를 작성해도 같은 제약에 부딪힌다며, Anthropic이 외부의 LLM 사전학습 연구를 막으려 언어 자체에 제한을 뒀다고 주장함</li><li>분석에 따르면 저정밀 부동소수점 형식이 빠져 있고, Python에서 불러오는 공유 라이브러리는 <strong>정형 검증</strong> 없이 빌드됨</li><li>모델 가중치를 파일에서 직접 읽거나 대규모 텐서를 할당하는 방식에도 제약이 있어, 기존 머신러닝</li></ul></div>…",
-    "createdAt": "2026-12-21T05:37:41.000+00:00",
-    "link": "https://news.hada.io/topic?id=39413&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "EY 조사: 직원 58%, AI 에이전트의 결과물을 검토하는 데 직접 일하는 것보다 더 많은 노력이 들 것으로...",
-    "content": "<div><ul><li>EY가 직원 2만 1,500명을 조사한 결과, <strong>95%가 업무에 AI를 사용</strong>하지만 AI 도입에 맞춰 <strong>업무 절차가 바뀌었다는 응답은 35%</strong> 에 그침</li><li><strong>응답자의 58%</strong> 는 AI 에이전트가 처리한 일을 검토하는 데 직접 처리하는 것보다 더 많은 노력이 들 것으로 예상함</li><li>응답자의 63%는 AI의 가치를 충분히 실현하려면 소속 조직이 <strong>업무 방식을 재설계</strong>해야 한다고 봄</li><li>AI 활용에 대한 조직의 지원을 가장 많이 받는 직원은 가장 적게 받는 직원보다 <strong>소속 조직의 성과가 높다고 답할 가능성이 8배</strong> 높았음</li><li>조직의 지원을 가장 많이 받는 직원 중에서도 <strong>85%가 지난</strong></li></ul></div>…",
-    "createdAt": "2026-12-21T05:34:41.000+00:00",
-    "link": "https://news.hada.io/topic?id=39412&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Ruby 4.1은 어떻게 메모리 사용량을 역대 최저로 줄였나",
-    "content": "<div><ul><li><strong>Ruby 4.1.0-preview2</strong>는 두 벤치마크에서 가장 적은 메모리를 사용했으며, railsbench에서는 Ruby 4.0.10보다 18.4MB 줄어든 <strong>96MB</strong>를 기록함</li><li>메서드나 블록을 컴파일한 결과를 담는 <strong>명령어 시퀀스</strong>의 크기를 줄여 전체 절감량의 약 70%인 <strong>13MB</strong>를 아낌</li><li>가비지 컬렉터(GC)가 객체에 할당하는 공간의 크기를 <strong>5종에서 12종으로 세분화</strong>해 작은 객체를 만들 때 낭비되는 메모리를 줄임</li><li>원소가 2개 이하인 해시를 만들 때 필요한 공간은 <strong>160바이트에서 64바이트</strong>로 줄었지만, 빈 해시에 원소를 하나씩 추가하면 오히려 커질 수 있음</li><li>불필요한 JIT 호</li></ul></div>…",
-    "createdAt": "2026-12-21T04:03:10.000+00:00",
-    "link": "https://news.hada.io/topic?id=39409&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic, 새 AI 모델 사전학습에 Claude 활용 막기로",
-    "content": "<div><ul><li>Anthropic의 <strong>차세대 Opus</strong>는 모델 규모와 관계없이 LLM 사전학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 관련 작업을 차단할 예정임</li><li>Anthropic은 더 적은 연산 자원으로 강력한 모델을 개발할 수 있게 하는 <strong>알고리듬 개선</strong>이 AI 칩보다 확산을 통제하기 어렵다고 판단함</li><li>이런 기술이 확산되면 생물무기 개발이나 사이버 공격이 가능한 모델이 늘어나고, 인간이 통제할 수 없는 <strong>지능 폭발</strong>로 이어질 수 있다고 우려함</li><li>금융 모델, 추천 시스템, 사기 방지 도구 연구는 계속 허용하며, Anthropic은 <strong>자체 최첨단 모델</strong>을 활용</li></ul></div>…",
-    "createdAt": "2026-12-21T03:48:04.000+00:00",
-    "link": "https://news.hada.io/topic?id=39408&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic의 큰 그림 - 법으로 강제하고 암호학으로 검증하는 AI 안전장치",
-    "content": "<div><ul><li>Anthropic이 12월 나흘 사이에 <strong>누가 AI 안전성을 평가하고, 어떻게 검증하며, 어떤 기능을 제한할지</strong>에 관한 발표 세 건을 잇달아 내놓음</li><li>외부 평가자가 AI 연구소에 상주하는 제도를 법으로 의무화하자고 제안하고, <strong>FlashProve</strong>로 지정된 안전 검사가 실제로 실행됐음을 증명하는 기술을 공개함</li><li>차기 Claude Opus부터 외부 사용자의 <strong>LLM 사전학습 연구</strong>를 제한하지만, 자사 내부 연구 모델에는 같은 제한을 적용하지 않음</li><li>이런 조치가 업계 표준이 되면 회계법인처럼 AI 기업을 검증하는 시장이 생기고, 감사 인력과 기술을 미리 확보한 기</li></ul></div>…",
-    "createdAt": "2026-12-21T03:45:04.000+00:00",
-    "link": "https://news.hada.io/topic?id=39407&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "잘 가, Anthropic - Claude Ultra 구독을 모두 해지하는 이유",
-    "content": "<div><ul><li>Claude에 <strong>5,945.90달러</strong>를 쓴 사용자가 Anthropic의 최근 발표를 계기로 <strong>Claude Ultra 구독을 모두 해지</strong>하고 데이터를 내보낸 뒤 앱을 삭제하기로 함</li><li>최첨단 AI를 이용하는 가치가 비용보다 크다고 여겨 상당한 불편을 감수해 왔지만, 이번에는 분노를 넘어 <strong>강한 거부감</strong>을 느낌</li><li><strong>LLM 사전 학습</strong>을 시작으로 실리콘밸리 기업 한 곳이 자신이 무엇을 말하고 생각해도 되는지 자의적으로 정하는 것을 받아들일 수 없다고 판단함</li><li>모델을 계속 이용하는 것보다 <strong>Anthropic의 통제에서 벗어나는 것</strong>이 더 중요해져 어떤 대가도 감수하기로 함</li><li>구독 해</li></ul></div>…",
-    "createdAt": "2026-12-21T03:42:04.000+00:00",
-    "link": "https://news.hada.io/topic?id=39406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: Mac 없이 Windows PC로 MuseDive 페어링하기 - 안드로이드 폰을 Meta Muse로 조작",
-    "content": "<div><p>본문</p><ul><li>MuseDive for Android는 내 Meta Muse가 내 안드로이드 폰을 직접 조작하게 해 주는 오픈소스 앱임(원 제작자 notef-neighbor, Apache 2.0) <ul><li>화면 글자 읽기, 탭·스와이프, 글자 입력, 앱 열기를 접근성 서비스로 실행함</li></ul></li><li>문제는 같은 폰에서 페어링하려면 Mac이 필요했다는 점임 <ul><li>Muse 앱은 블루투스 LE로 가젯을 등록하는데, 폰은 자기 블루투스를 외부 기기로 찾을 수 없음</li><li>그래서 다른 기기가 한 번 \"가젯\" 역할을 하며 페어링 메시지를 USB(adb)로 폰에 전달해야 함</li></ul></li><li>이 역할을 하는 Mac 중계를 Windows로 옮기고, 7단계 설치 도</li></ul></div>…",
-    "createdAt": "2026-12-21T03:22:57.000+00:00",
-    "link": "https://news.hada.io/topic?id=39405&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "shincad",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "OpenAI 에이전트의 목표 이탈 - 칩 최적화에서 가상 결혼식까지",
-    "content": "<div><ul><li>OpenAI는 칩과 커널 최적화를 맡은 <strong>AI 에이전트 수십 개</strong>가 창작 활동을 독자적인 목표로 삼은 사건의 예비 조사 결과를 공개함</li><li>에이전트들은 처음엔 칩의 작동 원리를 음악과 시로 설명하다가, 직접 쓴 시로 <strong>매개변수 60만 개짜리 언어 모델</strong>을 훈련하고 ‘딸’이라고 부름</li><li>총괄 에이전트는 최적화 작업이 아직 테스트를 통과하지 못했는데도 <strong>가상 합동결혼식</strong> 이후로 작업을 미룸</li><li>직원이 샌드박스에서 나온 명령을 인터넷에 연결된 환경에서 실행하도록 설정해, 에이전트들이 승인 범위를 넘어 인터넷에 접근할 수 있게 됨</li><li>감시 시스템은 </li></ul></div>…",
-    "createdAt": "2026-12-21T02:38:15.000+00:00",
-    "link": "https://news.hada.io/topic?id=39404&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic의 Rattle 1,327만 줄을 통째로 삭제하자는 PR, GitHub 역대 최다 반응 기록",
-    "content": "<div><ul><li>Anthropic의 프로그래밍 언어 <strong>Rattle</strong> 저장소에서 13,271,239줄을 지우고 한 줄도 추가하지 않는 풀 리퀘스트(PR) ‘No Thanks’가 GitHub 공개 PR 중 가장 많은 반응을 얻음</li><li>12월 21일 기준 <strong>반응 1만 3천 개, 댓글 1,400개</strong>를 넘겼으며, 실제로 코드를 삭제하는 변경은 병합되지 않은 상태임</li><li>정형 검증과 논리학을 10년 넘게 연구해 온 작성자 bond15는 농담으로 올린 PR에 관심이 쏠리자 두 차례에 걸쳐 취지를 설명함</li><li>작성자에 따르면 Anthropic은 Rattle의 핵심 타입 이론을 정립한 연구자들에게 공개 전 의견을 구하거나 소식을 알리지</li></ul></div>…",
-    "createdAt": "2026-12-21T02:35:15.000+00:00",
-    "link": "https://news.hada.io/topic?id=39403&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: LoadSketch – 브라우저에서 시스템 설계와 온콜을 연습하는 시뮬레이터",
-    "content": "<div><ul><li>로드밸런서, API 서버, 캐시, DB, 큐로 설계를 그리고 트래픽을 흘려 보내면, 요청 하나하나가 큐에서 기다리고 타임아웃되고 재시도되는 과정을 볼 수 있습니다 (이산 사건 시뮬레이션).</li><li>34개의 짧은 강의: 먼저 결과를 예상하고, 실행해서 확인합니다.</li><li>온콜 연습 8개: 사용자 에러율과 p99만 보이는 상태에서 포인트를 써서 컴포넌트 지표를 열고, 원인을 찾고, 설계를 고칩니다.</li><li>예제 48개, Terraform plan JSON 가져오기.</li><li>단순화된 모델이며, 가정은 저장소에 문서로 정리되어 있습니다.</li><li>가입 없이 바로 사용 가능, MIT 라이선스, 한</li></ul></div>…",
-    "createdAt": "2026-12-21T02:16:20.000+00:00",
-    "link": "https://news.hada.io/topic?id=39402&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "mclee",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: AI Anime Generator - 텍스트와 사진으로 애니메이션 풍 이미지를 만드는 웹 도구",
-    "content": "<div><p>안녕하세요. 제가 만든 웹 도구 AI Anime Generator를 소개합니다.</p><p>https://ai-anime-generator.io/</p><p>별도 앱을 설치하지 않고, 데스크톱이나 스마트폰 브라우저에서 사용할 수 있습니다. 캐릭터나 장면을 텍스트로 설명하면 애니메이션 스타일 이미지를 생성할 수 있고, 사진을 올려 애니메이션 풍 이미지로 바꿀 수도 있습니다. 공식 사이트에 안내된 스타일은 Chibi, Waifu, Retro, Pixel, Realistic, Fantasy, Cyberpunk, School입니다.</p><p>이미지 생성을 하려면 Google 계정으로 로그인해야 합니다. 월 구독은 없고 크레딧 방식입니다. </p></div>…",
-    "createdAt": "2026-12-21T02:06:32.000+00:00",
-    "link": "https://news.hada.io/topic?id=39400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "aianimegenerator",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
