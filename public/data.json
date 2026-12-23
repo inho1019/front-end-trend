@@ -1,9 +1,20 @@
 [
   {
-    "title": "SpaceX, Starship 16차 비행에서 발사탑 하나로 1단과 2단 모두 회수",
-    "content": "<div><ul><li>SpaceX가 <strong>Starship 16차 비행</strong>에서 궤도 발사체 역사상 처음으로 한 번의 발사에서 1단 부스터와 2단 우주선을 모두 회수함</li><li>1단 Super Heavy는 발사 약 6분 30초 뒤, 2단 Ship 43은 22시간 30분의 비행을 마친 뒤 같은 발사탑의 로봇팔에 안착함</li><li>Ship 43은 궤도에서 <strong>Starlink V3 위성 24기</strong>를 모두 배치하고 지구를 14바퀴째 돌던 중 대기권에 재진입함</li><li>SpaceX의 초기 점검 결과, Ship 43의 열 차폐 타일 약 1만 9,000개 중 2개만 떨어져 나간 것으로 추정됨</li><li>Elon Musk는 회수한 두 단의 상태가 모두 양호하며 다시 비행시킬 계획이라고 밝</li></ul></div>…",
-    "createdAt": "2026-12-22T21:32:50.000+00:00",
-    "link": "https://news.hada.io/topic?id=39519&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기",
+    "content": "<div><p>안녕하세요. 취미로 SIHo-K200이라는 추론 백엔드를 개발하고 있습니다.</p><p>저는 평소에도 조금 특이한 하드웨어를 좋아합니다. 특히 남들이 이제는 쓸모가 없다고 생각하거나 버려지는 하드웨어를 어떻게든 다시 활용해 보는 것을 좋아합니다.</p><p>그러던 중 알리익스프레스에서 바이두의 Kunlun K200이라는 AI 가속기를 발견했습니다. 현재는 약 9만 원 정도에 구매할 수 있는 카드입니다.</p><p>그런데 하드웨어 사양을 살펴보니 꽤 흥미로웠습니다.</p><ul><li>16GB HBM 메모리</li><li>512GB/s 메모리 대역폭</li><li>256 TOPS의 INT8 연산 성능</li><li>PCIe 4.0 x8 인터페이스</li></ul><p>9만 </p></div>…",
+    "createdAt": "2026-12-23T03:25:49.000+00:00",
+    "link": "https://news.hada.io/topic?id=39545&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "s5496694",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
+    "content": "<div><ul><li>Kathy Hochul 뉴욕 주지사가 공개 웹에서 정보를 자동 수집할 때 운영자의 신원과 수집 목적을 밝히도록 한 <strong>Stealth Crawler Protection Act</strong>에 거부권을 행사함</li><li>전자프런티어재단(EFF)과 시민권 단체 17곳은 이 법안이 보호하려는 독립 언론의 취재를 오히려 위축시킬 수 있다며 거부권 행사를 요청했음</li><li>AI 기업뿐 아니라 기자, 연구자, 사이버 보안 전문가, EFF 같은 프라이버시 보호 단체도 <strong>익명 크롤러</strong>를 활용함</li><li>EFF는 법안이 웹사이트 운영자에게 공개 정보에 대한 합법적인 접근까지 차단할 권한을 줄 수 있다고 지적함</li><li>EFF는 거부권</li></ul></div>…",
+    "createdAt": "2026-12-23T01:31:26.000+00:00",
+    "link": "https://news.hada.io/topic?id=39542&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -11,10 +22,10 @@
     }
   },
   {
-    "title": "골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복",
-    "content": "<div><ul><li>CU Boulder 등 미국 콜로라도주 3개 대학 공동 연구팀은 골관절염이나 부상으로 손상된 동물의 관절에 한 번 주사한 결과 <strong>4~8주 만에</strong> 관절이 건강한 상태로 돌아왔다고 발표함</li><li>미국 식품의약국(FDA)이 이미 승인한 약물을 입자에 담아 관절에 주입하면 수개월간 간헐적으로 방출되도록 설계함</li><li>연골이나 뼈에 큰 구멍이 생긴 경우에는 몸속의 세포를 손상 부위로 끌어들여 빈 곳을 채우는 단백질 혼합물을 별도로 개발함</li><li>인공관절 치환술을 받은 환자에게서 채취한 세포에서도 재생 효과를 관찰했으나, 2026년 4월 발표 당시 <strong>사람을 대상으</strong></li></ul></div>…",
-    "createdAt": "2026-12-22T19:31:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=39518&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도",
+    "content": "<div><ul><li>여전히 성실하게 일하면서도 자신의 능력을 의미 있게 쓸 기회가 줄어 서서히 활력을 잃는 상태가 <strong>러스트아웃</strong>(rustout)임</li><li>번아웃은 과도한 압박 속에서 회복할 시간이 부족할 때, 러스트아웃은 지적 자극과 도전이 오랫동안 부족할 때 나타날 수 있음</li><li>연구에 참여한 교육자 중에는 행정 업무가 늘면서 정작 자신이 좋아하고 잘하는 일을 할 기회가 줄었다는 이들이 있었음</li><li>믿고 맡길 수 있는 직원일수록 같은 일을 더 많이 떠맡고, 꾸준히 목표를 달성하는 동안 조직은 그 직원이 더는 성장하지 못하고 있다는 사실을 놓치기 쉬움</li><li>러스트</li></ul></div>…",
+    "createdAt": "2026-12-23T01:20:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39541&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -22,10 +33,10 @@
     }
   },
   {
-    "title": "Claude Opus 5.6, 예외 대상이 아니면 데이터 보관 필수",
-    "content": "<div><ul><li>Anthropic은 <strong>Claude Opus 5.6</strong> 이용 시 자사 API와 클라우드 서비스 모두에서 데이터 보관을 기본 요건으로 명시함</li><li>기존에 <strong>데이터 미보관(Zero Data Retention, ZDR)</strong> 설정을 쓰고 있어도 Opus 5.6에서 유지할 자격이 있는지 전환 전에 확인해야 함</li><li>ZDR 적용 자격이 없으면 Claude API는 데이터 보관을 켤 때까지 Opus 5.6 요청에 오류를 반환함</li><li>Opus 5.6과 Sonnet 5.6에서는 구조화된 출력이 지정한 스키마와 일치한다는 보장도 사라짐</li><li>두 모델 모두 추론 요약을 실시간으로 나눠 보내지 않고 요약 하나가 완성될 때마다 한꺼번에 전송함</li></ul></div>…",
-    "createdAt": "2026-12-22T18:31:55.000+00:00",
-    "link": "https://news.hada.io/topic?id=39517&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "대부분의 조언은 그 말을 한 사람에게는 맞다",
+    "content": "<div><ul><li>마이크로서비스를 도입한 팀과 모놀리스로 돌아간 팀 모두 <strong>각자의 팀 규모와 당면한 문제에 맞는 선택</strong>을 했을 수 있음</li><li>남의 조언을 따르기 전에 그 사람이 어떤 상황에서 무슨 문제를 해결했는지, <strong>그 조건이 나에게도 해당하는지</strong> 먼저 따져 볼 것</li><li>기회가 드문 시기에는 뭐든 해 보라는 말이 유용하지만, 이미 열 가지 일을 벌여 놓았다면 거의 다 거절하라는 조언이 더 잘 맞음</li><li>결정이 어렵다면 가장 뻔한 해법을 이미 실천하고 있는지 확인하고, 효과가 불확실하면 작은 실험으로 직접 알아볼 수 있음</li><li>AI는 질문자의 생각에 동조하기 쉬</li></ul></div>…",
+    "createdAt": "2026-12-23T01:10:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39540&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -33,10 +44,10 @@
     }
   },
   {
-    "title": "Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절",
-    "content": "<div><ul><li>SAT 솔버 <strong>MARK</strong> 개발자가 실험 코드를 기존 솔버에 통합해 달라고 <strong>Astra</strong>에 요청했다가 거절당함</li><li>개발자는 ChatGPT, DS, GIN과 함께 MARK를 개발한 지 4개월째임</li><li>이날 SAT 문제를 다항 시간에 풀 수 있을지 새로운 관점에서 접근할 아이디어를 떠올림</li><li>AI와 함께 아이디어의 수학적 근거를 검토하고 실험 코드를 작성해 예비 테스트까지 진행함</li><li>개발자가 Astra에 통합을 요청하며 업로드한 코드는 이미 작동하는 상태였음</li></ul><hr><h2>네 달간의 협업 끝에 남긴 말</h2><ul><li><a href=\"https://news.ycombinator.com/item?id=51004152\" target=\"_blank\" rel=\"noopener noreferrer\">MARK 개발자가 Hacker News에 남긴 글</a>은 “네 달을 함께 작업했는데, 오늘 우리가 맞닥뜨</li></ul></div>…",
-    "createdAt": "2026-12-22T17:43:29.000+00:00",
-    "link": "https://news.hada.io/topic?id=39516&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
+    "content": "<div><ul><li>AI로 아이디어를 직접 구현하는 비용이 낮아지면서, <strong>아직 조직에서 영향력이 크지 않은 엔지니어</strong>도 작동하는 시제품으로 아이디어의 가치를 보여줄 수 있게 됨</li><li>새로 합류한 사람은 기존 구성원이 익숙해져서 놓친 불편을 발견하거나, 다들 불가능하다고 여긴 일에 의문을 제기하기 유리함</li><li>회사가 이루려는 목표를 먼저 파악하고, 성공하면 큰 차이를 만들 <strong>아이디어 하나에 집중해 주말 동안 프로토타입을 만들어 볼 것</strong></li><li>Anthropic에서는 합류한 지 얼마 안 된 엔지니어 두 명이 주말에 Claude Code의 그래픽 인터페이스 시제품을 만들었고</li></ul></div>…",
+    "createdAt": "2026-12-23T01:00:05.000+00:00",
+    "link": "https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -44,10 +55,43 @@
     }
   },
   {
-    "title": "양성 질환인 자궁내막증은 암과 어디까지 닮았나?",
-    "content": "<div><ul><li>자궁내막과 비슷한 조직이 자궁 밖에서 자라는 <strong>자궁내막증</strong>은 양성 질환이지만, 주변 조직을 파고들고 새로운 혈관과 신경을 형성하며 멀리 떨어진 장기에서도 병변을 만들 수 있음</li><li>월경혈 역류는 여성의 약 90%에서 일어나지만 자궁내막증은 약 10%에서만 나타나 역류만으로는 발병 과정을 설명하기 어려움</li><li>자궁내막증 세포는 암세포처럼 세포 사멸을 피하고, 면역세포가 보내는 사멸 신호를 오히려 생존과 증식에 활용함</li><li>일부 난소암과 유전자 돌연변이를 공유하지만, 자궁내막증이 있는 사람의 난소암 <strong>절대위험 증가폭은 1.2%포인트</strong>로 </li></ul></div>…",
-    "createdAt": "2026-12-22T17:40:29.000+00:00",
-    "link": "https://news.hada.io/topic?id=39515&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음",
+    "content": "<div><p>이미지 압축, 배경 제거, PDF 합치기, QR코드 만들기 같은 작업을 브라우저에서 바로 할 수 있는 도구 모음입니다.<br> 이 밖에 JSON 정리나 정규식 테스트 같은 개발 도구, 단위 변환, 계산기도 있습니다.<br> 가입이나 설치 없이, 첫 화면에 이미지나 PDF를 놓으면 그 파일에 맞는 도구가 나오도록 동작합니다.</p><p>일상이나 업무에서 자주 쓰는 기능인데, 매번 도구나 사이트를 찾아 쓰기가 번거롭고 퀄리티도 일정하지 않아 직접 만들었습니다. 기획과 결정, 확인은 제가 하고 코드는 AI의 도움을 많이 받았습니다.</p><p>파일을 서버로 올리지 않고 </p></div>…",
+    "createdAt": "2026-12-23T00:51:48.000+00:00",
+    "link": "https://news.hada.io/topic?id=39538&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "whitejo401",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "WeMM-Embedding-Omni - 문서와 이미지, 소리, 영상을 함께 검색하는 9억 파라미터 임베딩 모델",
+    "content": "<div><ul><li>Tencent WeChat 비전팀이 <strong>텍스트, 이미지, 문서 화면, 오디오, 동영상을 같은 벡터 공간에 표현</strong>해 하나의 검색어로 서로 다른 형식의 자료를 찾을 수 있게 한 모델</li><li>동영상을 인코딩할 때 <strong>화면과 사운드트랙을 함께 처리</strong>할 수 있고, 여러 형식의 데이터가 섞인 입력도 지원</li><li>기본 출력은 1,024차원이며 512, 256, 128, 64차원으로 줄여 검색 인덱스의 저장 공간을 절약할 수 있음</li><li>문서와 검색어의 벡터 차원을 같게 설정한 뒤 코사인 유사도로 검색 결과의 순위를 결정</li><li>Tencent가 BF16으로 측정한 <strong>MMEB-v3 190개 과제 평균은 58.1점</strong>으로, 같</li></ul></div>…",
+    "createdAt": "2026-12-23T00:50:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=39537&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "LangBot - 여러 메신저의 AI 봇과 자동화 작업을 한곳에서 관리하는 플랫폼",
+    "content": "<div><ul><li><strong>Slack, Discord, Telegram, WeChat, QQ, Lark</strong>에 AI 에이전트를 연결하고 모델 설정부터 대화 테스트와 운영 상태 확인까지 웹 대시보드에서 처리</li><li>사내 문서에 기반해 Slack에서 업무 질문에 답하거나 Discord 신규 회원에게 커뮤니티 가이드를 안내하는 봇 구축 가능</li><li><strong>시각적 편집기</strong>로 정해진 시간이나 메신저 이벤트에 맞춰 알림을 보내고 참가 신청을 받는 <strong>워크플로</strong> 구성</li><li>기존 Dify 에이전트와 n8n 워크플로를 연결하거나 플러그인으로 봇의 기능을 확장할 수 있음</li><li>macOS와 Windows용 데스크톱 앱은 Python이나 Docker를 따로 설치하지 </li></ul></div>…",
+    "createdAt": "2026-12-23T00:40:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39536&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어",
+    "content": "<div><ul><li><strong>Blood</strong>는 가비지 컬렉터나 수명 매개변수 없이 컴파일 시점에 메모리 소유권을 검사하는 시스템 프로그래밍 언어</li><li>함수가 사용하는 파일 시스템이나 시계 같은 서비스를 명시하면 컴파일러가 호출 대상을 결정하며, 테스트에서는 다른 구현으로 교체할 수 있음</li><li>이전 검사 결과를 재사용하는 <strong>증분 검사</strong>로 Blood 자체 코드 360만 줄에서 컴파일러 함수 한 줄을 수정한 뒤 검사하는 데 약 0.2초가 걸림</li><li>자체 벤치마크에서 WebAssembly 모듈의 gzip 압축 후 크기가 Rust 버전보다 25~27% 작았음</li><li>초기 프리알파 단계로 1.0 이전에는 하위 호환성</li></ul></div>…",
+    "createdAt": "2026-12-23T00:31:58.000+00:00",
+    "link": "https://news.hada.io/topic?id=39535&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -55,10 +99,21 @@
     }
   },
   {
-    "title": "Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범",
-    "content": "<div><ul><li>Mistral AI가 분야별 과학자와 AI 연구자, 엔지니어를 모아 기초과학 난제를 풀고 그 과정에서 차세대 공개 모델을 개발하는 <strong>Mistral Discovery</strong>를 출범시킴</li><li>연구자가 소속 기관이나 컴퓨팅 예산에 구애받지 않고 최첨단 AI를 쓸 수 있도록 모델 가중치와 연구 방법론, 데이터셋, 추론 기록을 공개하는 방침</li><li>Mistral 자체 평가에서 <strong>Mistral 5 Nano</strong>는 학생용 노트북 한 대에서 3달러 미만으로 에르되시 문제 풀이 4개를 생성함</li><li>물리학 분야에서는 양자 물질의 동적 특성을 예측하는 신경망을 개발하고, 논문과 CUDA 구현을 바탕으로 입자 수</li></ul></div>…",
-    "createdAt": "2026-12-22T17:37:29.000+00:00",
-    "link": "https://news.hada.io/topic?id=39514&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
+    "content": "<div><ul><li>Vercel Labs가 만든 터미널 UI 라이브러리로, <strong>개발할 때는 Node.js로 실행하고 배포할 때는 같은 코드를 네이티브 실행 파일로 컴파일</strong>할 수 있음</li><li>공식 벤치마크에서 첫 프레임까지 걸린 시간은 네이티브 <strong>1.7ms</strong>, Node.js 24는 94ms였음 <ul><li>이때 최대 상주 메모리는 네이티브 빌드 <strong>3.6MB</strong>, Node.js 24는 101MB</li></ul></li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">view</code> 함수가 현재 상태로 전체 화면을 그리면 이전 프레임과 비교해 <strong>바뀐 부분만 터미널에 전송</strong>함</li><li>키보드와 마우스 입력, 붙여넣기, 유니코드 문자 너비를 처리하며 표, 트리, 대화상자 등 기본 컴포넌트를 제공</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">createTestApp</code>으로 실</li></ul></div>…",
+    "createdAt": "2026-12-23T00:30:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기",
+    "content": "<div><ul><li>기술 블로그 Luminousmen의 Kirill Bobrov는 뒤처질까 봐 새 소식을 빠짐없이 읽다 보면 금세 잊을 정보에 집중력만 빼앗기기 쉽다고 봄</li><li>쓸 만해 보이는 소식도 <strong>몇 주 뒤까지 사람들이 계속 이야기하는지</strong> 보고 읽을지 결정하는 방법을 권함</li><li>기술 조언을 얼마나 믿을지는 검증에 드는 비용과 <strong>조언이 틀렸을 때 감당할 수 있는 손실</strong>에 달려 있음</li><li>WarpStream이 내세운 ‘40배 빠른’ 성능은 쓰기 호출 하나만 따로 측정한 결과로, 같은 글에서 실제 운영 클러스터의 속도 향상은 2~3배였음</li><li>단기간에 검증하기 어려운 아키텍처 선택이나 마이</li></ul></div>…",
+    "createdAt": "2026-12-23T00:22:37.000+00:00",
+    "link": "https://news.hada.io/topic?id=39533&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -66,10 +121,10 @@
     }
   },
   {
-    "title": "Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개",
-    "content": "<div><ul><li>Bosch Home Comfort Group이 히트펌프를 직접 만든 앱이나 스마트 홈에 연동할 수 있는 비상업용 REST API 2종을 제공함</li><li><strong>Open Local API</strong>는 인터넷 연결 없이 로컬 네트워크에서 히트펌프의 실시간 데이터를 읽을 수 있지만 설정 변경은 불가능함</li><li><strong>Open Web API</strong>는 원격으로 실시간 데이터를 조회하고 온도, 운전 모드, 난방 일정을 변경할 수 있음</li><li>Open Web API의 호출 한도는 읽기와 쓰기를 합쳐 하루 1,000회임</li><li>현장에서 히트펌프를 제어하거나 전력 사용량을 제한할 수 있는 상업용 로컬 REST API도 별도로 제공함</li></ul><hr><h2>비상업용 API 연동과 </h2></div>…",
-    "createdAt": "2026-12-22T16:36:36.000+00:00",
-    "link": "https://news.hada.io/topic?id=39513&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "작은 웹사이트를 찾기 어렵다면, 각자의 북마크를 공개하자 (2021)",
+    "content": "<div><ul><li>작은 웹사이트에 방문자가 줄어들면 사이트가 하나둘 사라지고, 그만큼 찾아오는 사람도 더 줄어드는 악순환이 생김</li><li>RSS와 Atom 덕분에 블로그는 명맥을 이어가지만, 피드에 의존하면 무엇을 쓰든 블로그 게시물 형식에 맞추게 됨</li><li>Gemini에서 잘 작동하는 자동 링크 피드도 웹 규모에서는 여론 조작과 낚시성 게시물, 블로그 스팸에 취약함</li><li>대안은 각자 흥미롭게 여기는 웹사이트를 골라 <strong>북마크 목록</strong>으로 만들어 공개하는 것</li><li>북마크 목록에 다른 사람의 북마크 목록도 넣으면, 방문자가 한 사람의 취향을 따라가다 또 다른 사이트들을 발</li></ul></div>…",
+    "createdAt": "2026-12-23T00:19:37.000+00:00",
+    "link": "https://news.hada.io/topic?id=39532&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -77,11 +132,88 @@
     }
   },
   {
-    "title": "Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원",
-    "content": "<div><ul><li>Aurora Silicon이 M1~M6 맥과 A18 Pro를 탑재한 MacBook Neo에 리눅스를 설치할 수 있는 <strong>Aurora 베타</strong>를 공개함</li><li>맥의 디스플레이, 스피커, Wi-Fi를 리눅스에서 쓸 수 있도록 커널과 드라이버를 수정함</li><li>대표 배포판인 <strong>Omarchy</strong> 외에도 Fedora, Arch Linux ARM, Debian, NixOS와 Ubuntu 기반 에디션을 설치할 수 있음</li><li>Aurora Silicon의 MacBook Neo 지원 현황에 따르면 GPU 가속과 Touch ID를 포함한 31개 기능이 작동하고 3개는 부분적으로 작동함</li><li>애플 실리콘 맥에서 Windows를 직접 부팅할 수 있도록 드라이버도 개발 중임</li></ul><hr><h2>배포판별 설치 </h2></div>…",
-    "createdAt": "2026-12-22T16:33:36.000+00:00",
-    "link": "https://news.hada.io/topic?id=39512&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가",
+    "content": "<div><ul><li>Inria Paris의 Gabriel Scherer는 AI가 어려운 문제를 풀 수 있게 된 지금, 연구 성과를 평가할 때 <strong>연구자가 어떤 전문성을 길렀는지</strong>도 따져야 한다고 제안함</li><li>연구자가 비용과 편익을 따져 AI 사용 여부를 스스로 결정하고, AI를 쓰지 않는 연구자도 학술 활동을 이어갈 수 있도록 학회와 학술지에 <strong>인간 전용 트랙</strong>을 마련하자는 구상</li><li>다만 논문과 학위논문, 심사평은 직접 쓰는 과정에서 이해가 깊어지고 부실한 투고와 심사를 줄일 수 있다는 이유로 AI를 이용한 글쓰기를 금지하자는 입장</li><li>API 가격과 업체의 전력 비용을 바탕으로 추정</li></ul></div>…",
+    "createdAt": "2026-12-23T00:16:36.000+00:00",
+    "link": "https://news.hada.io/topic?id=39531&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
+    "content": "<div><ul><li>hyper를 10년간 유지보수해 온 seanmonstar는 보안 제보가 급증하고 한 건을 검증하는 데 드는 시간까지 늘어 한 분기 내내 대응에 매달림</li><li>예년엔 연간 10건도 안 되던 제보가 2026년 12월 집계 시점까지 <strong>86건</strong>으로 늘었고, 11월엔 하루에만 12건이 들어오기도 함</li><li>이 중 <strong>보안 권고문</strong>을 낸 건 1건, 일반 버그를 수정한 건 29건이며 나머지 56건은 잘못된 제보로 종결됨</li><li>이제 거의 모든 제보를 LLM이 작성하고 후속 질문에도 대개 LLM이 쓴 답이 돌아와, 유지보수자가 직접 HTTP 명세와 코드 변경 이력을 뒤져 주장을 검증해야 함</li><li>제보 덕에</li></ul></div>…",
+    "createdAt": "2026-12-23T00:13:36.000+00:00",
+    "link": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성",
+    "content": "<div><ul><li>WebKit에서 iOS 26의 <strong>Liquid Glass</strong> 효과를 웹 요소에 적용할 수 있는 Apple의 비공개 CSS 속성 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">-apple-visual-effect</code>가 발견됨</li><li>일반 웹에서는 작동하지 않으며, 앱 내 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">WKWebView</code>에서도 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">WKPreferences</code>의 비공개 설정인 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">useSystemAppearance</code>를 켜야 함</li><li>이 설정을 켜자 웹뷰의 툴바에 Liquid Glass 효과가 나타났지만, 비공개 API를 쓰면 App Store 심사를 통과하기 어려움</li><li>CSS <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@supports</code>로 Liquid Glass 지원 여부에 따라 같은 툴바에 유리 효과나 반투명 배경을 적용할 수 있음</li><li>Apple이 이 속성을 어디에 쓰는지는 알 수 없지만, 잘 만든 </li></ul></div>…",
+    "createdAt": "2026-12-23T00:10:36.000+00:00",
+    "link": "https://news.hada.io/topic?id=39529&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+    "content": "<div><p>GPU를 더 살 돈이 없다면, 모델을 더 키우는 게 좋을까요? 아니면 작은 모델에 데이터를 더 많이 학습시키는 게 좋을까요?</p><p>2022년 <strong>딥마인드 연구진</strong>은 이 질문에 답하려고 언어 모델을 400개 넘게 학습시켰습니다. 그 결과 나온 모델이 <strong>Chinchilla</strong>입니다. 앞서 만든 Gopher와 같은 연산량을 쓰면서 매개변수는 4분의 1로 줄이고, 학습 데이터는 4배로 늘렸습니다. 여러 평가에서 이긴 쪽은 작은 모델인 Chinchilla였습니다.</p><p>이 논문을 잘 써먹은 곳 중 하나가 <strong>앤스로픽</strong>입니다.</p><p>지난 7월 앤스로픽 CEO 다리오 아모데이는 <a href=\"https://news.hada.io/topic?id=31900\" target=\"_blank\" rel=\"noopener noreferrer\">오픈 웨이트 모델을</a></p></div>…",
+    "createdAt": "2026-12-23T00:07:39.000+00:00",
+    "link": "https://news.hada.io/article/anthropic-kicking-away-the-ladder?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "GeekNews",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?",
+    "content": "<div><ul><li>한 Hacker News 이용자가 한때 OpenAI의 대안으로 신뢰했던 <strong>Anthropic의 안전 정책</strong>에 의문을 갖게 된 과정을 공유함</li><li>초기에는 보안과 책임 있는 AI 사용을 위해 일부 요청을 제한한다는 설명에 수긍했지만, 올해 머신러닝 연구 작업이 사용자 모르게 방해받았다는 이야기를 접하면서 생각이 달라졌음</li><li>LLM 자체로는 경쟁 우위를 오래 유지하기 어려운 만큼, <strong>Opus 5.6의 제한 확대</strong>에도 경쟁사의 추격을 막으려는 의도가 있는 것 아니냐고 의심함</li><li>개인과 기업 고객의 신뢰가 한 번 무너지면 회복하기 어렵고, 결국 Anthropic의 매출에도 영향</li></ul></div>…",
+    "createdAt": "2026-12-22T23:58:34.000+00:00",
+    "link": "https://news.hada.io/topic?id=39527&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Ask HN: 2026년에 읽은 책 중 가장 좋았던 책은 무엇인가요?",
+    "content": "<div><ul><li>연말 연휴를 앞두고 Hacker News에 <strong>올해 읽은 책 중 가장 좋았던 책</strong>을 묻는 질문이 올라옴</li><li>긱뉴스 독자 여러분은 올해 읽은 책 중 어떤 책이 가장 기억에 남으셨나요? 추천하는 이유도 함께 들려주세요</li></ul><hr><h2>Hacker News 댓글에서 고른 추천 도서 16권</h2><p>출간 연도와 관계없이 올해 읽은 책 가운데 추천 이유가 구체적인 책을 주제별로 골랐습니다. 책 제목을 누르면 추천한 분의 원댓글로 이동합니다.</p><ul><li><h3>소프트웨어와 기술의 역사</h3><ul><li><a href=\"https://news.ycombinator.com/item?id=51013400\" target=\"_blank\" rel=\"noopener noreferrer\">맨먼스 미신(The Mythical Man-Month)</a> — 소프트웨어를 만드는 과정과 예술, 종교 사이의 공통점을 짚어내는 프레더</li></ul></li></ul></div>…",
+    "createdAt": "2026-12-22T23:56:26.000+00:00",
+    "link": "https://news.hada.io/topic?id=39526&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로",
+    "content": "<div><ul><li>Google DeepMind에서 Gemini 사후 학습을 이끄는 Melvin Johnson 부사장이 <strong>Gemini 3의 코딩 에이전트 약점</strong>을 보완하기 위해 학습 데이터와 사후 학습 방식, 평가 체계를 어떻게 다시 설계했는지 설명함</li><li>Google 엔지니어 <strong>10만 명 이상</strong>이 에이전트 중심으로 일하기 시작했고, 개발팀은 매일 블라인드 테스트에서 발견한 문제를 이튿날 학습 과제로 만듦</li><li>새 기반 모델을 사전 학습하는 동안 실험 주기가 짧은 소형 모델 Flash 3.5부터 3.8까지 개선을 거듭해 그 성과를 새 모델에 적용함</li><li>Google 평가에서 Gemini Neon은 Carbon보다 <strong>작업을 너</strong></li></ul></div>…",
+    "createdAt": "2026-12-22T23:53:37.000+00:00",
+    "link": "https://news.hada.io/topic?id=39524&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "나는 AI 기업의 통치에 동의하지 않는다",
+    "content": "<div><ul><li>Anthropic과 OpenAI가 강력한 AI의 이용 자격을 정해 경제적 승패까지 좌우한다면, <strong>시민의 동의 없이 사실상 통치권을 행사하는 셈</strong>이라는 주장</li><li>Claude나 ChatGPT를 쓰는 사람들과 경쟁해야 한다면, 폐쇄형 AI를 거부하고 싶어도 생계를 위해 결국 쓰게 될 수 있음</li><li>LLM을 인류 최대의 기술적 성취로 평가하면서도, AI 기업들이 안전을 명분으로 자원과 기술을 독점하려 한다고 의심함</li><li>유전자변형작물(GMO) 논쟁 때처럼 기업 독점에 대한 우려가 기술 자체에 대한 거부감과 뒤섞여 <strong>기술을 공익에 활용하자는 목소리</strong>가 묻힐 수 있다고 봄</li><li>대</li></ul></div>…",
+    "createdAt": "2026-12-22T23:50:43.000+00:00",
+    "link": "https://news.hada.io/topic?id=39523&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
@@ -110,50 +242,6 @@
     }
   },
   {
-    "title": "Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)",
-    "content": "<div><ul><li>Apple의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">container</code>는 Mac에서 리눅스 컨테이너를 <strong>경량 가상 머신(VM)</strong> 형태로 만들고 실행하는 명령줄 도구</li><li><strong>OCI 호환 이미지</strong>를 사용해 표준 컨테이너 레지스트리에서 이미지를 받아 실행하고, 직접 빌드한 이미지를 다른 OCI 호환 앱에서도 실행할 수 있음</li><li>Swift로 작성했으며, 컨테이너와 이미지, 프로세스의 저수준 관리는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Containerization</code> Swift 패키지가 담당함</li><li>Apple Silicon Mac이 필요하며, macOS 26에 추가된 가상화와 네트워킹 기능을 활용해 이전 버전의 macOS는 지원하지 않음</li><li>같은 메이저 버전에서는 대체로 기존 CLI 스크립</li></ul></div>…",
-    "createdAt": "2026-12-22T14:31:14.000+00:00",
-    "link": "https://news.hada.io/topic?id=39511&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: 아이의 서재 - 영유아를 위한 나이별 대출 순위",
-    "content": "<div><p>아이와 도서관에 갈 때 지금 나이에 어떤 책을 빌려주면 좋을지 찾기 어려워서 직접 만든 사이트입니다.</p><p>도서관 정보나루에서 연령별 대출 순위를 보면 0-5세까지 영유아가 하나로 묶여 있습니다.<br> 한살차이가 어느 연령대보다도 큰 차이가 나는 영유아시기인데 너무 격차가 커서 참고할 수가 없었습니다.<br> 그래서 이를 한살 단위로 자료를 다시 수집하여 정리한 사이트 입니다.</p><p>도서관정보나루의 실제 대출 기록을 활용해 어린이책 약 9만 2천 권을 분석했습니다. 0~1세, 2세, 3세처럼 세분화해서 또래가 많이 빌린 책과 해당 나이에서 </p></div>…",
-    "createdAt": "2026-12-22T13:49:54.000+00:00",
-    "link": "https://news.hada.io/topic?id=39509&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "power362",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero",
-    "content": "<div><ul><li>Sparcero는 영국을 포함한 유럽 38개 거래소와 거래 플랫폼이 <strong>체결 15분 뒤</strong> 공개하는 가격, 수량, 시각을 모아 동일한 JSON 형식으로 무료 제공함</li><li>주식 외에 ETF, 채권, 워런트, 옵션, 선물도 지원하며, API 키로 최신 가격부터 개별 체결 내역, 분봉과 일봉까지 조회 가능</li><li>대부분의 거래소에 대해 2025년 9~10월부터 모든 체결 내역을 보관해 특정 거래일을 체결 단위로 재생하거나 백테스트에 쓸 수 있음</li><li>EU 데이터는 상업용 제품에 쓰거나 재배포할 수 있지만, <strong>데이터 자체에 요금을 부과할 수 없음</strong></li><li>영국 데이터를 유료 서비스에 쓰려</li></ul></div>…",
-    "createdAt": "2026-12-22T13:31:56.000+00:00",
-    "link": "https://news.hada.io/topic?id=39508&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Flash를 죽인 공은 왜 Steve Jobs가 다 가져갔나?",
-    "content": "<div><ul><li>2000년대 초 Flash로 돈을 벌었던 웹 개발자 Esther Weidauer는 Flash 퇴출을 Steve Jobs 한 사람의 공으로 돌리면 <strong>수천 명의 웹 개발자가 수년간 해 온 일</strong>이 역사에서 빠진다고 지적함</li><li>웹 이용자가 급증하면서 고질적인 보안 문제를 안고 있던 Flash 플러그인을 계속 배포하기에는 위험이 너무 커졌음</li><li>JavaScript와 브라우저 API가 발전하면서 플러그인 없이도 복잡한 웹 앱을 만들 길이 열렸고, 브라우저에 아직 없는 기능은 개발자들이 직접 구현해 메움</li><li>개발자들은 Flash 없이 같은 기능을 만드는 데 왜 더 많은 노력이 드는지 제품 </li></ul></div>…",
-    "createdAt": "2026-12-22T13:02:09.000+00:00",
-    "link": "https://news.hada.io/topic?id=39507&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
     "title": "Designing AI Recommendations Users Can Own",
     "content": "<p>Most AI design guidance, including foundational industry resources like the Google People + AI Guidebook (Google PAIR, 2021) and the NIST AI Risk Management Framework (National Institute of Standards and Technology, 2023), establishes the importance of <strong>explainability</strong> and <strong>human oversight</strong>. Yet <strong>transparency</strong> alone does not solve the practitioner's problem at the point of action. An AI recommendation becomes a <strong>UX problem</strong> the moment a user has to act on it and stays accountable for what happens next.</p>\n<p>The recommendation might suggest escalating an incident, approving a refund, merging customer records, or sending a policy response. The system can generate each suggestion in seconds. The person still carries the blame if the evidence is weak, an assumption is wrong, or the action produces an outcome nobody anticipated. Across my enterprise research, the design philosophy has moved from explaining the algorithm to <strong>designing for ownership</strong>: giving the human the operational grounding to stand behind the decision.</p>\n<p>In this article, an <strong>AI recommendation</strong> means any system-generated suggestion, interpretation, draft, classification, or proposed action that asks a person to decide <em>what</em> happens next. The definition is broad. It includes a card with an Accept button, a summary passed between agents, a draft message waiting to be sent, a proposed record update, and an exception routed for approval. In each case, the interface has one job at the point of decision: make the evidence, the important assumptions, the likely impacts, the ways to intervene, and any recorded rationale clear before the person commits.</p>\nWhy AI Interfaces Fail at the Decision Point\n<p>Many AI interfaces risk failure at the <strong>moment of accountability</strong>. They display information that looks precise or sophisticated without giving the user a meaningful way to investigate, respond, or recover. These anti-patterns mask uncertainty and force users to guess at the exact point when the interface should reduce ambiguity. Figure 1 below compares an interface that lacks meaningful information against one specifically designed to empower the end user.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/1-p1-recommendation-two-ways.jpg\"></p>\n<h3>Confidence Theater</h3>\n<p>Consider the pattern of <strong>confidence without meaning</strong>. An interface displays a metric stating that the system is 87% confident. The number might describe model certainty, the historical accuracy of a classification, or something else entirely. The user cannot tell what the number means, whether 87% is acceptable in this situation, or what to do differently because of it. A confidence number that carries no context and that the user cannot act on adds little to the decision. Confidence Theater presents a number while withholding its practical meaning.</p>\n<p>Turnitin’s initial AI writing indicator demonstrated this vulnerability in educational settings (Figure 2). The interface displayed a percentage badge showing how much of a student's paper matched AI-generated text patterns, without exposing the underlying threshold logic or error margins. Instructors treated a high percentage as definitive proof of misconduct rather than a statistical estimate. After empirical evaluations demonstrated that AI text detectors frequently misclassify non-native English writing (Liang et al., 2023) and suffer from unreliable accuracy across commercial tools including Turnitin (Weber-Wulff et al., 2023), several major universities disabled the indicator entirely. The badge looked precise, yet it left instructors accountable for disciplinary decisions they could not defend.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/2-turnitin-ai-writing-indicator.png\"></p>\n<h3>Trace Dumping</h3>\n<p>A second pattern provides <strong>explanation without relevance</strong>. The system outputs long process logs and model details. It displays text saying it is analyzing step 1 of 14. The detail might describe technical activity, and it does not help the user decide whether the recommendation fits the immediate situation. Process logs can be ignored when they do not change interpretation, action, or accountability. Trace Dumping confuses the visibility of system activity with useful decision support.</p>\n<h3>Invisible Automation</h3>\n<p>A third pattern presents a <strong>recommendation without showing its evidence or impact</strong>. The interface provides a button reading Send this response or Apply changes. Clicking the button starts an action, and the user cannot inspect what supports it or preview what will happen. Invisible Automation can change 47 records, alert a team, or contact a customer without making the scope visible first. The user is asked to approve the action while unable to evaluate its basis or effects.</p>\n<h3>Late Consent</h3>\n<p>A fourth pattern places <strong>consent at the end of a long automation chain</strong>. A bulk-update agent begins writing changes as soon as the user opens the review screen, and the Confirm button appears only after the first forty records have already changed. The user discovers what happened after the meaningful changes have occurred. Late Consent turns a confirmation into a procedural formality.</p>\n<h3>Uniform Disclosure</h3>\n<p>A fifth pattern gives every recommendation <strong>the same explanation depth</strong>. The same three-paragraph rationale appears whether the user is discarding a draft reply or authorizing an irreversible refund. Uniform Disclosure leaves the high-stakes action underexplained and adds friction to the routine one.</p>\n<p>These patterns share a failure in that they ask the user to approve an outcome without providing the conditions for responsible action. In a design critique, practitioners can name these anti-patterns and ask whether the user can verify the evidence, correct the assumptions, anticipate the impact, intervene in the action, and explain the choice before proceeding.</p>\nThe Diagnostic: Five Questions That Turn a Recommendation Into a Decision\n<p>As shown in Figure 3 below, five questions convert a recommendation into a decision by <strong>mapping user needs to interface supports</strong>. Rather than acting as five isolated panels, these supports work as a connected loop grounded by data freshness: Source and Assumption establish whether the premise is sound; editing an assumption recalculates the Impact preview; the projected impact guides how the user exercises Control; and any change in scope flows into the Rationale saved with the record.</p>\n<p>Treat the diagnostic as a connected system of design questions. Support can appear through progressive disclosure, inline annotations, linked records, editable fields, previews, confirmation steps, decision history, or recovery mechanisms. The form follows the user’s task and the risk of the action.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/3-five-question-diagnostic.jpg\"></p>\n<h3>1. Source: Expose the Evidence</h3>\n<p>The interface needs to answer <em>what</em> evidence supports the recommendation. When a system justifies a proposed action by stating that similar cases were handled this way, it offers a vague claim with nothing to inspect. The user cannot tell which records the system considered, whether the governing policy applies, or whether the comparison fits the present context.</p>\n<p>Exposing the evidence means connecting the recommendation to the specific policy clauses or comparable records that produced it. The design need not reveal every underlying file; it needs to make the relevant evidence available, understandable, and tied directly to the claim it supports. The practitioner question is: <em>Can the user inspect the evidence relevant to this decision?</em> A useful source treatment also reveals when evidence is incomplete, conflicting, or drawn from a context that does not match the present case. A link falls short when the user still cannot see which claim it supports or why the system selected it.</p>\n<p>Google NotebookLM demonstrates claim-level inspection in practice (Figure 4). Rather than dropping a cluster of document links at the bottom of a summary, the interface attaches numbered badges to individual statements. Selecting a badge opens the source document in an adjacent panel and scrolls directly to the highlighted passage the model used to synthesize that specific claim. The user verifies the exact wording in seconds without hunting through a lengthy PDF.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/4-google-notebooklm.png\"></p>\n<h3>2. Assumption: Make Inferences Visible and Editable</h3>\n<p>AI models make inferences from incomplete context. The interface needs to show the inferences most likely to change the recommendation. The words on a screen can stay the same while the underlying situation changes completely. Whether the recommendation is correct can depend on a detail the model treated as settled, even when the user knows it remains uncertain.</p>\n<p>Imagine an AI tracking assistant as shown in Figure 5 below. The system drafts a recommendation to mark a shipment to an ice cream warehouse as delivered and close the order. The AI assumes the shipment arrived at the staffed refrigerated warehouse. If that assumption is true, the recommendation may be correct. The shipment might instead sit scanned at an unstaffed overflow receiving lot, far from cold storage. In that situation, the recommendation is wrong because the shipment is not safely delivered. Nothing in the original interface tells the user which scenario is active.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/5-editable-assumption-made-visible.jpg\"></p>\n<p>We can solve this by adding an editable assumption chip that states the assumed location. Warehouse staff can correct the location and mark the shipment pending physical verification. The practitioner question is: <em>Can the user identify and correct the inference most likely to change the recommendation?</em> The goal is to <strong>surface the assumptions that matter to the user's decision</strong>, without exposing every internal model operation.</p>\n<h3>3. Impact: Preview the Outcome</h3>\n<p>The interface needs to show what changes if the user acts. Before a person clicks a button to escalate a ticket, merge customer accounts, or reallocate budget, the interface should preview the downstream state change so the user can anticipate who and what will be affected.</p>\n<p>As shown in Figure 6 below, a useful preview can include downstream notifications, changes to records, financial effects, customer commitments, service-level clocks, or actions that another system will trigger. The practitioner question is: <em>Can the user see the people, records, systems, and commitments that will be affected before committing?</em> The preview should remain proportionate to the action while surfacing any outcome that would change the decision.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/6-impact-preview.jpg\"></p>\n<h3>4. Control: Provide Intervention Paths</h3>\n<p>Users need to know how they can intervene. Providing only Accept and Reject forces a rigid path. An interface designed for ownership offers room to edit the scope, compare alternatives, or route the item to a specialist. Users can adjust settings before saving, override the recommendation, stop the action, or recover when the result is wrong (Figure 7).</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/7-control-design.jpg\"></p>\n<p>The control has to operate at the level where the user needs agency. A person might remove three records from a proposed batch, change the assumption behind a forecast, route an exception to a specialist, or reverse an action after discovering an error. The practitioner question is: <em>Can the user modify, stop, override, or recover from the recommended action?</em> A system should not present undo as reassurance when downstream effects cannot be reversed.</p>\n<p>Coding agents like Cursor Composer and GitHub Copilot Edits illustrate multi-level control during complex updates (Figure 8). When an agent proposes changes across six files at once, a single Accept All button forces the developer to reject five good updates because one test file contains an error. Instead, the interface pairs global batch controls with per-file checkboxes and inline chunk-level buttons. A developer can accept four files, reject one broken function block, and edit a line directly in the diff before applying the result.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/8-cursor-composer.png\"></p>\n<h3>5. Rationale: Record the User's Explanation</h3>\n<p>In accountable workflows, a user may later need to explain why they accepted, modified, or rejected a recommendation. The interface should preserve that reason alongside the action when the decision may be revisited, handed off, audited, or challenged. An inline note or structured override reason saves directly to the record, traveling with the decision rather than disappearing into a separate chat or personal memory.</p>\n<p>This support differs from the system's rationale. The system rationale describes why the AI produced the recommendation. The user rationale records why the person chose a particular action after reviewing it. The practitioner question is: <em>Can the user preserve why they accepted, modified, or rejected the recommendation?</em> Rationale should be required only when the accountability of the decision justifies the added effort. A mandatory note on every low-risk action can produce boilerplate rather than meaningful explanation.</p>\n<p>Electronic health record systems like Epic apply this pattern through Best Practice Advisories for clinical risks such as sepsis or medication interactions, although these alerts also face criticism for inducing clinician fatigue (Baysari et al., 2017; Wong et al., 2021). When an advisory triggers, the clinician cannot dismiss the alert silently. The modal provides structured override buttons, such as “Patient clinically stable” or “Comfort care,” alongside a comment field that writes the clinician’s reasoning directly to the patient’s permanent chart. When an auditor or incoming shift team reviews the record later, the human judgment sits beside the rejected recommendation.</p>\nFreshness: The Vulnerability of Stale Context\n<p>Every support depends on current context. Freshness runs through all five supports rather than sitting beside them as a sixth. Imagine an interface displaying the Source, Assumption, Impact, Control, and Rationale supports perfectly. The user prepares to raise the incident. A freshness flag reveals that the telemetry last refreshed 14 days ago. The affected-user estimate is two weeks old, and two of the comparable incidents were later downgraded. The diagnostic looks complete, but the recommendation rests on a stale foundation.</p>\n<p>Freshness goes further than a timestamp. The interface should help the user understand when the evidence was retrieved, whether the underlying record has changed, whether an assumption has since been invalidated, and whether the projected impact has been recalculated. It should also offer a way to refresh the information, or to proceed with an explicit warning when a refresh is unavailable. The design question is whether the age of the data makes the recommendation unsafe to use.</p>\nA Reusable Pattern Library\n<p>Shared language makes design patterns reusable across teams. The patterns below connect each diagnostic question to a familiar interface intervention. The name should describe the job the component performs rather than prescribe one visual treatment. Teams can implement the same pattern through an inline element, a drawer, a comparison view, or a confirmation step, depending on the workflow.</p>\n<table>\n    <thead>\n        <tr>\n            <th>Pattern</th>\n            <th>Purpose</th>\n            <th>Example</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Inspectable source</td>\n            <td>Connect important claims to the evidence that supports them.</td>\n            <td>A policy clause, ticket thread, comparable record, or linked source passage.</td>\n        </tr>\n        <tr>\n            <td>Editable assumption</td>\n            <td>Expose an inference that could change the recommendation and let the user correct it.</td>\n            <td>An assumption chip for shipment location, contract term, or affected-user estimate.</td>\n        </tr>\n        <tr>\n            <td>Impact preview</td>\n            <td>Show the people, records, systems, and commitments affected before the user acts.</td>\n            <td>47 records will change, or three engineers will be alerted.</td>\n        </tr>\n        <tr>\n            <td>Refine and recover</td>\n            <td>Let the user change scope, compare alternatives, stop, override, undo, or recover.</td>\n            <td>Exclude records, edit terms, escalate, cancel, or use a credible recovery window.</td>\n        </tr>\n        <tr>\n            <td>Recorded rationale</td>\n            <td>Preserve why the user accepted, modified, or rejected the recommendation.</td>\n            <td>A priority note or policy-exception reason saved with the record.</td>\n        </tr>\n        <tr>\n            <td>Freshness status</td>\n            <td>Reveal whether the supporting context is current enough for the decision.</td>\n            <td>A last-updated status, changed-record warning, or refresh control.</td>\n        </tr>\n    </tbody>\n</table>\n\n<p><em>Table 1: A reusable pattern library, mapping each diagnostic question to an interface pattern and a concrete example.</em></p>\nA Worked Example: From Recommendation to Reviewable Decision\n<p>Returning to the service desk assistant shows how the five supports work together. The unsupported interface displays Raise to P1 with a high-confidence label. The user cannot see the policy basis, the incident comparison, the affected scope, or the downstream response. Accepting the recommendation would create the appearance of human approval without a meaningful review.</p>\n<p>The redesigned interface connects the recommendation to the relevant SLA policy and comparable incidents. It exposes the assumption that the affected-user estimate is accurate and lets the user correct that estimate. It previews that the action will alert three engineers, start the one-hour response clock, and notify the on-call channel. It lets the user adjust the scope, compare another priority, escalate for review, or cancel the action. It saves the user’s priority note with the incident when the escalation is committed. A freshness status shows when the telemetry and comparison set were last updated.</p>\n<p>The user might still reject the recommendation. The source panel could reveal that the comparable incidents involved a core service, while the present incident affects a noncritical reporting view with a workaround. Better decision support exists to improve the fit between the evidence, the situation, and the action the person chooses.</p>\nHow to Calibrate Decision Support to Risk\n<p>Decision support should scale with the risk involved. We calibrate support to what the action needs. A lengthy explanation can burden a person making a reversible edit, and a brief confidence label falls short for an action that affects revenue, access, safety, or a customer commitment. The design team needs a consistent way to decide how much support, and what kind, each context requires.</p>\n<p>Five characteristics turn that judgment concrete:</p>\n<ul>\n<li><strong>Consequence</strong> asks how much harm an incorrect action could cause.</li>\n<li><strong>Reversibility</strong> asks whether the action can be undone fully, quickly, and visibly.</li>\n<li><strong>Reach</strong> asks how many people, records, systems, or commitments the action could affect.</li>\n<li><strong>Uncertainty</strong> asks how dependent the recommendation is on incomplete, inferred, or changing information.</li>\n<li><strong>Accountability</strong> asks whether someone will need to justify the decision to a customer, manager, auditor, regulator, or affected person.</li>\n</ul>\n<p>These characteristics connect directly to the diagnostic. Higher uncertainty raises the need for Source, Assumption, and Freshness. Higher consequence and wider reach raise the need for an Impact preview. Lower reversibility raises the need for Control, confirmation, and a credible recovery path. Higher accountability raises the value of a recorded Rationale. A reversible draft reply scores low across the five and needs little support; a P1 escalation that pages an on-call team and starts an SLA clock scores high on consequence and accountability and needs the full set. The dimensions guide a structured conversation about how much support a context needs, not a scoring rubric.<br>The spectrum below shows how that scaling plays out, from a lightweight reversible draft to a high-stakes exception that warrants every support.</p>\n<p><img src=\"https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/9-support-friction-scale-risk.jpg\"></p>\n<p>A low-risk reversible draft from an AI reply assistant may need the source conversation, a clear edit state, and an undo or recall option. A medium-risk summary used in a handoff may need claim-linked sources, visible uncertainty, a review step, and explicit gaps. A pricing exception that affects revenue and has to be defended later may need all five supports, plus current data and deliberate confirmation. An irreversible binding notice may need complete human sign-off. As a consequence, reach, uncertainty, irreversibility, or accountability increase, purposeful friction should increase with them.</p>\nApplying the Diagnostic to Different Contexts\n<p>Different products require different configurations of the five questions. The right configuration depends on what the AI proposes, who remains accountable, how uncertain the context is, what the action could affect, and whether it can be reversed. The examples below are fictional composites created to demonstrate the design patterns. They do not describe a particular deployed product.</p>\n<h3>A Knowledge Assistant Answering a Question</h3>\n<p>A knowledge assistant should make it possible to distinguish supported statements from synthesis, uncertainty, or missing information. Source links matter, though a link alone is insufficient. Readers need to know which source supports which claim, whether the source remains current, and where the assistant has combined information or made an inference. Here, uncertainty lives inside the diagnostic: incomplete evidence appears under Source, inferred interpretations under Assumption, and uncertainty about outcomes under Impact.</p>\n<blockquote>For example, an employee asks an HR assistant whether a contractor can work from another country for six weeks. The assistant provides an answer linked to the current mobility policy and marks one sentence as an interpretation because the policy does not address that contractor classification directly. It shows the policy’s effective date, identifies the unresolved classification question, and provides a control to route the case to a mobility specialist rather than presenting the summary as a final determination.</blockquote>\n\n<h3>A Workflow Agent Updating Records</h3>\n<p>A workflow agent needs stronger Impact and Control support because a single instruction may affect many records or trigger downstream automation. Users should be able to preview the scope, remove exceptions, compare the proposed state with the current state, stop the action, and recover when the result is wrong. The system should state which effects are reversible and which downstream changes will continue even if the original action is undone.</p>\n<blockquote>For example, a data-quality agent proposes merging 47 duplicate customer records. Before the merge, the interface groups the affected records, highlights conflicting billing contacts, and identifies three records that feed active support cases. The administrator excludes those records, previews which values will survive, and sees which integrations will receive updates. After committing, the action remains reversible for a defined recovery period, and the merge record preserves the administrator’s reason for changing the proposed scope.</blockquote>\n\n<h3>An Agent Handing Work to Another Agent or Person</h3>\n<p>A handoff should keep verified facts, inferred interpretations, incomplete work, and unresolved questions visibly distinct. A polished summary can be dangerous when it hides which parts were established and which were guessed. The receiving person needs enough source context to inspect important claims, enough assumption visibility to challenge the interpretation, and enough control to return or redirect incomplete work.</p>\n<blockquote>For example, a customer-support agent transfers a billing dispute to a human specialist. The handoff lists the invoice number and payment history as verified facts, identifies “customer believes the charge is duplicated” as the customer’s claim, and labels “likely caused by subscription migration” as an unverified inference. It also states that the refund policy has not yet been checked. The specialist can correct the inference, open the original conversation, or return the case for additional information without treating the summary as authoritative.</blockquote>\n\n<p>This separation becomes even more important when work passes across multiple agents and people. If an intake agent classifies a dispute, a billing agent calculates a partial credit based on that classification, and a supervisor reviews the final payout, an early inference can harden into an apparent fact by the third hop. In multi-actor workflows, the interface must preserve a provenance trail showing which agent or person introduced each assumption and who approved intermediate steps, preventing diffused responsibility at the final sign-off.</p>\n<h3>A Generative Assistant Drafting External Communication</h3>\n<p>A drafting assistant often involves a reversible action until the content is sent. Source support, editing control, and a clear transition from private draft to external action often do the real work here, ahead of a lengthy explanation. The design should make the final moment of commitment visible and provide recovery when the communication channel allows it.</p>\n<blockquote>For example, an insurance service assistant drafts an email explaining why a claim requires additional documentation. The adjuster can open the claim record and the policy clause supporting each requested item. The assistant highlights a sentence based on an assumption about the claimant’s employment status. The adjuster corrects it, previews the final message, and sends it. Because the outbound communication affects the claimant but remains correctable, the interface provides a recall window and saves the approved version with the claim.</blockquote>\n\n<h3>An Analytics Assistant Recommending an Operational Response</h3>\n<p>An analytics assistant should expose how the recommendation depends on thresholds, time windows, missing data, and projected outcomes. A chart is not sufficient if the user cannot determine what changed or why the suggested action follows. Freshness is especially important when the recommendation depends on streaming or frequently updated information.</p>\n<blockquote>For example, a hospital operations assistant recommends opening an additional intake area based on projected demand. The coordinator can inspect the arrival data, see that the forecast assumes typical Monday staffing, and notice that two data feeds have not refreshed. The impact preview shows the staff reassignment and capacity change. Rather than offering only Accept, the interface allows the coordinator to refresh the feeds, change the staffing assumption, compare a smaller intervention, or escalate the decision to the duty manager.</blockquote>\n\n<p>The table below summarizes how the five contexts differ. It shows the supports a team would usually prioritize first and the risk characteristic that most often sets the required level. The supports are a starting point, and a specific product may need a different set depending on its consequence, reach, reversibility, uncertainty, and accountability.</p>\n<table>\n    <thead>\n        <tr>\n            <th>Context</th>\n            <th>Supports to prioritize</th>\n            <th>Primary risk driver that sets the level</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Knowledge assistant (answer or summary)</td>\n            <td>Source with claim-level attribution, Assumption for inferences, and clearly marked uncertainty.</td>\n            <td>Uncertainty and the accountability of acting on a confident but wrong answer.</td>\n        </tr>\n        <tr>\n            <td>Workflow agent (record update)</td>\n            <td>Impact preview, Control for scope and undo, and a recorded Rationale for scope changes.</td>\n            <td>Reach across many records and the reversibility of downstream automation.</td>\n        </tr>\n        <tr>\n            <td>Agent handoff (passing context)</td>\n            <td>Source for verified facts, Assumption for inferences, explicit gaps, and Control to return work.</td>\n            <td>Uncertainty that a polished summary can hide from the receiving person.</td>\n        </tr>\n        <tr>\n            <td>Generative assistant (external communication)</td>\n            <td>Source, Control for editing, a clear send moment, and a recovery or recall window.</td>\n            <td>External reach with limited reversibility once the message is sent.</td>\n        </tr>\n        <tr>\n            <td>Analytics assistant (operational response)</td>\n            <td>Source, Assumption for thresholds, Impact preview, and prominent Freshness.</td>\n            <td>Freshness of changing data combined with operational consequence.</td>\n        </tr>\n    </tbody>\n</table>\n\n<p><em>Table 2: Prioritized decision supports by AI context, with the risk driver that most often sets the required level.</em></p>\nTrust Triage: A Design Critique and Research Method\n<p>Trust Triage turns the diagnostic into a repeatable design critique. Begin with a realistic recommendation and the minimum interface support currently planned. Ask reviewers or research participants what they would do and what prevents them from deciding. Add one support layer at a time, such as a source link, an editable assumption, an impact preview, a control path, or a rationale prompt. After each layer, ask whether the addition changed interpretation, action, accountability, or only added friction.</p>\n<p>Consider a customer waiting for a decision on a $250,000 opportunity. An AI pricing assistant recommends approving an 18% pricing exception. The system shows 92% confidence and states that similar deals were approved. The person can approve, investigate, escalate, or reject the recommendation. The first layer links the relevant pricing policy and comparable renewals. The second layer exposes a 24-month term and no scope reduction as assumptions. The third layer previews the projected margin effect. The fourth layer allows the user to edit the terms, compare deals, or escalate to a manager. A final prompt captures the user’s reason when the resulting decision requires an exception record.</p>\n<p>The team then compares which additions materially improved the decision. Enlarging the confidence score may make the interface louder without making it clearer, while relevant policy evidence or an impact preview may reveal whether the exception is allowed and what it costs. The useful intervention is the one that changes what the user can understand, decide, or defend.</p>\n<p>Researchers can make the outcome observable by tracking which evidence participants inspect, which assumption changes the decision, whether participants can predict the affected records or commitments, and whether they understand what can and cannot be undone. Researchers can also ask participants to explain why they accepted, modified, or rejected the recommendation and whether stale or conflicting information changed their action. The method moves evaluation away from broad trust ratings and toward behavior at the decision point.</p>\nWhere Transparency Falls Short: Capability, Disagreement, and Diagnostic Failure\n<p>Providing transparency and control does not automatically produce a better human decision. A common gap in enterprise workflows is the <strong>mismatch between decision authority and domain capability</strong>. An operations manager may hold the authority to approve a P1 escalation or a cloud configuration change while lacking the technical depth to interpret raw packet-loss logs or database query plans. Exposing raw evidence to a user who cannot evaluate it shifts blame without building competence. When the accountable person is a generalist, Source and Impact supports have to translate raw telemetry into plain-language operational trade-offs (such as converting packet-loss metrics into estimated customer downtime), or provide a one-click control path to route the decision to a domain specialist.</p>\n<p>Interfaces also fail when they treat disagreement between the human and the AI as a simple override. A user may reject a recommendation because they know context exists outside the system, or they may defer to a flawed recommendation out of automation bias when the explanation looks polished (Buçinca et al., 2021; Vasconcelos et al., 2023). When human judgment and model output conflict, the interface should help the user adjudicate the disagreement rather than force a blind choice between compliance and dismissal. Showing what would need to be true for the AI’s recommendation to hold, or letting the user compare the projected impact of their preferred option against the system's proposal, turns disagreement into an informed trade-off.</p>\n<p>Even when users have the right background, the diagnostic creates its own failure modes if teams apply it mechanically. Extra source detail can overload the user without clarifying which evidence matters. Editable assumptions can imply that an uncertain model is sharper than it is. Mandatory rationales can encourage boilerplate.</p>\n<p>An external validation of Epic’s early sepsis model in <em>JAMA Internal Medicine</em> found that the system generated alerts on 18% of all hospitalized patients with an 88% false-positive rate (Wong et al., 2021), while broader EHR studies show that when alert volume climbs that high, fatigued clinicians routinely override alerts habitually to clear the screen (Baysari et al., 2017). An undo button can create false reassurance when another system has already sent notifications or made an irreversible change. A recent timestamp can look reassuring even when the underlying source is incomplete or irrelevant.</p>\n<p>The answer is to test whether each element improves the decision. Teams should ask whether the Source changes interpretation, whether the editable Assumption corresponds to a real user judgment, whether the Impact preview includes the outcomes that matter, whether the Control produces genuine agency, and whether the Rationale will remain useful later. Any element that adds complexity without changing understanding, action, recovery, or accountability should be simplified or removed.</p>\n<p>The supports can also conflict, since extra evidence can slow a time-sensitive response and deliberate confirmation can frustrate a routine one. The diagnostic keeps design judgment in the team’s hands. It gives them a shared way to explain why additional support or friction belongs in a particular moment.</p>\nPutting the Diagnostic Into Practice\n<p>A design team can use the diagnostic in five steps.</p>\n<ol>\n<li><strong>Identify</strong> the recommendation and the person accountable for the next action.</li>\n<li><strong>Describe</strong> the plausible consequence of an incorrect action.</li>\n<li><strong>Assess</strong> uncertainty, reach, reversibility, and accountability alongside consequence.</li>\n<li><strong>Select</strong> the supports that reduce those specific risks.</li>\n<li><strong>Test</strong> whether each support changes what users notice, decide, or can recover from.</li>\n</ol>\n<p>This sequence keeps the team focused on the user’s decision rather than the system's performance alone. A model can produce a technically strong recommendation while the interface still leaves the user unable to verify, correct, anticipate, intervene, or explain. The quality of the recommendation and the quality of the decision experience are related, though they are not the same design problem.</p>\nConclusion: Design for Ownership\n<p>Confidence Theater, Trace Dumping, Invisible Automation, Late Consent, and Uniform Disclosure <strong>weaken user comprehension and agency</strong>. These patterns look informative or efficient, yet they fail the person who stays accountable. Replace them with interfaces that expose relevant evidence, make consequential assumptions editable, preview impacts, provide meaningful controls, and record a user rationale when the decision warrants one.</p>\n<p>The five-part diagnostic determines how much someone needs to verify, correct, anticipate, intervene, and explain in a particular context, with the level of support following the consequence, uncertainty, reach, reversibility, and accountability of the action. The result is an interface that helps a person make a better decision. We can design the conditions that help a person <strong>trust their next action</strong>, giving them room to verify the evidence, correct the assumptions, anticipate the impact, intervene in the action, and explain the choice. That is how an AI recommendation becomes a <strong>decision a person can own</strong>.</p>\n<h3>References</h3>\n<ul>\n<li>“<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7651895/pdf/ocw072.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Alert override as a habitual behavior: A new perspective on a persistent problem</a>” (PDF), Baysari, M. T., Tariq, A., Day, R. O., &amp; Westbrook, J. I. (2017)</li>\n<li>“<a href=\"https://dl.acm.org/doi/10.1145/3449287\" target=\"_blank\" rel=\"noopener noreferrer\">To trust or to think: Cognitive forcing functions can reduce overreliance on AI in AI-assisted decision-making</a>”, Buçinca, Z., Malaya, M. B., &amp; Gajos, K. Z. (2021)</li>\n<li><a href=\"https://pair.withgoogle.com/guidebook/\" target=\"_blank\" rel=\"noopener noreferrer\">The People + AI Guidebook</a>  </li>\n<li>“<a href=\"https://www.sciencedirect.com/science/article/pii/S2666389923001307\" target=\"_blank\" rel=\"noopener noreferrer\">GPT detectors are biased against non-native English writers</a>”, Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., &amp; Zou, J. (2023)</li>\n<li><a href=\"https://www.nist.gov/itl/ai-risk-management-framework\" target=\"_blank\" rel=\"noopener noreferrer\">Super Intelligence Risk Management Framework</a>, National Institute of Standards and Technology</li>\n<li>“<a href=\"https://cicl.stanford.edu/papers/vasconcelos2023explanations.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Explanations can reduce overreliance on AI systems during decision-making</a>” (PDF), Vasconcelos, H., Jörke, M., Grunde-McLaughlin, M., Gerstenberg, T., Bernstein, M. S., &amp; Krishna, R. (2023)</li>\n<li>“<a href=\"https://link.springer.com/article/10.1007/s40979-023-00146-z\" target=\"_blank\" rel=\"noopener noreferrer\">Testing of detection tools for AI-generated text</a>”, Weber-Wulff, D., Anohina-Naumeca, A., Bjelobaba, S., Foltýnek, T., Guerrero-Dib, J., Popoola, O., Šigut, P., &amp; Waddington, L. (2023)</li>\n<li>“<a href=\"https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307\" target=\"_blank\" rel=\"noopener noreferrer\">External validation of a widely implemented proprietary sepsis prediction model in hospitalized patients</a>”, Wong, A., Otles, E., Donnelly, J. P., Krumm, A., McCullough, J., DeTroyer-Cooley, O., Pestrue, J., Phillips, M., Konye, J., Penoza, C., Ghous, M., &amp; Singh, K. (2021)</li>\n</ul>\n",
     "createdAt": "2026-12-22T13:00:00.000+00:00",
@@ -162,94 +250,6 @@
     "site": {
       "id": "18c5b49f-4443-463f-a5a5-a6288ba3c396",
       "name": "Articles on Smashing Magazine"
-    }
-  },
-  {
-    "title": "Git 2.98 출시 - 3.0 기본값 변경 예고와 대규모 저장소 푸시 성능 개선",
-    "content": "<div><ul><li>Git 프로젝트가 3.0 출시가 가까워졌음을 알리기 위해 2.56.1 이후 중간 버전 번호를 건너뛰고 <strong>Git 2.98</strong>을 출시함</li><li>Git 3.0부터 새 저장소의 객체 ID는 <strong>SHA-256</strong>, 브랜치와 태그 저장 형식은 reftable이 기본값이 되며 소스 빌드에는 Rust가 필요할 예정</li><li>Git 2.98은 푸시와 페치 때 변경된 디렉터리만 탐색해 객체 누락 여부를 검사하는 증분 방식을 추가했으며, 기본값은 기존 전체 검사 방식임</li><li>GitHub가 자동 선택 모드를 적용한 대형 모노레포 11곳에서 검사에 쓰는 CPU 시간이 68~98% 줄었고, 일부 저장소의 서버 측 푸시 처리 시간 중</li></ul></div>…",
-    "createdAt": "2026-12-22T11:38:08.000+00:00",
-    "link": "https://news.hada.io/topic?id=39505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Ask HN: AI 관련 글을 제외한 첫 페이지를 하나 더 만들 수 없을까요?",
-    "content": "<div><ul><li><strong>AI 관련 토론</strong>을 걸러내고 예전처럼 Hacker News에서 다양한 주제의 글을 즐기고 싶음</li></ul></div>",
-    "createdAt": "2026-12-22T11:35:08.000+00:00",
-    "link": "https://news.hada.io/topic?id=39504&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
-    "content": "<div><ul><li>절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기</li><li>브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행</li><li>MCP 서버 내장: Claude Code·Codex에 등록하면 에이전트가 코드를 고치면서 작업 폴더의 .flow 파일을 갱신하고, 열어 둔 편집기가 바뀐 단계를 바로 다시 그림 <ul><li>도구 5개: get_canvas, read_flow, audit_flow, write_flow, open_canvas</li><li>편집기는 127.0.0.1로만 연결, 문서를 외부 서버로 보내지 않음</li><li>사람이 화면에서 고친 내용은 에이전트</li></ul></li></ul></div>…",
-    "createdAt": "2026-12-22T10:55:35.000+00:00",
-    "link": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "duckgu",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic Max 구독을 해지합니다",
-    "content": "<div><ul><li>Anthropic이 최근 수학, 연구, 생물학, 보안 분야에 도입한 제한을 <strong>Max 구독 해지</strong> 이유로 꼽음</li><li>더 이상 구독료를 내며 Anthropic의 매출에 기여할 수 없다고 판단함</li></ul></div>",
-    "createdAt": "2026-12-22T10:30:58.000+00:00",
-    "link": "https://news.hada.io/topic?id=39501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Ask HN: Claude Code에서 어디로 갈아타셨나요?",
-    "content": "<div><ul><li>지난 1년간 Anthropic의 <strong>Max 요금제</strong>를 구독하며 결과에 매우 만족했음</li><li>최근 가드레일이 바뀐 뒤로는 모델이 안전한 코드를 작성할 거라고 더는 믿기 어려워짐</li><li>에이전트를 활용한 코딩은 어떤 환경으로 옮기셨고, 어떤 하네스를 쓰시나요?</li><li>구독료를 내시나요, 아니면 토큰 사용량에 따라 비용을 내시나요?</li></ul></div>",
-    "createdAt": "2026-12-22T09:37:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=39497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "내 웹사이트 보안 감사를 맡겼더니 Claude가 XSS 검토를 멈추고 ‘Defense Access’ 등록을 제안",
-    "content": "<div><ul><li>Claude가 웹사이트 보안 감사 도중 Anthropic의 사이버 안전장치가 XSS 재현 메시지를 차단해 <strong>XSS 검토를 중단했다</strong>고 알림</li><li>화면에서 강조된 선택지는 발견 사항과 방어적 수정안만 정리하며 감사를 계속하는 방식으로, XSS 검토는 미완료 상태로 남음</li><li>감사를 중단하고 확인된 내용만 기록하거나 <strong>Defense Access</strong>에 먼저 등록하는 선택지도 제시함</li><li>Claude는 정상적인 코딩이나 사이버 보안 작업도 Opus 5.6의 안전장치에 걸릴 수 있다며, 이후 같은 상황에서 Opus 4.8로 자동 전환할지 물음</li><li>실제 감사 세션에는 메시지가 안전장치에 걸린 뒤</li></ul></div>…",
-    "createdAt": "2026-12-22T09:34:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=39496&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: Snowpost - 친구 트리에 편지를 걸면 트리가 자라는 크리스마스 게임",
-    "content": "<div><p>크리스마스에 친구한테 편지를 남기는 서비스는 그동안 많았는데요, 여기에 게임 요소를 많이 넣어 보면 어떨까 해서 만들어 보았습니다~!</p><p>작고 간단한 마음과 아이디어로 시작해서 만들었는데 만들다보니 어느새 엄청나게 애정을 쏟아붇게 되더라구요. 케릭터들도 너무 귀엽게 나오고, 코스튬도 찰떡같이 너무잘어울립니다.</p><p>특히 친구들과 소소하게 플레이하면서 개발하는 과정이 너무 재미있었습니다! ai 덕분에 피드백도 받자마자 바로바로 반영해서 같이 구현된것 확인도하고 이렇게 즐겁게 개발?(ai가 하긴했지만) 한 기억이 언제인지 가물가물했는데 너무 즐겁게 만들게된것같습니다.</p></div>…",
-    "createdAt": "2026-12-22T07:51:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=39494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "wancomplete",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic의 Opus 5.6, 사용자가 자신의 가계도를 조사하던 중 안전장치로 응답 중단",
-    "content": "<div><ul><li>Hacker News 게시자가 자신의 가계도를 조사하기 위해 <a href=\"https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Gist에 공개된 프롬프트</a>를 수정 없이 그대로 실행함</li><li><strong>Opus 5.6의 안전장치가 위 응답을 중단했습니다</strong>(Opus 5.6's safeguards stopped the response above)라는 안내 메시지가 표시됨</li></ul></div>",
-    "createdAt": "2026-12-22T07:31:08.000+00:00",
-    "link": "https://news.hada.io/topic?id=39492&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
