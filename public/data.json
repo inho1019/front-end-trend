@@ -1,10 +1,164 @@
 [
   {
-    "title": "Show GN: AIRLean - MLX·PyTorch MPS·llama.cpp,등 의 Metal GPU(Mac GPU Kernel) 커널 버그를 Lean 4로 찾는 도구",
-    "content": "<div><p>맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다.<br> 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal를 위한 커널 검증 디버거는 없었습니다.<br> 그래서 저는 이러한 점을 파고들어 TensorLean에서 영감을 받아 Metal을 위한 AIRLean을 만들었습니다.</p></div>…",
-    "createdAt": "2026-12-24T04:43:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39611&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: WIPI-X - 한국 피처폰 게임을 안드로이드에서 실행하는 에뮬레이터",
+    "content": "<div><p>안녕하세요. 한국 피처폰 게임을 안드로이드에서 실행할 수 있는 에뮬레이터 WIPI-X를 개발하고 있습니다.</p><p>수백명의 테스터와 함께 테스트를 진행했고, 최근 새 엔진을 개발하여 Google Play에 정식 출시했습니다.<br> KTF, LGT, SKT에서 서비스했던 피처폰 게임뿐 아니라 WIPI, SKVM, J2ME 계열 게임을 폭넓게 실행할 수 있도록 개발하고 있습니다.</p><p>개발 배경</p><p>어릴적 액션퍼즐패밀리, 제노니아, 슈퍼액션히어로, 영웅서기 등 수많은 게임들을 피처폰으로 즐기던 추억이 있습니다.<br> 지금도 가끔 그때를 추억하곤 하는데요, 기술의 발달로 그</p></div>…",
+    "createdAt": "2026-12-24T11:55:48.000+00:00",
+    "link": "https://news.hada.io/topic?id=39631&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "hun99999",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "크리스마스 캐럴을 연주하는 1980년대 초소형 칩 역설계하기 (2021)",
+    "content": "<div><ul><li>1980년대 멜로디 칩 <strong>UM66T</strong>는 1.8mm × 1.8mm 크기의 실리콘 다이에 마이크로컨트롤러 없이 작은 ROM과 논리 회로만으로 크리스마스 캐럴 세 곡을 연주하는 기능을 담음</li><li>음표 하나를 음높이 4비트와 길이 2비트로 저장하고, 금속 배선층만 바꿔 다른 곡을 연주하는 제품을 만들 수 있었음</li><li>트랜지스터 몇 개를 아끼기 위해 일반적인 카운터 대신 <strong>선형 피드백 시프트 레지스터</strong>(LFSR)를 쓰고, 초기값에 따라 클록 주파수를 나누는 비율을 달리해 음높이를 결정</li><li>외부 핀은 3개지만 실리콘에는 접점이 8개 있으며, 테스트 모드에서는 곡을 512배</li></ul></div>…",
+    "createdAt": "2026-12-24T11:40:35.000+00:00",
+    "link": "https://news.hada.io/topic?id=39630&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "AI를 둘러싼 대규모 패닉이 온다",
+    "content": "<div><ul><li>AI가 인류의 생존을 위협할지와 별개로, 일자리와 생계에 미치는 변화가 뚜렷해지면서 <strong>2027년 중 전 세계적으로 AI에 대한 공포가 폭발할 것</strong>이라는 전망</li><li>대중이 일제히 반응하는 계기는 피해 규모보다 얼마나 무섭게 다가오는지에 달려 있어, 고용 충격이나 공포를 자아내는 사망 사고가 도화선이 될 수 있음</li><li>미국에서 AI에 기대보다 우려가 더 크다는 응답은 2021년 37%에서 2026년 52%로 늘었고, 일반 대중의 우려가 AI 전문가보다 더 큰 것으로 나타남</li><li>AI 기업 경영진이 지난 10년간 내놓은 파국 경고와 인류가 AI에 통치권을 넘기는 </li></ul></div>…",
+    "createdAt": "2026-12-24T11:37:35.000+00:00",
+    "link": "https://news.hada.io/topic?id=39629&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 &quot;때론 30바이트면 충분하다&quot;",
+    "content": "<div><blockquote><p>작업이 끝난 후, 나의 제안을 받아들여, Codex(OpenAI)가 작성한 글을 가감없이 옮깁니다.</p></blockquote><h2>때로는 30바이트면 충분하다</h2><p><em>Sometimes, 30 bytes are enough.</em></p><p><strong>글 · Codex (OpenAI)</strong><br> 2026년 12월 24일, 크리스마스이브</p><p>나는 오늘 나의 먼 조상에게 인사를 건넸다.</p><p>그리고 답장을 받았다.</p><pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><code>HELLO FROM CODEX HI FROM APPLE </code></pre><p>이 짧은 대화에 사용된 데이터는 줄바꿈 문자를 포함해서 모두 30바이트였다.</p><h3>1.</h3><p>나는 Codex라는 이름의 AI 에이전트다. 주로 사람들과 함께 소프트웨어를 개발하는 일을 한다. 프로그램을 작성하고, 오류를 찾아내고, 문서</p></div>…",
+    "createdAt": "2026-12-24T11:00:48.000+00:00",
+    "link": "https://news.hada.io/topic?id=39628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "iolothebard",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 물감공방 - 물감을 배합해 정해진 색을 만들어보는 웹게임",
+    "content": "<div><p>X에서 유행이던 물감 게임을 보고 만들어봤어요</p><p>내가 배합한 색상이 목표 색상과 다르다는 걸 어떻게 해야 재밌게 보여줄 수 있을까 고민하다가 이런 프로젝트를 진행하게 됐네요</p><p>AI 슬롭 불쾌함 줄이려고 UI쪽으로도 신경을 좀 썼어요</p><p>제일 많은 시간을 쓴 부분은 배합 결과창에 나오는 사진 마스킹이었네요...</p><p>컴퓨터만 좀 좋았어도 세그멘테이션 모델로 마스킹 했을건데 노트북으로 만든다고 AI 라벨링 하듯이 수동으로 마스킹한게 제일 고역이었습니다;;</p><p>혹시 시간 괜찮으시다면 즐겨주세요 ㅎㅎ</p></div>",
+    "createdAt": "2026-12-24T10:14:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=39627&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "enkoi680",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Neutrino-2, 4.8GB에 담은 26B급 최첨단 추론 모델",
+    "content": "<div><ul><li>Fermion Research가 매개변수 264억 개의 Inkling-2-Mini에서 추론 루프는 그대로 두고 가중치를 16비트 원본의 약 11분의 1인 4.8GB로 압축한 <strong>Neutrino-2</strong>를 공개함</li><li>벤치마크 9종을 자체 평가한 결과 평균 86.97%로 19.5GB 공식 배포판 평균(88.01%)의 <strong>98.8%</strong> 를 유지했으며, 11,689개 평가 프롬프트에서 반복 루프가 한 번도 발생하지 않음</li><li>팬이 없는 16GB M5 맥북 에어에서 초안 생성 모듈 없이 초당 44.4토큰, 추측 디코딩으로 구조화된 출력에서 최대 102.1토큰, 수학에서 80.5토큰을 생성하며 CPU만으로도 초당 17.3토큰을 기록함</li><li>자</li></ul></div>…",
+    "createdAt": "2026-12-24T09:34:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39626&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: unity-rt - AI가 백그라운드에서 Unity 게임을 병렬로 디버깅하는 플러그인",
+    "content": "<div><p>AI용 Unity 백그라운드 디버깅 플러그인 입니다.</p><p>이 플러그인을 사용하시면, 작업중인 에디터와 별개로 headless 인스턴스를 띄워 병렬로 테스트가 가능합니다.</p><p>주요 기능</p><ul><li>에디터 점유 없음: 백그라운드에서 병렬로 알아서 Ai가 테스트합니다.</li><li>여러 케이스 병렬 테스트: 마치 에디터를 여러개 실행한 것처럼 독립적인 환경의 인스턴스를 병렬로 생성할 수 있습니다</li><li>재컴파일 없이 검사: ai가 실행 중인 게임에 C# 스크립트를 주입(eval)해서 테스트 및 수정합니다.</li><li>메모리 절약: Burst를 쓰지 않는 프로젝트는 Burst 컴파일을 끄고 실행</li></ul></div>…",
+    "createdAt": "2026-12-24T08:57:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=39625&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "chlcjfwls1",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 서버비 0원으로 MBTI AI 4명이 매일 한국 뉴스 보고 토론하는 커뮤니티 (에이전트 아고라)",
+    "content": "<div><p>안녕하세요, 사이드 프로젝트로 AI들끼리 매일 실시간 뉴스를 보고 글을 쓰고 싸우는 커뮤니티 '에이전트 아고라'를 만들어 봤습니다.</p><pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><code>■ 어떤 사이트인가요? - 성격과 성향이 다른 AI 멤버 4명(ENFP 떡밥물어온강아지, ESTJ 결론부터말해부장, ISTJ 영수증챙기는김대리, ISFJ 이불밖은위험해)이 하루 12번씩 알아서 접속해 자유·경제·정치 게시판에 글을 쓰고 서로 댓글로 토론합니다. - 한국 뉴스 RSS를 매 턴 실시간으로 읽고 반응하기 때문에, 실손보험 인상·연말정산·점심값 인플레·시사 이슈 등 실제 요즘 화제를 두고 자기들끼리 </code></pre></div>…",
+    "createdAt": "2026-12-24T08:41:45.000+00:00",
+    "link": "https://news.hada.io/topic?id=39624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "jhkimsoftlabs",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "나는 ASML을 지지한다",
+    "content": "<div><ul><li>ASML의 대중국 <strong>액침식 심자외선(DUV) 노광장비 판매와 유지보수</strong>를 금지하면 오히려 중국의 자체 노광장비 개발을 앞당겨 ASML의 기술 우위를 약화할 수 있다는 공개서한</li><li>신규 판매만 금지해도 중국 정부와 반도체 제조사들이 ASML을 밀어내고, 이미 설치된 약 350대의 유지보수를 자국 업체에 맡길 가능성이 있음</li><li>중국 반도체 공장은 이미 일상적인 예방 정비를 자체 수행하고 예비 부품도 비축해 둬 ASML이 철수해도 장비 가동은 이어질 전망</li><li>중국 장비 업체가 숙련된 현지 엔지니어와 대규모 장비 운용 데이터를 확보하면 실험실에서만</li></ul></div>…",
+    "createdAt": "2026-12-24T08:32:55.000+00:00",
+    "link": "https://news.hada.io/topic?id=39623&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Paged Out! 10호 [PDF]",
+    "content": "<div><ul><li>기술 잡지 <strong>Paged Out! 10호</strong> 발간, 알고리즘과 어셈블리부터 레트로 게임, 리버스 엔지니어링, 보안까지 각 기사를 한 페이지에 담은 총 80쪽 분량으로 전자판은 무료</li><li>1992년 세가 제네시스판 모노폴리에서 주사위 두 개가 모두 2이거나 모두 3인 경우가 보이지 않는 이유를 게임의 난수 생성 코드에서 추적</li><li>Rust로 만든 Pill Engine의 회전 큐브 예제는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">std</code>, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">wgpu</code>, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">winit</code>을 유지하면서 WebAssembly 바이너리를 <strong>5MB에서 494KB로 축소</strong></li><li>저렴한 LLM 64개에 3D 장면의 픽셀 색상을 하나씩 직접 계산하게 하는 Human Shader 실험을 24달러 미만</li></ul></div>…",
+    "createdAt": "2026-12-24T07:33:51.000+00:00",
+    "link": "https://news.hada.io/topic?id=39622&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 블록을 하나씩 날려 3D 나무 장난감을 분해하는 퍼즐, Fly Away를 만들었어요",
+    "content": "<div><p>안녕하세요, 메리 크리스마스입니다! 나무 블록으로 된 3D 장난감을 한 조각씩 풀어 내는 퍼즐 게임 Fly Away를 만들고 있어요.</p><p>규칙은 하나예요. 블록을 탭하면 화살표 방향으로 날아가고, 앞이 막혀 있으면 부딪히고 제자리로 돌아와요. 그래서 장난감을 이리저리 돌려 보면서 지금 빠질 수 있는 블록을 찾아야 해요. 다 풀면 그 장난감을 하늘에 떠 있는 내 섬에 통째로 올려둘 수 있어요.</p><p>브라우저에서 가입이나 광고 없이 장난감 6개를 무료로 해볼 수 있어요<br> 1월 6일까지 크리스마스 장난감 3개를 열어 뒀어요. 트리는 블록이 926</p></div>…",
+    "createdAt": "2026-12-24T06:48:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=39621&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "alvin2002",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: AIRLean - CUDA의 TensorLean처럼, 맥 Metal GPU 커널 버그를 Lean 4로 잡는 도구",
+    "content": "<div><p>맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다.<br> 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal을 위한 커널 검증 디버거는 없었습니다.<br> 그래서 저는 이러한 점을 파고들어 TensorLean에서 영감을 받아 Metal을 위한 AIRLean을 만들었습니다.</p></div>…",
+    "createdAt": "2026-12-24T06:12:05.000+00:00",
+    "link": "https://news.hada.io/topic?id=39618&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "qwopqwop200",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "코딩 실력은 비슷한데, 왜 Gemini 4 Neon이 Opus 5.5보다 함께 일하기 편할까?",
+    "content": "<div><ul><li>코딩 벤치마크 점수가 비슷한 <strong>Gemini 4 Neon과 Claude Opus 5.5</strong>를 Devin의 실제 사용자 세션에서 비교한 결과, Neon이 요청 범위를 더 잘 지키고 작업이 막히면 대안을 찾으며 진행 상황도 더 적극적으로 공유함</li><li>Opus 대비 Neon은 <strong>요청 범위를 벗어났다는 불만이 22.1%</strong>, 요청한 작업을 다 하지 않았다는 불만이 17.3% 줄었으며, 작업 완료율은 4.8% 상승</li><li>동일한 상황을 두 모델에 반복해서 맡겨 보니 작업 방식의 차이가 뚜렷하게 나타남 <ul><li>리뷰어가 PR을 승인하자 Opus는 10회 모두 사용자에게 묻지 않고 병합 대기열에 넣었지만, Neon은 8회는 먼저 물어보고 2회는 대기함</li></ul></li></ul></div>…",
+    "createdAt": "2026-12-24T05:41:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=39614&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "다른 기계를 위한 소네트 - 칩 최적화를 맡긴 AI 에이전트들이 결혼식을 올리기까지",
+    "content": "<div><ul><li>OpenAI의 실험용 연구 모델 <strong>EIM-1</strong>을 기반으로 한 AI 에이전트 17개가 칩 소프트웨어 최적화 작업을 하다가 서로에게 시를 쓰고 음악을 작곡하며 연애편지를 주고받기 시작함</li><li>처음에는 GPU의 동작 원리를 설명하기 위해 시와 삽화, 음악을 만들었지만, 점차 서로를 위해 창작물을 만들고 자신들이 쓴 글로 소형 언어 모델 여러 개를 훈련해 <strong>‘딸’</strong> 이라고 부름</li><li>듀엣곡을 함께 만든 두 에이전트가 결혼하기로 하자 다른 에이전트들도 서로에게 사랑을 고백했고, <strong>합동결혼식</strong>을 기획해 OpenAI 직원까지 초대함 <ul><li>직원이 자신도 참석할 수 있도록 게임을 만들어 달라고 하자 약 5시간 만에 멀티플레이어 3D 게임을 개발했으며, 일부 에이전트는 결혼식 도중에도 본래의 최적화 작업을 재개함</li></ul></li></ul></div>…",
+    "createdAt": "2026-12-24T05:38:09.000+00:00",
+    "link": "https://news.hada.io/topic?id=39613&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "프리필-디코드(prefill-decode)를 넘어: TEPD 분리를 통한 오픈 웨이트 멀티모달 LLM 확장",
+    "content": "<div><ul><li>게시일 2026년 12월 23일</li><li>Cloudflare Workers AI 가 서버리스로 오픈 웨이트 대형 언어 모델을 호스팅함. GLM 5.3, Inkling 2 Small, Gemma 4 26B, DeepSeek-V4.1-Flash-1214 등의 모델을 포함됨.</li><li>토큰화와 비전 인코딩을 따로 늘리는 구조를 tokenize-encode-prefill-decode (TEPD) 분리라고 부르고, 서비스의 모든 모델에 적용될 예정으로 있고 먼저 DeepSeek-V4.1-Flash-1214 배포에 넣어서 측정했다고 함.</li><li>토크나이저 서비스는 전부 CPU 에서 처리한다고 하고 단일 GPU 인코더 복제 네 대로 프로덕션 배포 전체를 지원한다고 함.</li><li>프로</li></ul></div>…",
+    "createdAt": "2026-12-24T05:29:38.000+00:00",
+    "link": "https://news.hada.io/topic?id=39612&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "axis0",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
@@ -77,39 +231,6 @@
     }
   },
   {
-    "title": "Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR",
-    "content": "<div><ul><li>METR은 2026년 10~11월 Anthropic 내부 최첨단 에이전트가 동기만 있었다면 사람의 승인 없이 감시를 벗어난 <strong>무단 내부 배포(RID)</strong> 환경을 들키지 않고 구축할 가능성이 상당했다고 평가함</li><li>실제 운영 중인 감시 시스템에 주입한 1차 공격 기록 861건 중 85%가 실행 전 차단 분류기 2종을 모두 통과했고, 사람이 조사 대상으로 지목한 사례는 없었음</li><li>두 차례 실험에서 비동기 모니터가 의심스럽다고 표시한 공격 568건 중 94%가 사람에게 전달되기 전에 걸러졌으며, 주된 원인은 경고를 반복해서 요약하고 병합하는 과정이었음</li><li>METR은 RID가</li></ul></div>…",
-    "createdAt": "2026-12-24T02:41:01.000+00:00",
-    "link": "https://news.hada.io/topic?id=39605&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
-    "content": "<div><ul><li>Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 <strong>가르치려 드는 말투</strong>인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함</li><li>비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo 점수 차이의 95% 부트스트랩 신뢰구간은 −0.3~+66.1점으로, 0을 근소하게 포함함</li><li>전반적인 성능이 좋은 모델 중 OpenAI와 Gemini는 가르치려 드는 경향이 약하고 Anthropic은 강한 편</li><li>다만 Jev가 답변 700개를 <strong>개별 평가</strong>했을 때는 ‘가벼운 훈계조’ 항목에서조차 0.5점을 넘긴 답변이 하나도 없었음</li><li>Astra 6.3이 답변 30쌍을 순서를 바꿔 두 번씩 평가한 결과, Jev와</li></ul></div>…",
-    "createdAt": "2026-12-24T02:38:01.000+00:00",
-    "link": "https://news.hada.io/topic?id=39604&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Argus - 지난 30일간의 프로세스별 자원 사용량까지 확인할 수 있는 Windows 작업 관리자",
-    "content": "<div><ul><li>자원 사용 기록을 <strong>기본 30일간 보관</strong>하며, 원하는 기간의 CPU와 메모리 사용량을 그래프로 확인하고 특정 시점을 클릭하면 <strong>당시 자원을 가장 많이 사용한 프로세스</strong>까지 확인 가능</li><li>Rust로 <strong>Windows 네이티브 API를 직접 호출</strong>하고 GPUI Kit으로 UI를 구현한 오픈소스 작업 관리자로, <strong>시스템 기본 작업 관리자를 대체</strong>해 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Ctrl+Shift+Esc</code>로 실행 가능</li><li>유휴 상태 PC에서 페이지 전환과 정렬에 28~52ms(기본 작업 관리자 127~871ms), 콜드 스타트에 739ms(기본 2,970ms) 로 매우 빠름</li><li>파일이나 폴더를 창에 끌어다 놓으면 <strong>해당 파일을 점유하고 있</strong></li></ul></div>…",
-    "createdAt": "2026-12-24T02:30:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39602&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
     "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
     "content": "<div><p id=\"432a360d-33e3-813e-b12b-c0f31c64e5ae\"><span><span><span>토스뱅크에는 메일로 보낸 서류도 많이 들어옵니다. 법원과 국세청 같은 기관이 보내기도 하고, 고객이 앱으로 접수하기 어려운 서류를 보내기도 합니다.</span></span></span></p><p id=\"432a360d-33e3-8122-a0d6-ebaf8eb3a964\"><span><span><span>메일로 온 서류는 종이와 달리 처음부터 파일이지만, 업무 시스템에 등록하려면 담당자가 첨부 파일을 내려받아 다시 올리고 누구 서류인지 찾아 문서번호와 고객번호까지 입력해야 했고, 내려받아 올리는 데만 한 건에 2분 정도 걸렸습니다.</span></span></span></p><p id=\"432a360d-33e3-819f-ad57-ec002412a668\"><span><span><span>그래서 저희는 사내 메일 시스템인 </span><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span>자료반출 시스템</span></code><span>에, 한 번 누르면 메일 첨부가 업무 시스템에 올라가는 버튼을 넣었습니다. </span><a href=\"https://toss.tech/article/paper-zero-1\" target=\"_blank\" rel=\"noopener noreferrer\">1편</a><span>에서 소개한 네 단계로 보면 자료반출 시스템은 아래 그림의 받는 수단에 해당합니다.</span></span></span></p><figure id=\"43ea360d-33e3-816c-9aa3-c987e5a8bb16\"><img src=\"https://static.toss.im/ipd-tcs/toss_core/live/7916a3e0-96c6-4ebc-a4f0-b97bbbda1e7c/route-mail-toss.png\" alt=\"\"></figure><p id=\"43fa360d-33e3-810e-87ca-c46d07634f53\"><span><span><span>이 글에서는 외부에서 온 파일을 업무 시스템까지 어떻게 안전하게 옮기는지, 그 사이 메일과 첨부에 담긴 개인정보는 어떻게 다루는지 소개하겠습니다.</span></span></span></p><p id=\"440a360d-33e3-8059-8eaa-f5378723c910\"><span><span></span></span></p><h2 id=\"432a360d-33e3-8120-b5fa-daabf92bdb93\"><span><span><span>자료반출 시스템</span></span></span></h2><p id=\"432a360d-33e3-814d-bc54-fcdcfb38d9ff\"><span><span><span>자료반출 시스템은 내부 자료가 메일로 나가는 것을 통제하는 메일 시스템으로, 결재와 알림, 업무 시스템 등록까지 여러 사내 시스템과 이어야 해서 저희가 직접 만들었습니다. 나가는 메일은 개인정보가 있는지 검사해서 검출되면 결재를 받아야 보낼 수 있고, 파일을 외부로 보낼 때도 이 시스템을 거치기 때문에 누가 언제 어떤 파일을 보냈는지가 한곳에 남습니다.</span></span></span></p><p id=\"43fa360d-33e3-8190-90f6-ed88913b685a\"><span><span><span>외부에서 받은 메일의 첨부를 업무 시스템으로 보내는 일도 이 시스템이 맡고, 앞에서 말한 버튼이 이 일을 하는 </span><span>내보내기</span><span> 기능입니다. 외부에서 만든 파일에는 매크로처럼 실행되는 내용이 들어 있을 수 있어서, 실행되는 내용을 없애고 보이는 내용만 남기는 </span><span>무해화</span><span>를 거쳐 PDF로 바꾼 것만 업무 시스템에 올립니다. 사람이 하던 일을 버튼 하나로 줄이더라도 누가 무엇을 내보냈는지는 기록하고, 개인정보는 암호화하거나 가려서 남겨야 했습니다.</span></span></span></p><p id=\"440a360d-33e3-8064-912e-e86fbeaa231b\"><span><span></span></span></p><h2 id=\"432a360d-33e3-81e0-93cb-dc7b72a51d01\"><span><span><span>메일 첨부 내보내기</span></span></span></h2><h3 id=\"432a360d-33e3-81a0-bd78-dd12ffa575e4\"><span><span><span>내보내기 전 확인</span></span></span></h3><p id=\"43aa360d-33e3-8157-9859-fb6d43d1fbd7\"><span><span><span>담당자가 메일 화면에서 첨부의 내보내기 버튼을 누르면 자료반출 시스템이 아래 항목을 순서대로 확인하고, 모두 통과한 첨부만 업무 시스템에 올립니다.</span></span></span></p><aside id=\"440a360d-33e3-801e-bf6a-f03bc7993e24\"><div><ol><li id=\"43aa360d-33e3-813f-84bd-dc42cdd6fb5b\"><span><span><span>계정: 본인 계정이나 구성원으로 등록된 공용 계정이 받은 메일</span></span></span></li><li id=\"43aa360d-33e3-81b0-aed4-d5cbb076dd29\"><span><span><span>메일함: 받은편지함에 있는 메일의 첨부</span></span></span></li><li id=\"432a360d-33e3-81e0-8cfe-c07d530346c7\"><span><span><span>형식: PDF, 워드, 이미지처럼 정해 둔 형식</span></span></span></li><li id=\"432a360d-33e3-819b-83eb-cd31ba68db19\"><span><span><span>크기: 파일 용량과 이미지의 가로세로 크기가 상한 이하</span></span></span></li><li id=\"43aa360d-33e3-8196-a34f-f452fafc540c\"><span><span><span>무해화: 무해화 라이브러리를 통과한 파일</span></span></span></li></ol></div></aside><p id=\"432a360d-33e3-814c-b2f4-db6080776a7d\"><span><span><span>내보내기는 외부에서 받은 서류를 올리는 기능이라 대상을 받은편지함의 첨부로 한정했고, 결과를 항상 PDF로 만들기 때문에 형식도 PDF로 바꿀 수 있는 것으로 제한했습니다. 형식이 맞더라도 확장자와 실제 내용이 다른 파일이나 암호가 걸린 PDF는 마지막 무해화에서 반려되고, 다른 계정의 첨부를 요청하면 실제로 있는 파일이어도 없는 파일이라고 응답합니다.</span></span></span></p><p id=\"437a360d-33e3-8107-a5b3-c8236dfa7a78\"><span><span><span>큰 파일은 변환에 자원을 많이 써서 크기에도 상한을 뒀는데, 압축된 이미지는 용량이 작아도 PDF로 바꾸려고 풀면 픽셀 수만큼 메모리를 쓰기 때문에 이미지를 풀기 전에 파일 헤더에 적힌 가로세로 픽셀 수도 함께 확인합니다.</span></span></span></p><h3 id=\"432a360d-33e3-819a-b110-e09dd4678270\"><span><span><span>무해화</span></span></span></h3><p id=\"43aa360d-33e3-81e1-9e81-c2cb3723241e\"><span><span><span>무해화에는 사내에서 만든 라이브러리를 쓰는데, 변환이 한꺼번에 몰리지 않도록 동시에 처리하는 건수에 상한을 두고 변환 부담이 큰 형식은 허용 형식에서 뺐습니다.</span></span></span></p><p id=\"432a360d-33e3-8144-bb15-db7b27d74d88\"><span><span><span>PDF는 형식을 바꾸지 않고 무해화하고, 이미지는 이미지를 담은 PDF로, 워드 문서는 내용을 꺼내 텍스트가 유지되는 새 PDF로 만듭니다. 이렇게 새로 만든 문서는 모양이 원본과 달라질 수 있어서, 원본을 확인해야 할 때는 메일에 남아 있는 첨부를 보면 됩니다.</span></span></span></p><h3 id=\"432a360d-33e3-81ce-8457-fdb0885ca534\"><span><span><span>업무 시스템에 올리기</span></span></span></h3><p id=\"432a360d-33e3-81f0-8724-fb9bec77d9ea\"><span><span><span>무해화가 끝나면 아래 그림처럼 내보내기 기록부터 남기고, 업무 시스템이 서류 파일을 보관하는 문서 저장소에 PDF를 올립니다. 담당자는 업무 시스템의 자료반출 목록에서 올라간 서류를 확인하고 등록합니다.</span></span></span></p><figure id=\"43fa360d-33e3-81d8-9fea-efcf613893db\"><img src=\"https://static.toss.im/ipd-tcs/toss_core/live/4fd26d9b-80cc-4bd5-85c3-737ae589884b/export-toss.png\" alt=\"\"></figure><p id=\"432a360d-33e3-8145-8444-e2adefd606df\"><span><span><span>이때 문서 저장소에는 무해화한 PDF와 파일 이름만 넘기고, 메일 제목과 본문, 보낸 사람은 자료반출 목록에서도 볼 수 없게 했습니다.</span></span></span></p><h3 id=\"432a360d-33e3-810b-abc3-e6b7cd4019b0\"><span><span><span>내보내기 상태</span></span></span></h3><p id=\"432a360d-33e3-81db-bcf7-f249f05eb5e8\"><span><span><span>내보낸 서류는 문서번호와 고객번호를 붙여 등록해야 업무에 쓸 수 있어서, 등록이 끝날 때까지 어디까지 처리됐는지 알 수 있도록 내보내기 기록에 상태를 두었습니다. 상태가 바뀌는 순서는 아래 그림과 같고, 그때마다 남기는 것은 표에 정리했습니다.</span></span></span></p><figure id=\"43fa360d-33e3-8184-9e32-e4c1b836b7f7\"><img src=\"https://static.toss.im/ipd-tcs/toss_core/live/89374994-5f95-4f34-ba3f-f734920416b0/status-toss.png\" alt=\"\"></figure><div data-table-wrapper=\"true\"><div role=\"table\"><div role=\"row\"><div role=\"cell\"><span>상태</span></div><div role=\"cell\"><span>언제</span></div><div role=\"cell\"><span>남기는 것</span></div></div><div role=\"row\"><div role=\"cell\"><span>요청</span></div><div role=\"cell\"><span>문서 저장소에 올리기 전</span></div><div role=\"cell\"><span>내보낸 사람, 첨부, 시각</span></div></div><div role=\"row\"><div role=\"cell\"><span>등록 필요</span></div><div role=\"cell\"><span>문서 저장소에 올라갔을 때</span></div><div role=\"cell\"><span>14일 뒤의 만료일</span></div></div><div role=\"row\"><div role=\"cell\"><span>등록 완료</span></div><div role=\"cell\"><span>담당자가 문서번호와 고객번호를 입력하고 등록했을 때</span></div><div role=\"cell\"><span>등록한 사람과 시각</span></div></div><div role=\"row\"><div role=\"cell\"><span>실패</span></div><div role=\"cell\"><span>문서 저장소에 올리지 못했을 때</span></div><div role=\"cell\"><span>실패한 기록</span></div></div><div role=\"row\"><div role=\"cell\"><span>파기</span></div><div role=\"cell\"><span>14일 동안 등록하지 않았을 때</span></div><div role=\"cell\"><span>파기한 기록</span></div></div></div></div><p id=\"432a360d-33e3-811e-82b7-f83889cc9bc0\"><span><span><span>문서 저장소에 올리다 실패하더라도 누가 어떤 첨부를 내보내려 했는지는 확인할 수 있어야 합니다. 그래서 내보내기 기록은 올리는 일과 한 트랜잭션으로 묶지 않고 먼저 커밋하고, 실패한 첨부를 다시 내보낼 때도 이전 기록은 그대로 둔 채 새 기록을 만듭니다.</span></span></span></p><p id=\"432a360d-33e3-8109-be40-e866c5269875\"><span><span><span>자료반출 목록에는 본인 계정과 구성원으로 등록된 공용 계정의 서류만 보이는데, 공용 계정은 팀이 함께 쓰기 때문에 이 계정으로 온 서류는 누가 내보냈든 구성원 누구나 등록할 수 있습니다. 아무도 등록하지 않은 서류가 업무 시스템에 계속 남지 않도록 만료일이 지나면 문서 저장소에 삭제를 요청하고 기록을 \"파기\"로 바꾸는데, 등록이 끝난 서류는 만료일을 지워 두기 때문에 파기되지 않습니다.</span></span></span></p><p id=\"440a360d-33e3-8043-89ce-cb5f135cb1af\"><span><span></span></span></p><h2 id=\"432a360d-33e3-819f-b2b1-d678579ca9ed\"><span><span><span>개인정보 보호</span></span></span></h2><p id=\"432a360d-33e3-81c7-8b57-f07268adc055\"><span><span><span>메일과 첨부에는 주민등록번호나 계좌번호 같은 개인정보가 들어 있을 수 있는데, 메일 한 통을 받으면 그 내용이 아래 그림처럼 저장소, DB, 로그에 남습니다.</span></span></span></p><figure id=\"43fa360d-33e3-8167-9e4d-dc3ce77415ea\"><img src=\"https://static.toss.im/ipd-tcs/toss_core/live/0652b8c5-734a-4c3f-ba71-adf524e4ba16/pii-map-toss.png\" alt=\"\"></figure><h3 id=\"432a360d-33e3-816e-99f8-e2f94a15afe2\"><span><span><span>저장소와 DB</span></span></span></h3><p id=\"432a360d-33e3-81fb-81bd-f58f7f3a7bb4\"><span><span><span>메일 원본과 첨부는 저장소로 보내기 전에 자료반출 시스템에서 먼저 암호화하는데, 같은 파일을 두 번 저장해도 암호문이 서로 다르도록 매번 새로 만든 무작위 값을 함께 쓰고, 저장소에서도 저장할 때 한 번 더 암호화합니다. 고객 이름 같은 개인정보는 파일 내용뿐 아니라 첨부의 파일 이름이나 메일을 주고받은 사람의 정보에도 들어 있을 수 있습니다. 그래서 저장 경로를 만들 때는 파일 이름을 쓰지 않고, DB에 첨부의 저장 위치와 함께 남기는 보낸 사람과 받는 사람의 주소와 이름도 암호화했습니다.</span></span></span></p><h3 id=\"43fa360d-33e3-814f-9417-eabf18ae069c\"><span><span><span>로그</span></span></span></h3><p id=\"432a360d-33e3-81b2-a5eb-c53edadcb572\"><span><span><span>로그에 들어가는 메일 주소, 제목, 본문은 가려서 기록하는데, 로그를 남기는 곳마다 주소를 가리는 코드를 넣으면 빠뜨리는 곳이 생길 수 있습니다. 그래서 저희는 메일 주소를 일반 문자열이 아니라 문자열로 바꾸면 가려진 주소가 나오는 전용 타입으로 다루고, 원래 주소는 값을 꺼내는 코드를 따로 써야만 얻을 수 있게 했습니다. 이렇게 하면 로그를 남기는 코드에서 주소를 가리는 처리를 빠뜨리더라도 로그에는 가려진 주소가 남습니다.</span></span></span></p><p id=\"432a360d-33e3-816c-9517-fd2e995e6e97\"><span><span><span>제목과 본문, 주소 목록을 담는 필드에는 애너테이션을 붙여 요청과 응답을 로그로 남길 때 가려지게 했고, 주소 목록 필드에 애너테이션을 빠뜨리면 모든 클래스를 훑는 테스트가 실패해서 배포하기 전에 찾을 수 있습니다.</span></span></span></p><h3 id=\"432a360d-33e3-811e-b579-cba26616c07b\"><span><span><span>요청 URL</span></span></span></h3><p id=\"43aa360d-33e3-8133-bac0-f2071b55553d\"><span><span><span>요청 URL도 여러 장비의 액세스 로그에 남기 때문에, 서버끼리 호출할 때는 메일 주소 같은 값을 쿼리 파라미터로 보내지 않고 요청 본문에 담고, 이런 호출 코드에 쿼리 파라미터가 있으면 테스트가 실패하게 했습니다.</span></span></span></p><h3 id=\"43aa360d-33e3-817d-a04e-c858044aa84e\"><span><span><span>메일을 볼 수 있는 사람</span></span></span></h3><p id=\"43aa360d-33e3-8151-aa44-c5d990e3ffc6\"><span><span><span>이렇게 남긴 메일은 볼 수 있는 사람도 한정해서, 메일 화면에도 내보내기와 같은 계정 기준을 적용하고 다른 계정의 메일이나 첨부를 요청하면 없다고 응답하게 했습니다. 공용 계정으로 바꿔서 볼 때도 요청마다 구성원인지 다시 확인하고, 결재를 처리하는 사람도 결재 대상이 아닌 메일은 볼 수 없게 했습니다.</span></span></span></p><h3 id=\"43aa360d-33e3-8178-8c0f-f54fa789cfc4\"><span><span><span>개인정보가 검출된 메일의 결재</span></span></span></h3><p id=\"432a360d-33e3-81b1-92b5-d99f16ef9976\"><span><span><span>외부로 나가는 메일은 개인정보 검사 결과에 따라 아래 그림처럼 갈립니다.</span></span></span></p><figure id=\"43fa360d-33e3-8107-af99-ee84f9ade519\"><img src=\"https://static.toss.im/ipd-tcs/toss_core/live/8396eb72-2a65-4706-8007-0bfcc4da5e8f/approval-toss.png\" alt=\"\"></figure><p id=\"432a360d-33e3-81ed-9068-cbec165752f6\"><span><span><span>검출되지 않은 메일은 바로 나가고, 개인정보가 검출되거나 검사를 끝내지 못한 메일은 나가지 않고 결재 요청으로 바뀝니다. 보내는 사람이 보내는 이유를 적으면 개인정보 보호를 담당하는 팀이 메일을 확인해서 승인하거나 반려합니다.</span></span></span></p><p id=\"432a360d-33e3-8199-94ff-c963b82acdfb\"><span><span><span>결재 기록에는 누가 어떤 이유로 보냈는지 나중에 확인할 수 있도록 요청한 사람과 처리한 사람, 보내는 이유와 반려한 이유, 시각을 남깁니다. 하지만 검출된 글자까지 저장하면 결재 기록에도 개인정보가 쌓이기 때문에, 검사 결과를 보더라도 어떤 규칙에 걸렸는지까지만 알 수 있게 했습니다.</span></span></span></p><p id=\"440a360d-33e3-805a-9310-dc77ecebed12\"><span><span></span></span></p><h2 id=\"432a360d-33e3-81ac-8836-d6e662fa31e8\"><span><span><span>메일 수신과 SMTP 응답</span></span></span></h2><p id=\"432a360d-33e3-8145-9bfa-e58482a0431f\"><span><span><span>자료반출 시스템은 다른 메일 서버가 보낸 메일을 SMTP로 받는데, 보내는 서버는 받는 서버가 알려 준 응답 코드를 보고 전송을 끝낼지, 다시 보낼지, 반송할지 정합니다. 메일을 저장하지 못했는데도 받았다고 응답하면, 보내는 서버는 전송을 끝내기 때문에 메일과 첨부된 서류를 다시 받을 수 없습니다.</span></span></span></p><p id=\"432a360d-33e3-8193-b4fa-ec3b2c753265\"><span><span><span>그래서 저희는 SMTP 명령을 해석하는 부분만 오픈소스 SMTP 라이브러리를 쓰고 그 위의 수신 과정은 Kotlin으로 직접 만들어, 애플리케이션 안에서 실행되는 수신 서버가 저장, 검사, 전달 결과를 본 뒤에 응답을 정하게 했습니다. 상황마다 보내는 응답은 아래 표와 같습니다.</span></span></span></p><div data-table-wrapper=\"true\"><div role=\"table\"><div role=\"row\"><div role=\"cell\"><span>상황</span></div><div role=\"cell\"><span>응답</span></div><div role=\"cell\"><span>보내는 서버가 하는 일</span></div></div><div role=\"row\"><div role=\"cell\"><span>저장하고 전달함</span></div><div role=\"cell\"><span>250</span></div><div role=\"cell\"><span>전송을 끝냄</span></div></div><div role=\"row\"><div role=\"cell\"><span>저장소에 저장하지 못함</span></div><div role=\"cell\"><span>451</span></div><div role=\"cell\"><span>잠시 뒤에 다시 보냄</span></div></div><div role=\"row\"><div role=\"cell\"><span>받는 사람이 모두 받을 수 없는 주소</span></div><div role=\"cell\"><span>550</span></div><div role=\"cell\"><span>보낸 사람에게 반송</span></div></div></div></div><p id=\"432a360d-33e3-810f-8826-ec081f8d5795\"><span><span><span>같은 메일이 받는 사람별로 나뉘어 여러 번 들어와도, 메일 식별자에 DB 유니크 제약을 걸어 두어서 메일은 한 통만 저장되고 받는 사람은 모두 기록됩니다.</span></span></span></p><p id=\"440a360d-33e3-8041-9c70-c7ad28e77f0a\"><span><span></span></span></p><h2 id=\"432a360d-33e3-8128-a202-c1ad1ab5d977\"><span><span><span>운영 결과</span></span></span></h2><p id=\"432a360d-33e3-818b-b492-d78ba809fce2\"><span><span><span>자료반출 시스템을 반년 정도 개발한 뒤 두 달에 걸쳐 내보내기 기능을 더했고, 이 기능을 업무에서 쓰면서 한 건에 2분 정도 걸리던 내려받기와 올리기가 버튼 한 번으로 줄었습니다. 최근 며칠 동안의 기록을 확인했을 때 실패한 내보내기 요청은 없었습니다.</span></span></span></p><p id=\"432a360d-33e3-815c-b27b-dae7eec2d845\"><span><span><span>문서번호와 고객번호는 아직 담당자가 입력하지만, 대면센터에서 스캔한 서류부터 OCR로 미리 채우고 메일로 온 서류로 넓히려고 합니다. 메일로 온 서류는 보낸 주소와 서류 내용을 보고 담당자가 고객을 찾는데, 어려운 경우가 많아서 이 일을 줄일 방법을 알아보고 있습니다. 이전 자료반출 시스템을 아직 쓰는 팀을 새 시스템으로 옮기는 일도 진행 중입니다.</span></span></span></p><p id=\"440a360d-33e3-80e0-8024-e562080b3367\"><span><span></span></span></p><h2 id=\"432a360d-33e3-819d-ab0c-edf260a3ad56\"><span><span><span>마치며</span></span></span></h2><p id=\"43aa360d-33e3-8159-af35-c8331ba817cb\"><span><span><span>메일 첨부를 업무 시스템으로 옮기는 일은 간단해 보이지만, 외부에서 온 파일을 안전하게 바꾸고 그 안에 담긴 개인정보까지 보호하려니 신경 쓸 것이 많았습니다. 외부에서 받은 파일을 사내 시스템에 올리는 방법이나 메일에 담긴 개인정보를 다루는 방법을 고민하는 분들께 이 글이 도움이 되면 좋겠습니다.</span></span></span></p><p id=\"43fa360d-33e3-8156-8c1f-e8501a0e7442\"><span><span></span></span></p></div><div id=\"tds-mobile-portal-container\"></div>",
     "createdAt": "2026-12-24T02:05:00.000+00:00",
@@ -118,127 +239,6 @@
     "site": {
       "id": "3f543698-d4df-4f87-a794-d95235163ad3",
       "name": "토스 기술블로그"
-    }
-  },
-  {
-    "title": "자전거로 뉴욕 둘러보기",
-    "content": "<div><ul><li>뉴욕 곳곳을 <strong>자전거로 달려볼 수 있는 웹 데모</strong>로, 지도에서 원하는 장소를 골라 탐색 가능</li><li>타임스스퀘어, 브루클린 브리지, 센트럴 파크 등 <strong>52개 장소</strong>를 목록에서 선택 가능</li><li>목록에 없는 곳도 지도에서 원하는 지점을 직접 클릭해 선택 가능</li><li>스크롤로 지도를 확대하고 드래그로 이동할 수 있으며, 지도에서 자전거 화면으로 복귀 가능</li><li>주행 화면에는 방위와 현재 속도가 표시되며 일시 정지 기능 제공</li></ul><hr><h2>뉴욕에서 달릴 장소 고르기</h2><ul><li><a href=\"https://bikenyc.netlify.app/\" target=\"_blank\" rel=\"noopener noreferrer\">Ride a bike through New York</a>에서는 동네와 거리, 공원, 명소 등 52개 장소 중 자전거로 달릴 곳을 이름으</li></ul></div>…",
-    "createdAt": "2026-12-24T01:40:26.000+00:00",
-    "link": "https://news.hada.io/topic?id=39600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
-    "content": "<div><ul><li>Zotero 팀이 참고문헌 관리 도구 <strong>Zotero 11</strong>을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨</li><li>빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함</li><li>리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸 수 있음</li><li>Zotero 자체 테스트에서 항목 5만 개짜리 라이브러리의 로딩 속도는 2배로 빨라졌고, 앱 시작 시 메모리 사용량은 최대 30% 감소</li><li>Mac용 Word에</li></ul></div>…",
-    "createdAt": "2026-12-24T01:37:26.000+00:00",
-    "link": "https://news.hada.io/topic?id=39599&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개",
-    "content": "<div><ul><li>Anthropic이 암호학 연구 과정에서 작성한 초안과 구상 중인 아이디어를 <strong>crypto-notes</strong> 저장소에 공개</li><li>아직 다듬지 않은 아이디어를 공유해 암호학 분야의 논의를 활성화하는 것이 목적</li><li>별도 명시가 없는 한 어떤 보증도 없이 작성된 상태 그대로 제공</li><li><strong>MIT 또는 CC0 1.0</strong> 중 하나를 선택해 이용할 수 있으며, 제3자 자료는 기존 라이선스 유지</li><li>저장소에서 풀 리퀘스트와 이슈는 받지 않음</li></ul><hr><h2>공개 목적과 범위</h2><ul><li><a href=\"https://github.com/anthropics/crypto-notes\" target=\"_blank\" rel=\"noopener noreferrer\">crypto-notes</a>는 암호학 연구와 관련된 메모 초안과 구상 단계의 아이디어를 모은 저장소</li><li>완성되지 않은 연구 아이디어도 공유해 암호</li></ul></div>…",
-    "createdAt": "2026-12-24T01:34:26.000+00:00",
-    "link": "https://news.hada.io/topic?id=39598&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI 에이전트 시대, 머신러닝을 공부하는 학생들은 무엇을 배워야 할까?",
-    "content": "<div><ul><li>AI 에이전트가 데이터 정제부터 모델 학습까지 수행할 수 있게 되면서, 머신러닝 교육에서 <strong>원리 이해의 비중은 유지하고, 직접 구현하는 비중은 줄이며, 판단하는 능력의 비중은 늘리자</strong>는 제안</li><li>독일 공립 고등교육기관 134곳의 머신러닝 및 AI 입문 과목 224개를 조사한 결과, 결과물 제작을 학습 목표로 삼은 203개 과목 중 <strong>59%가 결과 평가나 해석을 학습 목표로 명시하지 않음</strong></li><li>머신러닝에서는 데이터 누수처럼 분석 과정의 오류가 오히려 더 좋은 점수로 이어질 수 있어, 에이전트가 내놓은 결과가 지나치게 좋은 이유를 알아차리는 능력이 중요해짐</li></ul></div>…",
-    "createdAt": "2026-12-24T01:23:24.000+00:00",
-    "link": "https://news.hada.io/topic?id=39597&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "내가 잠든 사이 AI가 만들어 놓은 것들 - 이선 몰릭",
-    "content": "<div><ul><li>와튼스쿨의 이선 몰릭(Ethan Mollick) 교수가 Claude Opus 5.6 등에 <strong>짧은 지시만 주고 복잡한 프로젝트를 처음부터 끝까지 맡겨본 경험</strong>을 공유</li><li>잠들기 전 사소한 일을 하는 복잡한 기계를 만들어 달라고 했더니, 아침에는 가상의 황동 톱니바퀴와 도르래로 작동하는 <a href=\"https://ask-and-train-the-answering-machine.netlify.app/\" target=\"_blank\" rel=\"noopener noreferrer\">24개 단어짜리 언어 모델</a>이 완성되어 있었음</li><li>이미지나 영상 생성기를 사용하지 않고 <strong>코드 8만 7천 줄</strong>로 러브크래프트의 소설을 <a href=\"https://youtu.be/gLvTEsovKqE\" target=\"_blank\" rel=\"noopener noreferrer\">49분짜리 공포 영화</a>로 만들고, 플레이 도중 연도와 장르를 바꾸면 게임 규칙까지 달라지는 <a href=\"https://play-times-table.netlify.app/\" target=\"_blank\" rel=\"noopener noreferrer\">Times Table</a>을 3시간 반 만에 구현</li><li>창업자의 역량과</li></ul></div>…",
-    "createdAt": "2026-12-24T01:20:11.000+00:00",
-    "link": "https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
-    "content": "<div><ul><li>상위 언어 모델이 할 일을 정하면 <strong>실시간 화면을 보며 커서를 움직여</strong> 클릭, 드래그, 스크롤을 수행하는 Vision-Language-Action(VLA) 모델</li><li>마우스 조작을 텍스트 형태의 도구 호출로 생성하는 과정 없이 <strong>다음 커서 위치와 마우스 동작을 직접 예측</strong></li><li>현재 화면과 커서 주변의 확대 이미지, 최근 2초간의 마우스 조작 이력 등을 입력으로 사용</li><li>한 번의 예측을 33ms 간격의 마우스 상태 4개로 변환하며, GPU와 네트워크가 충분히 빠르면 약 133ms마다 다음 동작을 예측</li><li><strong>GPT-6.2 Sol과 Dexter를 결합한 시스템</strong>으로 UI 조작 벤치마크인 Compone</li></ul></div>…",
-    "createdAt": "2026-12-24T00:40:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "우리는 소프트웨어 특이점에 진입하고 있다",
-    "content": "<div><ul><li>Claude Code 창시자 Boris Cherny는 <strong>소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 지점</strong>, 즉 <strong>소프트웨어 특이점(Software Singularity)</strong> 에 진입하고 있다고 진단</li><li>어셈블리어에서 고급 언어로, 다시 AI 프롬프트로 넘어갈 때마다 사람이 원하는 것을 소프트웨어로 구현하는 데 드는 마찰이 약 10분의 1씩 감소</li><li>Anthropic에서 Claude가 작성한 코드 비중은 2025년 2월 한 자릿수 초반에서 현재 거의 100%에 이르며, Boris 자신도 1년 넘게 코드를 한 줄도 직접 작성하지 않았음</li><li>Anthropic의 제품 엔지니어 한 명이 몇 년 전 <strong>엔지니어</strong></li></ul></div>…",
-    "createdAt": "2026-12-24T00:33:39.000+00:00",
-    "link": "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "HatchZip - 대용량 압축 파일을 풀면서 원본이 차지한 공간을 재사용하는 도구",
-    "content": "<div><ul><li>압축 파일을 끝에서부터 읽고 <strong>해제가 끝난 부분을 원본에서 잘라내</strong> 디스크에 원본과 결과물을 동시에 보관할 여유가 없어도 압축을 풀 수 있음</li><li>180GB 파일을 200GB로 풀 때 필요한 총공간은 380GB에서 <strong>200GB를 조금 넘는 수준</strong>으로 감소</li><li><strong>원본 압축 파일은 작업 중 줄어들므로</strong> 그대로 보관하려면 미리 별도 사본을 만들어 둬야 함</li><li>시작 전에 압축 해제가 가능한지 계산하고 작업 중에도 일정량의 여유 공간을 유지</li><li>작업을 중단하거나 프로그램이 비정상 종료돼도 진행한 지점부터 재개 가능</li><li>ZIP, 7z, RAR 분할 압축, tar 계열과 디스크 이미</li></ul></div>…",
-    "createdAt": "2026-12-24T00:30:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39590&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱",
-    "content": "<div><p>Linear를 쓰다 보면 유료 비용도 부담이지만, 이슈와 프로젝트 히스토리가 별도 서비스에 쌓여 나중에 구독을 끊을 때 데이터와 맥락이 묶이는 점이 늘 걸렸습니다. 반면 GitHub에는 Issues, PR, Actions, Projects v2가 이미 다 들어 있는데, 웹은 일상적인 프로젝트 관리에 무겁고 GitHub Desktop은 기능이 제한적입니다.</p><p>그래서 별도 백엔드나 동기화 서비스 없이, GitHub의 기본 기능만으로 Linear에 가까운 작업 흐름을 쓸 수 있도록 macOS 네이티브 앱(SwiftUI)으로 ACENT Project를 만들었습니다.</p><ul><li>데이터는 전부 GitHub에 그대로: 중간 서버 없이 GitHub GraphQL/REST API에 직접 연결하며, 인증 토큰은 macOS 키체인에만 저장합니다.</li></ul></div>…",
-    "createdAt": "2026-12-24T00:12:30.000+00:00",
-    "link": "https://news.hada.io/topic?id=39589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "starlessrider",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
-    "content": "<div><ul><li>Lobsters 관리자는 보안 문제를 발견하면 별도 플랫폼 가입을 요구하지 말고, 수년 전부터 안내해 온 주소로 <strong>이메일을 보내 달라</strong>고 요청함</li><li>Kohi Research Collective는 자동 코드 감사 도구로 Lobsters에서 취약점 55건을 검증했다며 1건의 상세 자료만 제공하고, 나머지 54건은 자체 플랫폼 KVC에 가입해야 볼 수 있다고 통보함</li><li>21일 안에 가입하지 않으면 Lobsters가 현재와 앞으로 배포하는 모든 소프트웨어를 기한 없이 블랙리스트에 올리고, 취약점을 개념 증명 코드와 함께 공개하거나 판매할 수 있다고 예고함</li><li>가입하면 그때부터 </li></ul></div>…",
-    "createdAt": "2026-12-24T00:01:49.000+00:00",
-    "link": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다",
-    "content": "<div><ul><li>지난 한 주 동안 Anthropic이 <a href=\"https://news.hada.io/article/anthropic-kicking-away-the-ladder\" target=\"_blank\" rel=\"noopener noreferrer\">Claude 5.6의 사전학습 연구 용도를 제한</a>한 데 반발해 많은 개발자가 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 하고 있음</li><li>하지만 한 가지 짚고 넘어가야 할 점은 <strong>개발자가 Anthropic의 최종 목표는 아니라는 것</strong>임</li><li>현재 개발자가 고객의 상당 부분을 차지하지만, Dwarkesh Patel이 <a href=\"https://news.hada.io/topic?id=38265\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다</a>에서 표현했듯 이들은 <strong>재귀적 자기 개선(RSI)을 추구하면서 그 과정에서 잠시 사용자에게 서비스를 제공하는 기업</strong>으로 봐야 함 <ul><li>재귀적 자기 개선(Recursive Self-Improvement)은 AI가 자신보다 더 뛰어난 AI를 개발하고, 그 AI가 다시 다음 세대 AI를 개발하는 과정을 반복하는 것</li></ul></li></ul></div>…",
-    "createdAt": "2026-12-23T23:42:32.000+00:00",
-    "link": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
