@@ -1,5 +1,170 @@
 [
   {
+    "title": "Ruby 4.1에서 달라진 점",
+    "content": "<div><ul><li><a href=\"https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruby 4.1</a>에서는 <strong>ZJIT가 프로덕션에 쓸 수 있는 수준</strong>에 도달해 실제 워크로드에서 YJIT와 성능을 비교해 선택할 수 있음</li><li>Ractor로 새로 생성한 Rails 앱을 렌더링할 수 있지만, 복잡한 앱을 프로덕션에서 실행하기에는 아직 이른 단계임</li><li>오류 표시용 젬을 필요할 때만 불러오도록 바꿔 Apple M1 Pro에서 측정한 <strong>Ruby 스크립트 시작 시간이 114ms에서 30ms로 단축</strong>됨</li><li>메서드를 정의할 때 <strong>마지막 매개변수 뒤에 쉼표</strong>를 쓸 수 있고 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">&amp;nil</code>로 블록을 명시적으로 거부할 수 있음</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Symbol#to_s</code>가 반환하는 문자열이 기본적으로 동결되도록 바뀜</li></ul><hr><h2>프로</h2></div>…",
+    "createdAt": "2026-12-25T11:32:55.000+00:00",
+    "link": "https://news.hada.io/topic?id=39682&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지",
+    "content": "<div><ul><li>Claude Code나 Codex 같은 <strong>에이전트 하네스와 추론 API 서버, AI 모델</strong>은 각각 독립적으로 선택할 수 있으며, 이를 오픈소스 도구와 오픈 웨이트 모델로 구성하는 방법을 소개</li><li>처음이라면 <a href=\"https://openrouter.ai\" target=\"_blank\" rel=\"noopener noreferrer\">OpenRouter</a>에서 다양한 대형 모델을 시험하고, <a href=\"https://lmstudio.ai\" target=\"_blank\" rel=\"noopener noreferrer\">LM Studio</a>로 개인 장비에서 모델을 직접 실행해 보는 것을 추천</li><li>복잡한 코딩 작업에는 Kimi K3, 일상적인 작업에는 DeepSeek V4.1 Flash와 GLM 5.3 Flash, Apple Silicon Mac에서는 Qwen4-35B-A3B 등을 추천</li><li><strong>같은 작업도 하네스의 토큰 효율과 입력 캐시 적중률에 따라 비용이 크게 달라지며</strong>, 로컬 모델</li></ul></div>…",
+    "createdAt": "2026-12-25T11:09:15.000+00:00",
+    "link": "https://news.hada.io/topic?id=39681&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "2026년의 데이터 시각화",
+    "content": "<div><ul><li>2026년을 가장 잘 보여준 그래프는 디자인이 거의 바뀌지 않은 <strong>기존 관측 범위를 벗어난 기온 그래프</strong>로, 매번 경고는 분명했지만 세상은 그에 걸맞게 행동하지 않았음</li><li>요나스 파르노가 데이터를 전달하는 아이디어와 표현 방식의 독창성, 시각적 아름다움을 기준으로 <strong>올해 가장 마음에 든 시각화 10편</strong>을 선정</li><li>MXMap은 디지털 독립성을 직접 측정할 데이터가 없다는 문제를 지방자치단체의 이메일 서비스 제공업체를 추적하는 방식으로 풀었음</li><li><a href=\"https://www.youtube.com/watch?v=UytYrhYLOKI\" target=\"_blank\" rel=\"noopener noreferrer\">항공기 소음으로 촬영 위치를 찾는 시연</a>은 시각화를 데이터 탐색과 물리 원리 설명에 동시에 활</li></ul></div>…",
+    "createdAt": "2026-12-25T11:04:01.000+00:00",
+    "link": "https://news.hada.io/topic?id=39679&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "이게 비둘기인가요? (×300) - 새 사진 수백 장으로 탐조 목록을 만드는 WingDex 개발기",
+    "content": "<div><ul><li>존 리안이 만든 <a href=\"https://wingdex.app\" target=\"_blank\" rel=\"noopener noreferrer\">WingDex</a>는 웹과 iOS에서 <strong>새 사진 수백 장을 기기에서 한꺼번에 분석</strong>해 촬영 시각과 장소별로 관찰한 새 목록을 만듦</li><li>사진을 먼저 찍고 나중에 관찰한 새 목록을 만드는 ‘역순 탐조’에 적합한 앱이 없어 주말 프로젝트로 개발을 시작</li><li>사진마다 비용이 드는 GPT API를 대체하려고 집에 있는 RTX 3080으로 BioCLIP-2를 두 단계에 걸쳐 증류해 조류 전용 모델을 만듦</li><li>직접 진행한 NABirds 평가에서 <strong>WingCLIP-0.3의 1순위 정답률은 86.8%</strong> 로 매개변수가 7.9배인 BioCLIP-2의 86.3%를 근소하게 앞섬</li><li>촬영지의 월별 관찰 빈도로</li></ul></div>…",
+    "createdAt": "2026-12-25T11:01:14.000+00:00",
+    "link": "https://news.hada.io/topic?id=39678&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Parquet 파일 해부",
+    "content": "<div><ul><li>작은 테이블을 Parquet 파일로 저장해 <strong>파일 내부 구조와 쿼리가 데이터를 읽는 과정</strong>을 살펴볼 수 있는 대화형 시각화 도구</li><li>매직 바이트부터 행 그룹, 열 청크, 딕셔너리 페이지와 데이터 페이지, 페이지 인덱스, 푸터까지 각 구조를 클릭해 확인 가능</li><li>파일 쓰기 설정을 바꾸면 내부 데이터 배치가 어떻게 달라지는지 확인 가능</li><li>테이블에서 셀을 선택해 <strong>값이 저장된 물리적 페이지와 쿼리가 실제로 스캔하는 범위</strong>를 비교할 수 있음</li><li>쿼리를 실행하면 리더가 <strong>메타데이터를 활용해 불필요한 데이터를 건너뛰는 과정</strong>을 볼 수 있음</li></ul><hr><h2>Parquet 파일</h2></div>…",
+    "createdAt": "2026-12-25T10:56:23.000+00:00",
+    "link": "https://news.hada.io/topic?id=39677&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "IBM 메인프레임은 어떻게 작동하며 왜 살아남았나 (2023)",
+    "content": "<div><ul><li>IBM 메인프레임은 <strong>대량 거래를 중단 없이 처리하는 능력</strong>과 수십 년간 쌓인 업무 시스템을 교체할 때 따르는 위험 때문에 반세기 넘게 살아남음</li><li>2023년 기준 세계 50대 은행 중 45곳이 메인프레임을 사용함</li><li>IBM의 Telum 프로세서는 한 코어에서 오류가 반복되면 운영체제의 개입 없이 <strong>실행 상태를 예비 코어로 옮겨</strong> 작업을 이어감</li><li>은행의 핵심 애플리케이션 수십 개를 클라우드로 옮기는 데는 <strong>수억 달러의 비용과 3년 이상의 시간</strong>이 들 수 있음</li><li>IBM은 기존 COBOL 프로그램과의 호환성을 유지하면서 칩에 AI 가속기를 넣고 메인프레임에서도</li></ul></div>…",
+    "createdAt": "2026-12-25T10:33:57.000+00:00",
+    "link": "https://news.hada.io/topic?id=39676&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: Desk Knob - 다이얼을 돌려 고르는 앱별 원형 단축키 메뉴 (ESP32-S3 펌웨어 + Windows)",
+    "content": "<div><p>개발 취지:</p><p>처음 접근은 엑셀의 좌/우 스크롤을 해야 하는 경우가 꽤 있는데, 마우스로 하기에는 좀 불편했습니다. 그래서 이리저리 찾아보다가, 노브베이스 입력도구를 찾아볼까? 해서 알리에서 찾았고, 마침 적당한 기기가 있길래 구매 후 펌웨어를 지우고 커스텀 펌웨어를 개발, 적용하였습니다.</p><p>진행:<br> 처음에는 PC 볼륨, 마우스 상하, 좌우 스크롤만 써야지 라고 생각했고, 해당 기능만 구현하였습니다. 그러다가 점점 기능이 덧붙여져서 PC agent 기반으로 마치 \"서피스 다이얼\" ui 를 적용하여 스크롤, 복잡한 단축키(파워포인트의</p></div>…",
+    "createdAt": "2026-12-25T10:01:15.000+00:00",
+    "link": "https://news.hada.io/topic?id=39674&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "az001a",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "SkyMall의 IP 주소는 도대체 어디로 갔을까?",
+    "content": "<div><ul><li>항공기 좌석 주머니에 쇼핑 카탈로그를 꽂아 두던 SkyMall의 <strong>IPv4 주소 2,048개가 모두 Starlink로 넘어감</strong></li><li>전 세계 5개 지역 인터넷 등록기관의 이전 기록을 모은 CLI 도구 <a href=\"https://github.com/trypsynth/ipstory\" target=\"_blank\" rel=\"noopener noreferrer\">ipstory</a>로 Enron의 IP 주소를 추적하다가 SkyMall의 흔적을 발견함</li><li>파산 기업의 잔여 자산을 사들이는 Oak Point Partners가 등록 기록상 SkyMall의 주소를 넘겨받은 지 <strong>48일 만에 SpaceX에 전부 이전</strong>함</li><li>항공사 이름으로 검색하니 대학이 나오기도 하고, 이전한 주소 개수가 같아도 실제 IP 대역은 서로 다른 경우가 있었음</li><li>Toys \"R\" Us와 Sears, Kmart가 보유했던</li></ul></div>…",
+    "createdAt": "2026-12-25T09:32:35.000+00:00",
+    "link": "https://news.hada.io/topic?id=39673&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "뉴욕타임스에 AI 기사를 쓰려고 나를 속인 옛 제자, 그는 핵심을 놓쳤다",
+    "content": "<div><ul><li>AI가 학위를 대신 따 줄 수 있어도 <strong>동료 학생들과 교류하며 얻는 배움</strong>까지 대신할 수는 없음</li><li>Riley Walz는 온라인 대학 Newlane University에서 과제 작성부터 구술시험 답변 준비까지 AI에 맡겨 학위를 딴 과정을 <a href=\"https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html\" target=\"_blank\" rel=\"noopener noreferrer\">뉴욕타임스 기고문</a>에 공개함</li><li>Walz에게 인류학을 가르친 Amiee Flynn-Curran은 AI로 부정행위가 쉬워진 건 맞지만 <strong>온라인 대학에서 유독 부정행위가 쉽다는 주장</strong>에는 동의하지 않음</li><li>부정행위를 막겠다며 대면 수업만 허용하면 홀로 아이를 키우거나 다른 사람을 돌보느라 정해진 시간에 수업을 듣기 어려운 학생들이 교육 기</li></ul></div>…",
+    "createdAt": "2026-12-25T08:38:44.000+00:00",
+    "link": "https://news.hada.io/topic?id=39672&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Rust 1.101.0 출시",
+    "content": "<div><ul><li>Rust 팀이 <a href=\"https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/\" target=\"_blank\" rel=\"noopener noreferrer\">Rust 1.101.0</a>에 Cargo의 <strong>기본 빌드 프로필을 지정하는 설정</strong>을 추가함</li><li><strong>함수별로 코드 크기나 실행 속도에 맞춰 최적화</strong>하거나 디버깅할 함수만 대부분의 최적화에서 제외할 수 있음</li><li>Cargo의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">trim-paths</code> 설정으로 빌드 결과물에 포함된 절대 경로를 정리해 개인정보 노출을 줄이고 빌드 재현성을 높일 수 있음</li><li>Cargo가 Git 의존성을 가져올 때 기본적으로 시스템에 설치된 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">git</code> CLI를 사용해 SSH 설정과 인증 방식을 더 폭넓게 반영함</li><li>새 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">SyncView</code> 래퍼는 <strong>독점 참조가 있을 때만 감싼 필드에 접근</strong>할 수 있도록 제한해 추가 동기화 </li></ul></div>…",
+    "createdAt": "2026-12-25T08:35:44.000+00:00",
+    "link": "https://news.hada.io/topic?id=39671&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: Rorotify: Rust + GPUI Spotify 데스크톱 클라이언트",
+    "content": "<div><p>Rust와 GPUI를 사용해 Spotify 데스크톱 클라이언트인 Rorotify를 개발했습니다.</p><p>또한 Go와 WebRTC를 기반으로 Spotify의 Jam을 대체하는 P2P 그룹 리스닝 기능을 구현했습니다. 공유 대기열과 재생 상태는 양자 내성 MLS 기반의 종단 간 암호화를 통해 동기화됩니다.</p><p>레포: https://github.com/gymynnym/rorotify<br> 개발기: https://blog.akuk.in/ko/posts/rorotify</p><p>P.S. 2026년 크리스마스 이펙트도 추가했습니다. GitHub README의 데모 영상에서 확인하실 수 있습니다. :)</p></div>",
+    "createdAt": "2026-12-25T08:26:26.000+00:00",
+    "link": "https://news.hada.io/topic?id=39670&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "gymynnym",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude Opus로 과학 데이터를 준비하는 이들에게 보내는 엄중한 경고",
+    "content": "<div><ul><li>Fang Wu에 따르면 Claude Opus가 Proteo-R2의 돌연변이 학습 데이터에서 <strong>아무런 안내 없이 단백질 전체 서열을 삭제</strong>함</li><li>연구팀은 개별 샘플을 직접 살펴보고서야 서열이 빠진 사실을 발견함</li><li>Fang Wu는 생물안전 우려 때문에 Opus가 서열을 삭제한 것으로 추정함</li><li>누락된 서열을 복원하자 <strong>상동 단백질 간 일반화 성능이 크게 향상</strong>됨</li><li>작업 거부와 달리 <strong>고지 없는 데이터 변경</strong>은 용납할 수 없다며 Opus가 생성한 코드와 데이터 변환 과정을 모두 점검하라고 권고함</li></ul><hr><h2>Proteo-R2 개발 중 발견한 단백질 서열 누락</h2><ul><li>단백질 추론용 파운데이션 모델인</li></ul></div>…",
+    "createdAt": "2026-12-25T07:31:28.000+00:00",
+    "link": "https://news.hada.io/topic?id=39668&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "TPM으로 SSH 키를 내 노트북에 묶어 두기",
+    "content": "<div><ul><li><a href=\"https://github.com/Foxboron/ssh-tpm-agent\" target=\"_blank\" rel=\"noopener noreferrer\">ssh-tpm-agent</a>로 노트북의 신뢰 플랫폼 모듈(TPM)에서 SSH 키를 만들면 <strong>키를 생성한 노트북에서만 사용 가능</strong></li><li>키의 일부가 TPM에 남아 있어 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">~/.ssh</code>가 통째로 유출돼도 <a href=\"https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5544-hardware-backed-ssh-keys-ssh-tpm-agent/\" target=\"_blank\" rel=\"noopener noreferrer\">암호를 걸지 않은 개인 키 파일</a>만으로는 다른 기기에서 인증할 수 없음</li><li><strong>노트북 자체를 도난당하면</strong> 저장 장치를 복호화한 사람이 키를 쓸 위험이 있어, 이 설정에서는 키에 암호도 추가함</li><li>리눅스에서는 사용자에게 TPM 접근 권한을 부여하고 systemd로 에이전트를 활성화한 뒤 SSH 설정에서 공개 키와 에이전트 소켓을 지정함</li><li>이 구성은 <strong>SSH 인증을 강화</strong>하지만, 인증에 쓰</li></ul></div>…",
+    "createdAt": "2026-12-25T07:01:41.000+00:00",
+    "link": "https://news.hada.io/topic?id=39667&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show HN: Say Sans - 영어 발음을 눈으로 보여주는 글꼴",
+    "content": "<div><ul><li>Say Sans는 영어 단어를 입력하면 <strong>본문에 발음 힌트를 직접 표시하는 글꼴</strong>임</li><li>같은 철자라도 소리에 따라 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">sit</code>의 i는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">i</code>로, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">night</code>의 i는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">eye</code>로 구분함</li><li><a href=\"https://adam.am/saysans/\" target=\"_blank\" rel=\"noopener noreferrer\">시연 페이지</a>에서 슬라이더로 <strong>힌트를 줄여도 글자 위치는 그대로</strong> 유지됨</li><li>가입할 필요가 없고 입력한 내용은 컴퓨터 밖으로 전송되지 않음</li><li>웹용 글꼴도 제공하며 <strong>개인 작업과 유료 작업 모두 무료</strong>로 사용 가능</li></ul><hr><h2>발음 힌트를 읽는 법</h2><ul><li><a href=\"https://adam.am/saysans/\" target=\"_blank\" rel=\"noopener noreferrer\">Say Sans 시연 페이지</a>에서 영어 문장을 입력하면 <strong>글꼴 자체가 본문에 발음 힌트를 표시</strong>함</li><li>읽기에 익숙해질수록 슬라이더로 힌트를 줄일 수 있으며, 이때도 글자</li></ul></div>…",
+    "createdAt": "2026-12-25T06:31:46.000+00:00",
+    "link": "https://news.hada.io/topic?id=39666&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "어디 한번 내게 AirDrop으로 보내 봐 - TLS 버그에서 시작한 제로클릭 공격의 전 과정과 탈취한 기기 인...",
+    "content": "<div><ul><li>보안 연구팀 Calif가 iOS 27.3에서 AirDrop을 <strong>‘연락처만’으로 설정해도 사용자 조작 없이 아이폰을 장악할 수 있는 공격</strong>을 시연함</li><li>TLS 인증서 처리 오류로 아이폰이 발신자를 같은 Apple 계정의 기기로 오인해 파일을 자동으로 수락하고 열었음</li><li>PDF 뷰어 취약점과 샌드박스 탈출, 커널 익스플로잇을 결합해 기기를 장악했으며 이 세 단계의 기술 세부 사항은 공개하지 않음</li><li>Apple은 iOS 27.3.1에서 <a href=\"https://support.apple.com/en-us/150281\" target=\"_blank\" rel=\"noopener noreferrer\">CVE-2026-114015</a>를 수정했지만, <strong>같은 계정의 다른 기기에서 개인 키까지 탈취당하면 패치된 기기도 위험</strong>함</li><li>Calif는 같은 계정의 모든 기</li></ul></div>…",
+    "createdAt": "2026-12-25T04:32:53.000+00:00",
+    "link": "https://news.hada.io/topic?id=39665&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "아마존 임신 차별 소송, 노동자들이 들려준 이야기",
     "content": "<div><ul><li>아마존 물류센터에서 일했던 노동자들이 임신 중 필요한 업무 조정을 받지 못하거나 조정을 요청했다가 보복을 당했다며 미국에서 <strong>최소 3건의 소송</strong>을 제기함</li><li>아마존은 2026년 미국 내 임신 관련 업무 조정 요청의 <strong>99.9%를 승인</strong>했다고 밝혔지만, 노동자들은 승인을 기다리는 동안은 물론 승인 후에도 위험한 작업을 지시받았다고 주장함</li><li>텍사스의 한 노동자는 사다리 작업을 피하라는 의사 소견서를 냈지만, 임신 31주 무렵 조기 진통을 겪은 뒤에야 업무 조정을 승인받았다고 함</li><li>미국 평등고용기회위원회(EEOC)는 아마존이 미국 전역의 물</li></ul></div>…",
     "createdAt": "2026-12-25T03:34:08.000+00:00",
@@ -48,171 +213,6 @@
     "content": "<div><ul><li>Mack Grenfell이 <strong>1984년 6월 당시 베를린 장벽의 서쪽 면 5.3km</strong>를 따라 걸을 수 있도록 3D로 재현함</li><li>당시 사진의 저작권 때문에 원본을 직접 보여주는 대신 <strong>낙서의 문구와 위치는 그대로 살리고 글씨체와 그림은 새로 만듦</strong></li><li>드래그하거나 스크롤해 장벽을 따라 이동하고, 낙서를 클릭해 사진에서 판독한 문구를 읽을 수 있음</li><li>장벽에서 숨진 <strong>56명의 이름과 사망 시점</strong>을 사망 장소나 그 부근에 표시함</li><li>장벽 일부가 이후 세계 각지로 흩어져 어디에 자리 잡았는지도 관련 자료와 함께 확인 가능</li></ul><hr><h2>1984년 사진을 바탕으로 낙서를 재현한 방식</h2><ul><li>P</li></ul></div>…",
     "createdAt": "2026-12-25T01:38:59.000+00:00",
     "link": "https://news.hada.io/topic?id=39658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
-    "content": "<div><p>\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다.</p><p>그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다.</p><ul><li><strong>과제 추출</strong>: 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다.</li><li><strong>실행</strong>: 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravity, OpenCode, 직</li></ul></div>…",
-    "createdAt": "2026-12-25T01:23:37.000+00:00",
-    "link": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "ydm2790",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
-    "content": "<div><ul><li>노터데임대 연구팀이 췌장암, 교모세포종, 대장암, 알츠하이머병의 <strong>초기 표지자를 1시간 안에 검출</strong>하는 혈액 검사법을 개발함</li><li>한쪽은 형광을 띠고 다른 쪽에는 항체가 달린 미세 입자가 혈중 엑소좀을 붙잡으면 깜빡임이 느려지는 원리를 이용함</li><li>건강한 사람과 네 질환 중 하나를 진단받은 환자의 <a href=\"https://www.nature.com/articles/s41551-026-01632-8\" target=\"_blank\" rel=\"noopener noreferrer\">혈장 시료 87개로 진행한 맹검 연구</a>에서 <strong>질환별 판별 정확도는 90~99%</strong></li><li>검사 한 번에 혈액 10μL만 필요해, 질병 표지자가 더 발견되면 일반적인 채혈 한 번으로 최대 500개 질환을 검사할 수 있을 것으로 연구팀은 추산함</li><li>장기 목표는 연례 선</li></ul></div>…",
-    "createdAt": "2026-12-25T00:54:47.000+00:00",
-    "link": "https://news.hada.io/topic?id=39655&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
-    "content": "<div><ul><li>암스테르담 지방법원이 가처분 결정으로 Meta에 <strong>네덜란드 내 스마트 안경 판매를 즉시 중단</strong>하라고 명령함</li><li>법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 <strong>주변 사람이 카메라 안경인지 직접 확인해야 하는 부담</strong>을 떠안는다고 판단함</li><li>Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함</li><li>Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용해서도 안 됨</li><li>2027년 1월 18일부터 명령을 위반하면 <strong>하루</strong></li></ul></div>…",
-    "createdAt": "2026-12-25T00:51:52.000+00:00",
-    "link": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
-    "content": "<div><ul><li>한 게임 개발자에 따르면 Sound 업데이트 이후 Codex가 <strong>코드로 새 곡을 만드는 요청을 거절</strong>함</li><li>이전에는 Codex와 함께 만든 Python 작곡 엔진으로 게임 사운드트랙용 창작곡 22곡을 완성함</li><li>새 Sound 플러그인의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">SKILL.md</code>에는 악보 작성, MIDI, 코드 기반 음향 합성을 포함해 어떤 방식으로도 직접 작곡하지 말라는 지침이 있음</li><li>Codex는 플러그인을 불러오지 않아도 <strong>세션에 별도로 설정된 작곡 금지 지침</strong>을 따라야 한다고 답함</li><li>개발자는 OpenAI의 Sound 생성기가 완성된 오디오 파일만 제공해 기존 엔진의 <strong>악기별 제어와 재현성</strong>을 잃게 된다</li></ul></div>…",
-    "createdAt": "2026-12-25T00:50:41.000+00:00",
-    "link": "https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
-    "content": "<div><ul><li>Google 보안팀이 Debian 패키지를 감사하던 중 <strong>anacron 2.3-46~2.3-53</strong>에서 백도어를 발견함</li><li>버그를 신고한 개발자가 <a href=\"https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb\" target=\"_blank\" rel=\"noopener noreferrer\">수정 커밋</a>에서 파일 해시 검사 기능을 추가하면서 백도어를 숨김</li><li>백도어는 오류 메시지에 숨긴 SHA-256 해시와 일치하는 <strong>특정 4KB 페이로드만 root 권한으로 실행</strong>할 수 있음</li><li>메일 발송용 코드를 통해 페이로드를 실행하고, 로그에는 백도어 작업이 나타나지 않도록 처리함</li><li>보안팀은 해시를 바꿔 root 권한 실행을 재현했지만, <strong>공격자가 지정한 페이로드의 내용</strong>은 확인하지 못함</li></ul><hr><h2>백도어가 들어간 버그 수정 커밋</h2><ul><li>Google 보</li></ul></div>…",
-    "createdAt": "2026-12-25T00:33:10.000+00:00",
-    "link": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
-    "content": "<div><ul><li><a href=\"https://github.com/colinhacks\" target=\"_blank\" rel=\"noopener noreferrer\">Zod 개발자 Colin McDonnell</a>이 만든 PostgreSQL 확장으로, <strong>SELECT 쿼리를 구독하면 결과의 변경분을 Firebase 스타일의 diff 스트림으로 전달</strong></li><li>최초 구독 시 전체 결과를 받고, 이후에는 추가(<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">added</code>), 변경(<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">changed</code>), 삭제(<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">removed</code>) 이벤트만 수신</li><li>예를 들어 총점 상위 2명을 조회하는 쿼리를 구독하면, 새로 순위권에 진입하거나 밀려난 선수, 점수가 달라진 선수의 정보만 전달</li><li><strong>별도의 동기화 서버나 폴링, LISTEN/NOTIFY 없이</strong> PostgreSQL 내부에서 모든 변경 감지와 처리를 수행</li><li>쿼리가 읽은 <strong>행의 키와 인덱스 범위</strong>를 기록하고 Postgre</li></ul></div>…",
-    "createdAt": "2026-12-25T00:30:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
-    "content": "<div><ul><li>사진 한 장에서 <strong>객체의 위치와 윤곽, 글자, 공간 관계</strong>를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환</li><li>약 5,130만 개의 파라미터에 Cactus의 <strong>2비트 양자화</strong>를 적용해 모델 파일을 약 22MB로 압축</li><li>객체마다 위치를 사각형으로 표시하거나 실제 윤곽을 따라 픽셀 단위로 영역을 구분</li><li>이미지 속 글자를 읽고 각 텍스트 영역의 위치와 감지 점수도 함께 제공</li><li>영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 네덜란드어, 폴란드어를 지원하며 <strong>문자 인식은 라틴 문자로 한정</strong></li><li>미리 선택지를 주고 사진에 가장 잘 맞</li></ul></div>…",
-    "createdAt": "2026-12-25T00:10:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Futhark 1.0 출시",
-    "content": "<div><ul><li>Futhark 개발팀이 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">map</code>의 반복마다 길이가 다른 배열을 만드는 <strong>비균일 중첩 병렬 코드까지 GPU용으로 컴파일</strong>할 수 있는 <a href=\"https://github.com/diku-dk/futhark/releases/tag/v1.0.1\" target=\"_blank\" rel=\"noopener noreferrer\">Futhark 1.0</a>을 출시함</li><li>1.0의 기준은 타입 검사를 통과한 모든 프로그램을 원칙적으로 GPU 코드로 변환할 수 있다는 것으로, WebGPU 백엔드에는 여전히 제약이 많음</li><li><strong>1.0 코드의 장기 호환성</strong>을 목표로 타입 검사기와 제자리 갱신 방식을 손봤지만, 언어 자체는 지난 몇 년간의 버전과 거의 같음</li><li>글쓴이는 사람이 직접 코딩할 필요가 없어져도 함수형 배열 언어는 알고리즘 명세에 유용하고, GPU 코드로 변환하는 작업은 </li></ul></div>…",
-    "createdAt": "2026-12-25T00:05:49.000+00:00",
-    "link": "https://news.hada.io/topic?id=39649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "여러분과 소중한 분들 모두 즐거운 연휴 보내세요!",
-    "content": "<div><ul><li>종교적인 의미가 있든 없든, 연휴를 즐기며 잠시나마 <strong>쉬고 즐기고 돌아볼 시간</strong>을 갖길 바람</li><li>올해는 서로 연대감을 더 느낄 수 있도록 <strong>누구에게 왜 따뜻한 인사를 전하고 싶은지</strong> 함께 나눠 봤으면 함 :)</li></ul></div>",
-    "createdAt": "2026-12-25T00:02:48.000+00:00",
-    "link": "https://news.hada.io/topic?id=39648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
-    "content": "<div><ul><li><a href=\"https://news.hada.io/topic?id=39001\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI의 Skydive</a>처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트로 지시한 작업을 대신 수행하는 AI 에이전트</li><li><strong>말을 다 끝내기 전에도 작업을 시작</strong>할 수 있도록 음성 인식 중간 결과를 분석하고, 모델이 생성하는 명령어를 한 줄씩 즉시 실행</li><li>복잡한 작업 계획은 대형 모델에 맡기고, 명령이 끝났는지, 작업이 완료됐는지, 위험한 행동인지 등은 빠른 소형 모델이 판단</li><li>스크롤, 탭 전환, 확대, 앱 실행 등 자주 사용하는 명령은 모델 호출 없이 약 1ms 만에 처리</li><li><strong>4가지 조작 모드</strong> 지원 <ul><li>Dry-run - 실제로 클릭하지 않고 어떤 작업</li></ul></li></ul></div>…",
-    "createdAt": "2026-12-25T00:00:03.000+00:00",
-    "link": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
-    "content": "<div><p>한글 이름으로도 검색되는 무료 SVG 아이콘 10,000종을 공개했습니다. 가입·로그인·API 키 없이 https://icon.jhu.kr/ 에서 바로 찾아볼 수 있고, 선형과 채움형을 합쳐 SVG 20,000개를 MIT 라이선스로 내려받거나 API로 불러올 수 있습니다.</p><p>만든 이유는 한글로 아이콘을 찾기가 어려워서입니다. 무료 아이콘 세트는 대부분 파일 이름과 검색어가 영어라서 '기도손', '장바구니'처럼 먼저 떠오르는 말로는 잘 찾히지 않았습니다. 그래서 10,000종에 한글 검색어를 붙이고, 한글이나 영어 어느 쪽으로 쳐도 같은 아이콘이 나오게 했습니다.</p><p>주요 기능</p></div>…",
-    "createdAt": "2026-12-24T23:48:45.000+00:00",
-    "link": "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "utilpick",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
-    "content": "<div><ul><li>OpenAI가 ChatGPT의 Work와 Codex에 텍스트로 <strong>효과음, 환경음, 연주곡, 음성</strong>을 생성해 게임·영상·애니메이션에 입히는 기능을 추가함</li><li>여러 추론 모델이 오디오 생성 전용 모델 <strong>Sound</strong>를 호출하며, <a href=\"https://news.hada.io/topic?id=38823\" target=\"_blank\" rel=\"noopener noreferrer\">GPT-6.3 Astra</a>는 영상과 소리를 함께 이해해 화면 속 움직임에 효과음을 맞출 수 있음</li><li>장면 내내 빗소리를 깔고 번개가 칠 때 천둥이 울리게 한 뒤, 빗소리만 줄이거나 천둥을 2초 늦추는 식으로 조정 가능</li><li>여러 소리를 겹쳐 <strong>고음질 스테레오</strong>로 구성할 수 있으며, 진행 중인 프로젝트에 소리를 추가하거나 처음부터 소리를 고려해 제작할 수 </li></ul></div>…",
-    "createdAt": "2026-12-24T23:30:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부",
-    "content": "<div><ul><li>OpenAI가 12월 23일 <a href=\"https://news.hada.io/topic?id=39645\" target=\"_blank\" rel=\"noopener noreferrer\">사운드 생성 기능 Sound</a>를 도입한 뒤, Codex와 ChatGPT가 <strong>MIDI·악보·코드로 새 곡을 만드는 요청</strong>을 거부한다는 보고가 잇따름</li><li>기존 곡을 재현해 달라는 요청이 아니어도 거부하며, Codex에서 <strong>Sound를 꺼도</strong> 플러그인을 다시 설치하라고 안내하는 사례가 나옴</li><li>Sound로 만든 오디오만으로는 작업 중인 곡에서 특정 악기의 음표 하나를 고치거나 게임 속 상황에 따라 악기별로 연주를 바꾸기 어려움</li><li>외부 MIDI 플러그인을 직접 지정해도 사용자가 음을 정해 주면 MIDI를 만들지만, 분위기만 제시하고 작곡을 맡기면 <strong>MP3 파</strong></li></ul></div>…",
-    "createdAt": "2026-12-24T22:33:12.000+00:00",
-    "link": "https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
-    "content": "<div><ul><li>AI 에이전트가 생성한 코드를 안전하게 실행하기 위한 샌드박스 기술로, <strong>Firecracker는 샌드박스마다 독립된 Linux 커널을 실행</strong>하고 <strong>gVisor는 사용자 공간에서 Linux 시스템 호출을 처리</strong></li><li>작업마다 패키지를 설치하고 데이터베이스나 Docker Compose 환경을 띄워야 하는 에이전트에는 Linux 호환성이 높은 <strong>Firecracker</strong>가 적합</li><li>사용하는 도구가 정해져 있고 호환성 검증을 마쳤거나, KVM 없는 클라우드 VM이나 Kubernetes, NVIDIA GPU를 사용해야 한다면 <strong>gVisor</strong>가 유리</li><li>E2B, AWS Lambda, Fly.io, Vercel Sandbox는 Firecracker를, Google G</li></ul></div>…",
-    "createdAt": "2026-12-24T20:35:04.000+00:00",
-    "link": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
-    "content": "<div><ul><li>AI 연구자와 비영리 단체, 기술 기업들이 새로 출범할 미국 의회에 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위해 연합을 구성 중</li><li>핵심 우군인 Nvidia와 Jensen Huang이 조사와 의회 감시를 받는 가운데, 막대한 자금력을 갖춘 Anthropic과 OpenAI의 정책 영향력에 맞서려는 움직임</li><li>이들이 반대하는 <strong>TRACE Act</strong>는 중국 등 미국 적대국의 특정 AI 모델을 올리거나 내려받는 이용자의 신원을 플랫폼이 확인하도록 하는 초당적 하원 법안</li><li>Hugging Face CEO Clément Delangue는 AI 기술 자체보다 <a href=\"https://www.semafor.com/article/12/04/2026/hugging-faces-ceo-on-jensen-huang-china-and-the-future-of-open-source-ai\" target=\"_blank\" rel=\"noopener noreferrer\">위험한 용도를 규제해야 한다</a>는 입장</li></ul></div>…",
-    "createdAt": "2026-12-24T19:32:42.000+00:00",
-    "link": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
