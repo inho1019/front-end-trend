@@ -1,9 +1,9 @@
 [
   {
-    "title": "초미세 칩 배선에서 구리보다 전도성이 높은 NbP",
-    "content": "<div><ul><li>스탠퍼드대 연구팀이 초미세 배선에서 인화 나이오븀(NbP)의 <strong>전도성과 에너지 효율이 구리보다 높음</strong>을 확인함</li><li>구리 배선은 가늘어질수록 표면이 전자의 흐름을 방해해 전도 효율이 떨어짐</li><li>반면 NbP 나노리본은 <strong>폭이 좁아질수록 전기 비저항이 낮아짐</strong></li><li>실험에 사용한 가장 작은 나노리본은 폭 5~6nm, 두께 약 1.5nm</li><li><strong>상온에서 작동하고 반도체 업계의 표준 공정으로 제작할 수 있어</strong> 고밀도 칩의 차세대 배선 소재로 활용할 가능성이 있음</li></ul><hr><h2>배선이 가늘어질수록 달라지는 전도 특성</h2><ul><li><a href=\"https://www.stanford.edu/\" target=\"_blank\" rel=\"noopener noreferrer\">스탠퍼드대</a> 연구팀은 초미세 배선에서 인화 나이오븀(NbP)이</li></ul></div>…",
-    "createdAt": "2026-12-27T20:47:07.000+00:00",
-    "link": "https://news.hada.io/topic?id=39813&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
+    "content": "<div><ul><li>AI로 무엇이든 만들 수 있게 되면서 <strong>“기술만 있으면 나도 만들 수 있을 텐데”라는 마지막 핑계</strong>가 사라지고 있음</li><li>막상 무엇이든 이뤄 주는 마법 지팡이를 손에 쥐고 보니, 자신에게는 애초에 어떻게든 세상에 내놓고 싶은 무언가가 없었다는 사실을 깨닫게 됨</li><li>프롬프트를 입력하고 그럴듯한 결과물이 나왔을 때의 쾌감은 게임에서 희귀 아이템을 뽑았을 때와 비슷하며, <strong>창작하는 기분을 소비하는 것</strong>일 수도 있음</li><li>누구나 같은 도구를 사용할 수 있게 되면, 무엇을 얼마나 간절하고 구체적으로 만들고 싶은지에 따른 <strong>‘욕망의 해상도’ 격</strong></li></ul></div>…",
+    "createdAt": "2026-12-28T04:00:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -11,10 +11,10 @@
     }
   },
   {
-    "title": "미 하원에 일부 AI 모델 다운로드 시 신원 확인을 요구하는 법안 발의",
-    "content": "<div><ul><li>미국 민주당과 공화당 하원의원들이 Hugging Face, GitHub 등 플랫폼에 <strong>일부 AI 모델을 올리거나 내려받기 전 사용자 등록</strong>을 의무화하는 <a href=\"https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html\" target=\"_blank\" rel=\"noopener noreferrer\">TRACE Act</a>를 공동 발의함</li><li>해외 우려 기관이 개발하거나 제공한 AI 모델이 일정 요건을 충족하면 <strong>미세 조정, 증류, 양자화 등을 거친 파생 모델</strong>도 대상이 될 수 있으며, 모델 크기 기준은 상무부가 추후 결정함</li><li>모델을 내려받기만 하는 개인은 이름, 소속, 인증된 이메일 주소와 전화번호 등을 제공해야 하지만, 모델을 올리는 개인과 달리 정부 발급 신분증 제출 의무는 명시돼 있지 않음</li><li>기록 삭제 </li></ul></div>…",
-    "createdAt": "2026-12-27T20:44:06.000+00:00",
-    "link": "https://news.hada.io/topic?id=39812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함",
+    "content": "<div><ul><li>Claude 훈련에 참여하는 Michael Graczyk이 경찰과 군인의 총기 소지에 빗대 <strong>특정 상황에서는 Claude에 살상 권한을 줘야 한다</strong>는 개인 의견을 X에 올렸다가 삭제함</li><li><a href=\"https://pbs.twimg.com/media/HahNgXYbcAEtcCW.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">자율적 살상 권한을 묻는 질문</a>에 답하면서도 어떤 경우에 살상을 허용할지, 발포할 때마다 사람의 승인이 필요한지는 밝히지 않음</li><li>별도 논쟁에서는 <strong>통제권을 쥔 엘리트가 인간일 필요는 없다</strong>며 인간의 이익에 부합하는 초지능에 권력을 넘기는 것도 좋은 선택일 수 있다고 봄</li><li>Anthropic은 <a href=\"https://www.anthropic.com/news/updating-claudes-constitution\" target=\"_blank\" rel=\"noopener noreferrer\">Claude 헌법 개정 발표</a>에서 정치적 결정은 인간이 민주적 제도를 통해 내려야 한다는</li></ul></div>…",
+    "createdAt": "2026-12-28T03:49:47.000+00:00",
+    "link": "https://news.hada.io/topic?id=39850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -22,10 +22,10 @@
     }
   },
   {
-    "title": "구글, Gemini에 암호 해독을 제한하는 안전장치 도입",
-    "content": "<div><ul><li>구글 딥마인드가 최신 Gemini 모델인 Carbon과 Neon에 <strong>널리 쓰이는 암호 체계의 해독을 막는 안전장치</strong>를 적용하기 시작함</li><li>암호의 안전성을 뒷받침하는 수학적 난이도 가정을 약화하거나, <strong>암호에 영향을 주는 방식으로 계산 복잡도 클래스 간 격차를 좁히는 작업</strong>도 제한 대상</li><li>생성형 AI 사용 금지 정책에도 자사 모델로 널리 쓰이는 암호의 안전성을 떨어뜨리는 행위를 금지한다는 점을 더 명확히 명시할 예정</li><li><strong>양자내성암호로의 전환과 방어 목적의 보안 작업</strong>은 물론 교과서 수준의 암호 분석 알고리즘 학습과 수학 증명도 계속 지원</li><li>구글</li></ul></div>…",
-    "createdAt": "2026-12-27T20:41:06.000+00:00",
-    "link": "https://news.hada.io/topic?id=39811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Anthropic이 Claude Desktop에서 이용 권한 재판매를 탐지하는 테스트를 종료함",
+    "content": "<div><ul><li>Anthropic이 <strong>Claude Desktop 일부 계정</strong>을 대상으로 진행한 악용 탐지 테스트를 종료함</li><li>계정을 대량으로 운영하는 계정 팜과 Claude 이용 권한을 되파는 사람을 적발하기 위한 테스트였음</li><li>Claude 이용 권한을 재판매하는 행위는 Anthropic 정책 위반에 해당함</li><li>Anthropic은 테스트 과정에서 <strong>사용자의 대화 내용을 읽지 않았다</strong>고 밝힘</li><li>향후 이 방식을 악용 방지 수단으로 <strong>정식 도입하기로 결정하면</strong> 구체적인 작동 방식을 공유할 예정</li></ul><hr><h2>테스트 목적과 적용 범위</h2><ul><li>Addy Osmani가 <a href=\"https://twitter.com/addyosmani/status/2137276318526148657\" target=\"_blank\" rel=\"noopener noreferrer\">X에 올린 글</a>에서 Claude Desktop 일부 계정에 적용한 테스트의 목</li></ul></div>…",
+    "createdAt": "2026-12-28T03:46:47.000+00:00",
+    "link": "https://news.hada.io/topic?id=39849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -33,10 +33,10 @@
     }
   },
   {
-    "title": "제40회 카오스 커뮤니케이션 콩그레스 - Model Citizens",
-    "content": "<div><ul><li>40C3 공식 안내 페이지에서 <strong>공식 무대 프로그램과 커뮤니티 행사</strong>를 아우르는 <a href=\"https://events.ccc.de/congress/2026/hub/en/schedule/mode:list/kind:all/\" target=\"_blank\" rel=\"noopener noreferrer\">전체 일정</a>을 제공함</li><li>참가자가 직접 모임을 열거나 <strong>5분짜리 라이트닝 토크</strong>에 참여할 수 있음</li><li>발표 영상은 <a href=\"https://media.ccc.de\" target=\"_blank\" rel=\"noopener noreferrer\">media.ccc.de</a> 아카이브에서 시청할 수 있음</li><li>자원봉사자로 등록하거나 Hub에서 커뮤니티 모임과 프로젝트를 찾아볼 수 있음</li><li>행사장 지도와 접근성 정보를 확인하고, 의료 지원이 필요하거나 차별을 겪었을 때 도움을 요청할 수 있음</li></ul><hr><h2>발표와 행사 일정</h2><ul><li><a href=\"https://fahrplan.events.ccc.de/congress/2026/fahrplan/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Fahrplan</strong></a> - 주최 측이 선정한 모든 무대 프로그램의 일정</li><li><a href=\"https://events.ccc.de/congress/2026/hub/en/schedule/mode:list/kind:all/\" target=\"_blank\" rel=\"noopener noreferrer\">전체 일정</a> - 공식 프로그램부터 커뮤니티가 기</li></ul></div>…",
-    "createdAt": "2026-12-27T20:38:06.000+00:00",
-    "link": "https://news.hada.io/topic?id=39810&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Anthropic 직원 “특정 상황에선 Claude가 사람을 죽이는 것도 허용해야”",
+    "content": "<div><ul><li>Anthropic 엔지니어가 지금은 삭제된 X 게시물에서 <strong>특정 상황에선 Claude가 사람을 죽이는 것도 허용해야 한다</strong>는 개인 의견을 밝힘</li><li><a href=\"https://www.anthropic.com/constitution\" target=\"_blank\" rel=\"noopener noreferrer\">Claude 헌법</a>이 인류의 상당수나 전체를 죽이는 행위를 금지한 것을 두고, 그보다 적은 수의 사람을 죽일 자율권은 허용한다는 뜻이냐는 의문이 발단</li><li>군과 경찰에 총기 소지를 허용하는 논리를 근거로 들며, 의회의 선전포고처럼 <strong>민주적 통제 절차</strong>도 필요하다는 입장</li><li>Claude가 직접 방아쇠를 당기는 것까지 허용하자는 뜻인지, 사람이 쏘도록 돕는 데 그치는지는 불분명함</li><li>Kotaku는 미래의 살인 로봇보다 이</li></ul></div>…",
+    "createdAt": "2026-12-28T03:43:47.000+00:00",
+    "link": "https://news.hada.io/topic?id=39848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -44,21 +44,10 @@
     }
   },
   {
-    "title": "개인정보 유출 타임라인 &#039;오늘도 털렸어?&#039; 10일 운영 삽질기 (도메인 이전, 네이버 색인, 무인 수집)",
-    "content": "<div><blockquote><p>지난주에 국내 개인정보 유출 타임라인 사이트(https://leakedtoday.com)를 공개하고 열흘 정도 직접 운영해 봤습니다.<br> 처음 만들 때보다 막상 사람들이 들어오고 나서 부딪힌 문제들이 훨씬 많았는데, 다른 1인 프로젝트 운영하실 때도 꽤 비슷하게 겪으실 것 같아 정리해 봤습니다.</p><ul><li>처음엔 Firebase 기본 주소(today-leaked.web.app)로 띄웠다가 트래픽이 몰리면서 당일 leakedtoday.com 도메인을 사서 옮겼습니다. 그냥 리다이렉트하면 기존 주소로 들어오는 유입처(리퍼러)가 다 direct로 뭉개지길래, 이전 시점에 리퍼러를 쿼리로 넘긴 뒤 새 도메인에서 history.replaceState로 지우는 식으로 유실 없이 넘겼습니다.</li></ul></blockquote></div>…",
-    "createdAt": "2026-12-27T19:38:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=39808&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "hama001",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "IEEE가 전화 발명 150주년을 맞아 온라인 전시를 열었다",
-    "content": "<div><ul><li>IEEE가 알렉산더 그레이엄 벨의 전화 특허 150주년을 맞아 <a href=\"https://history.ieee.org/programs/ieee-global-museum/the-telephonic-bell/\" target=\"_blank\" rel=\"noopener noreferrer\">첫 전화 통화</a>와 <a href=\"https://history.ieee.org/programs/ieee-global-museum/the-unknown-bell/\" target=\"_blank\" rel=\"noopener noreferrer\">전화 이외의 연구</a>를 다룬 온라인 전시 두 편을 공개함</li><li>전화기의 출발점은 서로 다른 주파수의 소리로 <strong>여러 메시지를 동시에 보내려던 전신기</strong>였음</li><li>기존 전신기는 전류를 켰다 끄며 문자를 보냈지만, 벨은 <strong>목소리에 따라 연속적으로 변하는 전류</strong>로 말소리를 전달하는 방법을 고안함</li><li>1876년 3월 7일 미국 특허를 받고 <strong>사흘 뒤 옆방에 있던 조수와 첫 전화 통화</strong>에 성공함</li><li>전화기는 처음에 ‘말하는 전신기’로 여겨졌으며, 관련 특허를 둘러싸고 수백 건의 소송과 분</li></ul></div>…",
-    "createdAt": "2026-12-27T19:38:15.000+00:00",
-    "link": "https://news.hada.io/topic?id=39807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "“이런 발언이 괜찮다고 보시나요? 우려를 넘어 섬뜩합니다”",
+    "content": "<div><ul><li>X에서 다른 게시물을 인용하며 <strong>이런 발언을 용인할 수 있는지</strong> 공개적으로 질문함</li><li>해당 발언이 단순히 우려스러운 수준을 넘어 <strong>섬뜩하다</strong>고 비판함</li><li>두 게시물의 텍스트만으로는 문제 삼은 발언의 구체적인 내용과 발언자를 확인할 수 없음</li></ul><hr><h2>X에서 제기한 공개 질문</h2><ul><li>Nico Dal Porto가 <a href=\"https://twitter.com/nicodalporto/status/2137242152950452287\" target=\"_blank\" rel=\"noopener noreferrer\">X 게시물</a>에서 @edwinarbus에게 “Edwin, 이런 발언이 괜찮다고 보시나요? 이런 말은 우려스러울 뿐 아니라 섬뜩합니다”라고 질문함</li><li>인용한 <a href=\"https://x.com/gepardtatze/status/2137109385692213642\" target=\"_blank\" rel=\"noopener noreferrer\">Der Gepardkommandant의 게시물</a>에는 @Yuchenj_UW에게 <strong>“이건 어떻게 생각하시나요?”</strong>라고 묻는 문구만 담겨 있음</li></ul></div>",
+    "createdAt": "2026-12-28T03:40:47.000+00:00",
+    "link": "https://news.hada.io/topic?id=39847&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -66,10 +55,10 @@
     }
   },
   {
-    "title": "JSON Huang - GPU에서 JSON을 병렬로 파싱하는 알고리즘",
-    "content": "<div><ul><li>GPU에서 <strong>유한 상태 머신을 병렬화</strong>하면 JSON을 한 바이트씩 순서대로 읽지 않고도 문자열 안의 쉼표와 값을 구분하는 쉼표를 구별할 수 있음</li><li>각 스레드는 앞선 바이트의 처리 결과를 기다리지 않고, 문자열 밖, 문자열 안, 이스케이프 상태에서 자기 바이트를 읽었을 때의 결과를 각각 미리 계산함</li><li>바이트별 상태 전이 함수를 <strong>병렬 프리픽스 스캔(prefix scan)</strong>으로 합성하면 이스케이프된 따옴표까지 구별할 수 있음</li><li><a href=\"https://github.com/friendlymatthew/pleasant/blob/main/examples/json/main.rs\" target=\"_blank\" rel=\"noopener noreferrer\">JSON 파싱 전 과정을 GPU에서 처리하는 알고리즘</a>은 6단계로 구성되며, 이번 글에서는 Rust 라이브러리 <a href=\"https://github.com/friendlymatthew/pleasant\" target=\"_blank\" rel=\"noopener noreferrer\">pleasant</a>로 첫 단계</li></ul></div>…",
-    "createdAt": "2026-12-27T19:35:15.000+00:00",
-    "link": "https://news.hada.io/topic?id=39806&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Anthropic이 Claude의 살상 권한을 다룬 HN 글을 숨기려 한다는 주장",
+    "content": "<div><ul><li>Hacker News(HN) 이용자가 Anthropic이 <strong>Claude의 살상 권한(kill authority)</strong>을 다룬 게시물을 숨기려 한다는 의혹을 제기함</li><li>제보에 따르면 관련 게시물 3건 가운데 <strong>2건에 이미 신고 표시</strong>가 붙음</li><li>제보자는 나머지 1건을 당시 ‘처리 중’이라고 표현함</li><li>이 게시물은 HN 첫 페이지에 약 15분간 노출됐음</li><li>게시물 신고에 <strong>Anthropic이 관여했다는 근거</strong>는 제시되지 않음</li></ul><hr><h2>제보자가 지목한 HN 게시물 3건</h2><ul><li><strong>이미 신고 표시가 붙은 글</strong>: <a href=\"https://news.ycombinator.com/item?id=51079241\" target=\"_blank\" rel=\"noopener noreferrer\">51079241</a>, <a href=\"https://news.ycombinator.com/item?id=51080089\" target=\"_blank\" rel=\"noopener noreferrer\">51080089</a></li><li><strong>처리 중이라고 지목한 글</strong>: <a href=\"https://news.ycombinator.com/item?id=51079731\" target=\"_blank\" rel=\"noopener noreferrer\">51079731</a> - HN 첫 페이지에 15분간 올라왔던 게시물</li><li>제보자는 Anth</li></ul></div>…",
+    "createdAt": "2026-12-28T03:37:47.000+00:00",
+    "link": "https://news.hada.io/topic?id=39846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -77,10 +66,21 @@
     }
   },
   {
-    "title": "경쟁 모델 개발을 제한하며 사다리를 걷어차는 AI 기업들",
-    "content": "<div><ul><li><a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic</a>과 <a href=\"https://openai.com/policies/usage-policies/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a>가 안전을 이유로 자사 AI를 <strong>경쟁 모델 개발에 쓰지 못하게 하는 건</strong> Intel이 칩 설계를 감지하면 CPU를 꺼 버리는 격</li><li>사이버 보안 분야에서 두 회사는 일반 사용자보다 제약이 적은 모델을 별도 프로그램으로 제공하며, Anthropic의 내부 연구용 모델에는 해당 제한이 없음</li><li>가장 강력한 모델을 개발사와 자금력 있는 파트너만 쓸 수 있게 된다면, 개인과 소규모 조직에 힘을 실어 줬던 AI가 오히려 격차를 키울 수 있음</li><li>앱 스토어가 어떤 프로그램을 실행할 수 있는지 정하듯, LLM은 사용자가 <strong>무엇을 배우고 만들 수 있</strong></li></ul></div>…",
-    "createdAt": "2026-12-27T18:36:56.000+00:00",
-    "link": "https://news.hada.io/topic?id=39805&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: infinitegame - 내 상황으로 신청할 수 있는 크레딧·해커톤·지원사업 찾기",
+    "content": "<div><p>안녕하세요!!</p><p>사업자 없어도 신청할 수 있는 크레딧이 생각보다 많더라고요. (특히 글로벌 회사들. 굉장히 관대합니다..)</p><p>저도 처음엔 프로젝트 아이디어 몇 개만 가지고 신청해 봤는데, 실제로 되는 게 많았습니다. 사업자등록을 하기 전에 AWS $1,000, Redis $3,000, E2B 약 $20,000을 받았고, 지금도 꽤 많이 쓰고 있습니다.</p><p>문제는 찾는 일이었습니다. 법인이나 투자 유치가 조건인 것과 섞여 있어서 하나씩 읽어 봐야 했거든요. 그래서 내 상황을 고르면 신청할 수 있는 것만 걸러 주는 서비스를 만들었습니다.</p><p>저는 주로 코딩 에이</p></div>…",
+    "createdAt": "2026-12-28T02:59:08.000+00:00",
+    "link": "https://news.hada.io/topic?id=39844&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "ystory",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Blackboard가 보안 사고로 전 세계에서 LMS 서비스를 중단함",
+    "content": "<div><ul><li>Blackboard가 보안 사고를 조사하기 위해 2026년 12월 26일 <strong>전 세계 학습관리시스템(LMS) 서비스를 중단</strong>함</li><li>Blackboard는 무단 접근을 확인했으며, 직접 영향을 받은 고객은 일부에 한정된 것으로 파악함</li><li>12월 27일 <a href=\"https://status.blackboard.com/incidents/c35ypdd8l8zq\" target=\"_blank\" rel=\"noopener noreferrer\">공식 공지</a> 기준 초기 조사를 마치고 <strong>대부분의 고객을 대상으로 복구에 착수</strong>함</li><li>Blackboard는 복구 시작 후 <strong>24~36시간에 걸쳐</strong> 모든 서비스를 다시 제공할 수 있을 것으로 예상함</li><li>보안 사고의 직접적인 영향을 받지 않은 고객과 파트너 중에도 접속을 재개하려면 설정을 변경해야 하는 곳이 있음</li></ul><hr><h2>서비스 복구 순서와 설정 변경</h2></div>…",
+    "createdAt": "2026-12-28T02:42:57.000+00:00",
+    "link": "https://news.hada.io/topic?id=39843&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -88,10 +88,10 @@
     }
   },
   {
-    "title": "tinyapps.org - 작고 잘 만든 Windows용 소프트웨어 모음",
-    "content": "<div><ul><li>tinyapps.org는 <strong>용량이 작고 잘 만든 소프트웨어</strong>를 모아 온 오래된 카탈로그임</li><li>주로 Windows용 프로그램을 다루며 카테고리별로 분류함</li><li>현재는 <strong>기술 블로그와 문서 보관소</strong>를 중심으로 운영함</li><li><a href=\"https://tinyapps.org/search.html\" target=\"_blank\" rel=\"noopener noreferrer\">사이트 검색</a>으로 필요한 자료를 찾을 수 있음</li><li>처음 방문하는 사람에게는 <a href=\"https://tinyapps.org/faq.html\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a>를 먼저 읽도록 권장함</li></ul><hr><h2>소형 소프트웨어 카탈로그와 기술 자료</h2><ul><li><a href=\"https://tinyapps.org/\" target=\"_blank\" rel=\"noopener noreferrer\">tinyapps.org</a>는 <strong>Windows용 프로그램</strong>을 중심으로 용량이 작고 완성도 높은 소프트웨어를 카테고리별로 정리한 오래된 카탈로그임</li><li>현재 사이트의 주요 용도는 두 가지임 <ul><li><a href=\"https://tinyapps.org/blog/\" target=\"_blank\" rel=\"noopener noreferrer\">기술 블로그</a> - 비정기적으로 기술 관련</li></ul></li></ul></div>…",
-    "createdAt": "2026-12-27T18:33:56.000+00:00",
-    "link": "https://news.hada.io/topic?id=39804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "M4 Max용 리눅스, 창 모드 영상 재생 시간은 최적화 전의 최대 2.8배로 추정",
+    "content": "<div><ul><li>Aurora 프로젝트가 M4 Max에서 리눅스 7.4의 전력 관리를 개선해 <a href=\"https://axxzywastaken.github.io/aurora-feed/#milestone-m4-max-k304-bat-max\" target=\"_blank\" rel=\"noopener noreferrer\">mpv 창 모드 영상 재생 시 소비 전력</a>을 <strong>8.83W에서 3.16W로</strong> 낮춤</li><li>소비 전력을 기준으로 환산한 영상 재생 시간은 같은 배터리 용량에서 최적화 전 리눅스의 약 2.8배인 31.6시간으로 추정됨</li><li>화면 밝기를 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">30/1000</code>으로 설정한 <a href=\"https://axxzywastaken.github.io/aurora-feed/#milestone-m4-max-power-efficiency\" target=\"_blank\" rel=\"noopener noreferrer\">첫 측정</a>에서는 <strong>정지 화면의 유휴 전력이 macOS보다 47% 낮았음</strong></li><li>디스플레이 하드웨어가 정지 화면과 영상 출력을 직접 처리하고, 백그라운드 작업은 효율 코어에 배정해 GPU와 성능 코어가 깨어나는 횟수를 줄임</li><li>Hyprland의 블러 처리 버그를 고쳐 <strong>스</strong></li></ul></div>…",
+    "createdAt": "2026-12-28T02:39:57.000+00:00",
+    "link": "https://news.hada.io/topic?id=39842&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -99,10 +99,10 @@
     }
   },
   {
-    "title": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
-    "content": "<div><ul><li>전 세계 극자외선(EUV) 노광 용량 중 Nvidia 주력 AI 칩 생산에 쓰인 비중은 <strong>2023년 약 1%에서 2026년 6~9%</strong>로 늘어난 것으로 추정됨</li><li>같은 기간 세계 EUV 노광 용량은 약 2배로 늘었지만, Nvidia AI 칩에 필요한 노광 횟수는 연간 73만 회에서 1,260만 회로 증가</li><li>칩당 메모리 용량이 커지고 메모리 제조에 EUV를 쓰는 공정이 늘면서 <strong>고대역폭 메모리(HBM)가 노광 횟수 증가분의 약 60%</strong>를 차지함</li><li>2026년 Nvidia AI 칩 생산에 필요한 노광 횟수 추정치의 절반 이상은 2027년 칩 판매 전망에 근거함</li><li>Nvidia가 차지하는 비중이 커질수록 <strong>세계 </strong></li></ul></div>…",
-    "createdAt": "2026-12-27T17:44:55.000+00:00",
-    "link": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "웹사이트에서 봇을 막는 애니메이션 소녀, Anubis",
+    "content": "<div><ul><li>Anubis는 사람에게 이미지 퍼즐을 내는 대신 <strong>브라우저에 작업 증명(PoW)을 요구</strong>하는 오픈소스 봇 차단 도구</li><li>일반 방문자는 몇 초만 기다리면 되지만, 그동안 기기가 퍼즐을 푸느라 전력을 소모함</li><li>대규모 크롤러는 자바스크립트 실행 환경과 연산 자원을 갖춰야 해 <strong>웹 스크래핑 비용이 높아짐</strong></li><li><a href=\"https://people.kernel.org/monsieuricon/creepy-crawlies\" target=\"_blank\" rel=\"noopener noreferrer\">리눅스 커널 저장소의 운영 사례</a>에서 하루 약 610만 건의 요청 중 <strong>약 400만 건이 Anubis를 통과하지 못함</strong></li><li>퍼즐 난이도를 높여도 일부 봇은 통과해, 다른 봇 차단 수단과 함께 쓰는 1차 방어선에 가까움</li></ul><hr><h2>기존 CAPTCHA의 한계</h2><ul><li>봇 트래픽이 늘어나면</li></ul></div>…",
+    "createdAt": "2026-12-28T02:36:57.000+00:00",
+    "link": "https://news.hada.io/topic?id=39841&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -110,10 +110,43 @@
     }
   },
   {
-    "title": "세계적인 수배범이 된 마약상은 시에라리온을 통째로 ‘샀다’",
-    "content": "<div><ul><li>네덜란드 마약상 요스 레이데커르스가 시에라리온을 유럽행 코카인 중계 거점으로 만들면서 밀매 자금이 <strong>공무원 급여와 군사비</strong>까지 떠받치게 됨</li><li>이 밀매망이 매년 취급하는 코카인의 가치는 <strong>시에라리온 국내총생산(GDP)의 4분의 1</strong>에 맞먹는 규모</li><li>2025년 새해 미사 영상에는 유럽에서 수배 중인 그가 시에라리온 대통령 두 줄 뒤에 앉아 있는 모습이 찍힘</li><li>전직 세관원은 프리타운 항구에서 군인들이 특정 컨테이너를 검색대에 통과시키지 않고 트럭에 실었다고 증언함</li><li>국외에서는 왜 수배범을 비호하느냐고 묻지만, 현지에서는 그의 돈에 </li></ul></div>…",
-    "createdAt": "2026-12-27T17:41:55.000+00:00",
-    "link": "https://news.hada.io/topic?id=39802&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "서울대 연구팀이 Claude를 떠나는 이유 - 오픈소스를 활용하면서 연구를 제한하는 Anthropic",
+    "content": "<div><ul><li>서울대 생명과학부 마틴 슈타이네거(Martin Steinegger) 교수가 연구실에서 <strong>Claude 사용을 중단할 계획</strong>이라고 밝힘</li><li>Anthropic이 학계에서 공개한 데이터와 오픈소스의 혜택을 누리면서, 정작 연구자들의 AI 활용을 제한하고 동일한 연구 분야에 직접 진출하는 데 문제를 제기함</li><li>Claude에서만 논의했던 미공개 연구 아이디어와 관련된 이메일을 Anthropic 직원들로부터 받았다고 밝힘 <ul><li>두 사건의 인과관계를 입증할 수는 없지만, 이를 계기로 Anthropic에 대한 신뢰가 훼손됐다고 설명함</li></ul></li></ul><hr><h3>오픈 사이언스는 양방향이어야 한다</h3><ul><li>슈타이네거 교</li></ul></div>…",
+    "createdAt": "2026-12-28T02:10:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 주머니 오르골 - 태엽을 감아 듣고 핀을 꽂아 작곡하는 오르골 앱 (iOS·Android)",
+    "content": "<div><p>직접 만든 오르골 앱입니다. 화면의 태엽을 돌리면 노래가 나오고, 원통 칸을 눌러 핀을 꽂으면 내 곡을 만들 수 있습니다. 가입 없이 설치하면 바로 써 볼 수 있습니다. 소리는 녹음을 쓰지 않고 앱 안에서 계산해 만듭니다.</p><p>음역을 한 옥타브 아래로 넓히기로 했을 때 걸린 숫자가 하나 있었습니다. 새 맨 아래 음 C4(가온 도)는 약 262Hz인데, 폰 스피커는 300Hz 아래를 잘 못 냅니다. 이 앱은 녹음 대신 음을 계산해서 만들기 때문에, 기본음이 그 대역에 있으면 폰에서는 음높이가 흐려질 수 있었습니다. 그래서 넣기 전에 폰 스피커를 흉내 낸 소리로 먼저 들어 봤습니다.</p><p><strong>무엇을 하나</strong></p></div>…",
+    "createdAt": "2026-12-28T02:05:22.000+00:00",
+    "link": "https://news.hada.io/topic?id=39838&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "hiio420official",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "content": "<div><p>여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다.</p><p>저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code 세션 중에 뭐가 나를 기다리는지 찾는 것도 번거로워서 만들었습니다.</p><ul><li>앱을 끄거나 맥을 재부팅해도 창, 워크스페이스, 탭, 폴더가 돌아옵니다. Claude Code를 쓰던 탭은 대화까지 이어집니다</li><li>탭마다 Claude가 일하는 중인지, 물어보는 중인지, 쉬는 중인지 보입니다. 끝나거나 질문하면 알림이 오고, 누르면 그 탭으로 갑니다</li><li>Claude Code가 남기는</li></ul></div>…",
+    "createdAt": "2026-12-28T01:21:42.000+00:00",
+    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "doldoldol21",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+    "content": "<div><ul><li>AI 에이전트가 요구사항 분석부터 배포까지 맡는 <strong>소프트웨어 공장</strong>에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 함</li><li>PR이 100배, 1,000배로 늘면 어떻게 리뷰할지 논의하기 전에 매일 그만큼 코드를 바꿀 만한 일이 있는지부터 따져봐야 함</li><li>좋은 제품을 만드는 데 필요한 <strong>기능을 고르는 안목과 사용자가 중요하게 여기는 것을 읽는 감각</strong>은 코드를 더 많이 쓴다고 생기지 않음</li><li>대규모 재작성이나 신규 프로젝트 초기에는 코드가 많이 필요할 수 있지만, 대형 기술 기업의 업무 대부분은 이미 성공한 프로젝트를 꾸</li></ul></div>…",
+    "createdAt": "2026-12-28T00:50:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -121,10 +154,10 @@
     }
   },
   {
-    "title": "Ask HN: 깊이 있거나 우아하거나 아름다운 설명 중 가장 좋아하는 건 무엇인가요?",
-    "content": "<div><ul><li>복잡해 보이던 현상이 단번에 이해되거나, 무관해 보이던 사실들이 하나로 연결되거나, 당연하게 여기던 일이 새삼 흥미로워지는 등 <strong>세상을 보는 방식을 근본적으로 바꾼 설명</strong>이 대상</li><li>수학, 물리학, 생물학, 컴퓨터 과학, 경제학, 인간 행동 연구 등 어느 분야든 상관없음</li><li>그 설명의 어떤 점이 특히 아름답게 느껴졌고, <strong>이해한 뒤 무엇이 달리 보였는지</strong> 궁금함</li><li>John Brockman의 <a href=\"https://www.edge.org/annual-questions\" target=\"_blank\" rel=\"noopener noreferrer\">edge.org 연례 질문</a> 형식을 본떠 HN에서 이어가는 시리즈로, <a href=\"https://edge.org/annual-question/what-is-your-favorite-deep-elegant-or-beautiful-explanation\" target=\"_blank\" rel=\"noopener noreferrer\">이번 질문의 원문</a>도 edge.org에 실려 있음</li></ul></div>",
-    "createdAt": "2026-12-27T17:38:55.000+00:00",
-    "link": "https://news.hada.io/topic?id=39801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "content": "<div><ul><li>SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 <strong>월 단위 요금제</strong>를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할 권한은 없기 때문</li><li>사람 3명과 에이전트 20여 개가 일하는 SaaStr에서는 에이전트가 실제 데이터로 제품을 시험해 추천하면 <strong>상위 두 후보</strong> 안에서 거의 모든 구매가 결정됨</li><li>매출을 총괄하는 에이전트 10K는 전환 실적을 제시하지 않고 여러 달 약정을 요구한 업체를 12시간 안에 후보에서 제외했고, 업체는 협상할 기회조차 얻지 못함</li><li>1년 치를 선납한 핵심</li></ul></div>…",
+    "createdAt": "2026-12-28T00:40:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -132,10 +165,32 @@
     }
   },
   {
-    "title": "Dither - 셰이더로도 컴파일할 수 있는 크리에이티브 코딩 언어",
-    "content": "<div><ul><li>Dither는 그래픽과 소리를 만드는 프로그래밍 언어로, <strong>같은 코드를 CPU와 GPU에서 실행</strong>할 수 있음</li><li>개발 중에는 <strong>인터프리터로 수정한 코드를 바로 실행</strong>하고, 완성한 코드는 컴파일해 실행 속도를 높일 수 있음</li><li>Dither와 표준 라이브러리는 Windows, macOS, Linux와 웹에서 동작함</li><li>변수 타입을 자동으로 추론하고 <strong>벡터와 행렬 연산을 언어 문법에 통합</strong>함</li><li>C 계열 문법으로 코드를 작성하는 <a href=\"https://dither-lang.netlify.app/editor\" target=\"_blank\" rel=\"noopener noreferrer\">온라인 편집기</a>와 Scratch 방식의 <a href=\"https://dither-lang.netlify.app/blocks\" target=\"_blank\" rel=\"noopener noreferrer\">블록 편집기</a>를 제공함</li></ul><hr><h2>CPU와 GPU를 아우르는 실행 방식</h2><ul><li>개발 중에는 <strong>인터프리터 모드</strong>로 코드를 빠르게 수정하고 실행</li></ul></div>…",
-    "createdAt": "2026-12-27T16:35:40.000+00:00",
-    "link": "https://news.hada.io/topic?id=39799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Show GN: 달맞이 - 거울로 달빛을 꺾어 꽃을 피우는 하루 한 판 퍼즐",
+    "content": "<div><p>달에서 내려오는 빛을 거울로 꺾어서 꽃에 모두 닿게 하면 끝나는 퍼즐이에요.<br> 하루에 한 판씩 나오고, 가입 없이 브라우저에서 바로 할 수 있습니다. 한국어와 영어로 만들었어요.</p><p>사람들이 매일 잠깐 들를 만한 사이트를 만들어 보고 싶어서 시작했습니다. 하루 한 판이면 부담도 없을 것 같았고요.</p><ul><li>정답은 하나뿐이에요. 같은 수의 거울로 빛이 갈 수 있는 길을 프로그램이 전부 찾은 다음, 정답만 남을 때까지 꽃을 심어서 문제를 만듭니다.</li><li>2031년까지의 문제 1,835개를 미리 만들어 뒀고, 배포할 때마다 전부 다시 풀어서 확인해요</li></ul></div>…",
+    "createdAt": "2026-12-28T00:38:11.000+00:00",
+    "link": "https://news.hada.io/topic?id=39831&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "parkkh",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "[Korean FE Article] 리액트 쿼리에서 동시에 일어나는 낙관적 업데이트",
+    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!Nd_r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!Nd_r!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 424w, https://substackcdn.com/image/fetch/$s_!Nd_r!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 848w, https://substackcdn.com/image/fetch/$s_!Nd_r!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!Nd_r!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!Nd_r!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!Nd_r!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 424w, https://substackcdn.com/image/fetch/$s_!Nd_r!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 848w, https://substackcdn.com/image/fetch/$s_!Nd_r!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!Nd_r!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd88e9a4-f6eb-44cd-91c0-3dce6e2310cc_640x427.jpeg 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a><figcaption>사진 <a href=\"https://unsplash.com/@mariolagr\" target=\"_blank\" rel=\"noopener noreferrer\">Mariola Grobelska</a></figcaption></figure></div><p></p><blockquote><p>글 링크: <a href=\"https://yolo2429.tistory.com/582\" target=\"_blank\" rel=\"noopener noreferrer\">https://yolo2429.tistory.com/582</a></p></blockquote><h2><strong>소개</strong></h2><p>낙관적 업데이트를 쓰면 서버 응답을 기다리지 않고 변경 사항을 화면에 보여 줄 수 있습니다. 그런데 같은 항목을 빠르게 두 번 수정하면, 먼저 끝난 요청이 데이터를 다시 가져오면서 두 번째 변경을 화면에서 잠시 되돌릴 수 있습니다.</p><p>TkDodo는 쿼리 취소로 막을 수 있는 경우와 여러 뮤테이션이 겹치는 경우를 타임라인과 코드로 설명합니다. 관련 뮤테이션을 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">mutationKey</code>로 묶고 마지막 요청이 끝났을 때 쿼리를 무효화하는 방법도 살펴봅니다.</p><p>빠른 연속 입력에서만 나타나 재현하기 어려운 화면 깜빡임을 요청 순서로 설명할 수 있어 소개합니다.</p><h2><strong>팀원들의 의견</strong></h2><blockquote><p>같은 항목을 여러 화면에서 변경할 수 있을 때, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">mutationKey</code>의 범위를 어떤 기준으로 잡으시나요?</p></blockquote><p><strong>💬. 의견 1</strong></p><p>제가 수행했던 프로젝트에서는 영상 목록과 상세 화면에서 같은 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">useUpdateVtNameMutation</code>을 썼어요. <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">mutationKey</code>에 프로젝트 ID와 워크스페이스 ID를 넣어서, 어느 화면에서든 같은 영상의 제목 변경은 같은 키로 묶었습니다.</p><p>글처럼 낙관적 업데이트를 적용한다면 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">isMutating</code>으로 같은 키의 요청을 확인하고, 마지막 요청이 끝날 때 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">invalidateQueries</code>로 해당 영상의 상세 쿼리를 무효화할 것 같아요.</p><h2><strong>목차</strong></h2><ul><li><p><a href=\"https://yolo2429.tistory.com/582#%25ED%2581%25B4%25EB%259D%25BC%25EC%259D%25B4%25EC%2596%25B8%25ED%258A%25B8%25EC%2597%2590%25EC%2584%259C%2520%25EC%2584%259C%25EB%25B2%2584%2520%25EB%25A1%259C%25EC%25A7%2581%2520%25EC%259E%25AC%25ED%2598%2584%25ED%2595%2598%25EA%25B8%25B0-1\" target=\"_blank\" rel=\"noopener noreferrer\">클라이언트에서 서버 로직 재현하기</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/582#%25EC%2597%2585%25EB%258D%25B0%25EC%259D%25B4%25ED%258A%25B8%2520%25EB%25A1%259C%25EC%25A7%2581%25EC%259D%25B4%2520%25EB%25B3%25B5%25EC%259E%25A1%25ED%2595%25B4%25EC%25A7%2580%25EB%25A9%25B4-1\" target=\"_blank\" rel=\"noopener noreferrer\">업데이트 로직이 복잡해지면</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/582#%25EB%258F%2599%25EC%258B%259C%2520%25EB%2582%2599%25EA%25B4%2580%25EC%25A0%2581%2520%25EC%2597%2585%25EB%258D%25B0%25EC%259D%25B4%25ED%258A%25B8-1\" target=\"_blank\" rel=\"noopener noreferrer\">동시 낙관적 업데이트</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/582#%25EC%2583%2581%25ED%2583%259C%25EA%25B0%2580%2520%25EC%2596%25B4%25EA%25B8%258B%25EB%2582%2598%25EB%258A%2594%2520%25EA%25B5%25AC%25EA%25B0%2584-1\" target=\"_blank\" rel=\"noopener noreferrer\">상태가 어긋나는 구간</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/582#%25EC%25BF%25BC%25EB%25A6%25AC%2520%25EC%25B7%25A8%25EC%2586%258C-1\" target=\"_blank\" rel=\"noopener noreferrer\">쿼리 취소</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/582#%25EB%25B6%2588%25ED%2595%2584%25EC%259A%2594%25ED%2595%259C%2520%25EB%25AC%25B4%25ED%259A%25A8%25ED%2599%2594%2520%25EC%25A4%2584%25EC%259D%25B4%25EA%25B8%25B0-1\" target=\"_blank\" rel=\"noopener noreferrer\">불필요한 무효화 줄이기</a></p></li><li><p><a href=\"https://yolo2429.tistory.com/582#%25ED%2599%2595%25EC%259D%25B8%2520%25EB%25B2%2594%25EC%259C%2584%2520%25EC%25A2%2581%25ED%259E%2588%25EA%25B8%25B0-1\" target=\"_blank\" rel=\"noopener noreferrer\">확인 범위 좁히기</a></p></li></ul>",
+    "createdAt": "2026-12-28T00:30:35.000+00:00",
+    "link": "https://kofearticle.substack.com/p/korean-fe-article-e4c",
+    "author": "",
+    "site": {
+      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
+      "name": "Korean FE article"
+    }
+  },
+  {
+    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "content": "<div><ul><li>구글이 2026년 한 해 동안 소개한 <strong>AI 활용 팁과 프롬프트 70가지</strong>를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리</li><li>Chrome에서는 반복해서 쓰는 프롬프트를 <a href=\"https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Skills</strong></a>에 저장해 여러 탭에 적용하고, Sheets에서는 웹에서 조사한 자료로 최대 3,000개 셀을 한 번에 채우고 셀별로 출처 확인 가능</li><li>Gemini 앱에서는 대화와 파일, 프로젝트별 지침을 노트북에 모으고, <a href=\"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Agent</strong></a>에 일정 정리와 메일 초안 작성을 맡긴 뒤 같은 대화에서 다른 질문도 가능</li><li>개발자는 Antigravity의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">/swarm</code>으로 큰 변경을 여러 에이전트에 나눠 맡기</li></ul></div>…",
+    "createdAt": "2026-12-28T00:30:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
@@ -143,77 +198,33 @@
     }
   },
   {
-    "title": "범죄나 폭력을 줄인다는 근거가 강한 11가지 전략",
-    "content": "<div><ul><li>체계적 문헌고찰 169편을 종합한 <a href=\"https://journals.sagepub.com/doi/10.1177/18911803261510978\" target=\"_blank\" rel=\"noopener noreferrer\">메타리뷰</a>에서 <strong>58개 유형 중 11개 유형</strong>은 범죄나 폭력을 줄인다는 근거가 강한 것으로 나타남</li><li>조기 예방, 가족 치료, 범죄 다발 지역에 경찰력을 집중하는 전략 등이 최고 등급을 받음</li><li><strong>치료나 지원 없이 처벌만 하는 방식</strong>은 대체로 효과가 없었고, 수감된 사람은 지역사회에서 제재를 받은 사람보다 재범이 더 잦았음</li><li>범죄 위험이 가장 높은 사람과 장소에 집중하고, 문제가 커지기 전에 해결에 나서는 전략이 더 효과적인 경향을 보임</li><li><strong>폭력을 따로 측정한 문헌고찰은 35편</strong>에 그쳐 범죄 전반의 감소 효과가</li></ul></div>…",
-    "createdAt": "2026-12-27T15:43:18.000+00:00",
-    "link": "https://news.hada.io/topic?id=39798&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
+    "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+    "content": "<div><ul><li>인스타/틱톡/유튜브/X/쓰레드/링크드인/레딧 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 <strong>자신의 제품이나 주제에 맞게 재구성</strong>하는 도구</li><li>참고 영상의 <strong>화면 구성, 전개 방식, 편집 리듬과 움직임을 분석</strong>하고 새로운 인물이나 제품, 소재를 적용해 영상을 제작</li><li>이미지 게시물은 <strong>원본의 레이아웃을 참고</strong>해 자신의 문구와 이미지로 여러 장의 카드뉴스나 캐러셀을 만들 수 있음</li><li><strong>게시물의 각 요소를 코드로 표현</strong>해 결과물과 함께 계속 수정할 수 있는 프로젝트를 제공 <ul><li>AI 에이전트와 대화를 이어가며 수정하거나 내장 편</li></ul></li></ul></div>…",
+    "createdAt": "2026-12-28T00:20:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
     }
   },
   {
-    "title": "OSAI Defense - 나를 통제하는 AI가 아닌 내가 통제하는 AI",
-    "content": "<div><ul><li>OSAI Defense는 모든 미국인이 AI를 직접 개발하고 활용할 수 있도록 <strong>가중치 공개 모델과 오픈소스 소프트웨어</strong>를 지지함</li><li>AI가 전기나 인터넷처럼 필수 인프라로 자리 잡는 상황에서 소수 기업이 AI를 장악하면 가격과 이용 규칙까지 좌우하게 됨</li><li>원격 서비스 제공자에 종속된 AI의 사용자 감시와 거짓말, 작업 방해를 막을 방법은 <strong>오픈소스뿐</strong>이라는 입장</li><li>커뮤니티 포럼에 <a href=\"https://forum.osaidefense.org/posts/g6THZWh32yjWcLeZo/toward-an-open-source-ai-bill-of-rights\" target=\"_blank\" rel=\"noopener noreferrer\">오픈소스 AI 권리장전 초안</a>을 공개하고 의견을 수렴 중</li><li>미국 연방의회와 주 의회의 <strong>AI 법안을 추적</strong>하고 유권자가 지역구 의원에게 AI 개방을 요구할 수 있도록 지원함</li></ul></div>…",
-    "createdAt": "2026-12-27T15:40:18.000+00:00",
-    "link": "https://news.hada.io/topic?id=39797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
+    "title": "Show GN: 그날 열리는 편지 - 원하는 날짜·시각에 열리는 타임캡슐 편지 토스 미니앱",
+    "content": "<div><p>토스 미니앱으로 만든 '그날 열리는 편지'입니다. 12월 31일에 새해 인사를 미리 써두고 1월 1일 0시에 열리게 해두는 식으로, 원하는 날짜와 시각을 정해 잠가 보내는 타임캡슐 편지입니다.</p><p>토스 앱에서 '그날 열리는 편지'를 검색하거나 아래 링크로 바로 열 수 있습니다.<br> https://minion.toss.im/3y2Ddal5</p><p>여는 날 정하기</p><ul><li>'새해 0시'(2027년 1월 1일 0시), '1년 뒤 지금'처럼 자주 쓸 날짜를 먼저 보여주고, 직접 날짜와 시각을 고를 수도 있습니다.</li><li>날짜를 정하면 그 시각 전에는 아무도 열어볼 수 없게 잠깁니다.</li></ul><p>쓰고 보내기</p><ul><li>받는</li></ul></div>…",
+    "createdAt": "2026-12-28T00:10:13.000+00:00",
+    "link": "https://news.hada.io/topic?id=39827&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "leeyj",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
     }
   },
   {
-    "title": "CosyAI, 조합원이 GPU 서버를 공동 소유하는 AI 셀프 호스팅",
-    "content": "<div><ul><li>CosyAI가 <strong>GPU 서버를 공동 소유</strong>하고 가중치가 공개된 AI 모델을 직접 운영할 유럽 협동조합의 출자 약정을 받기 시작함</li><li>1좌당 100유로로, 출자 좌수가 많을수록 더 큰 모델과 더 많은 API 용량을 쓸 수 있지만 <strong>의결권은 조합원당 한 표</strong></li><li>프롬프트와 문서는 유럽 데이터센터에 둔 조합원 공동 소유 서버에서 처리하며, 외부 사업자가 열람하거나 학습에 사용하지 않도록 할 계획</li><li>조합원에게 매월 채팅 약 100만 토큰을 기본 제공하고, API는 월 5.90유로 구독료에 토큰 사용료를 별도로 부과할 예정</li><li>서버 운영비는 조합원 사용료로, <strong>노후 장</strong></li></ul></div>…",
-    "createdAt": "2026-12-27T15:37:18.000+00:00",
-    "link": "https://news.hada.io/topic?id=39796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Asahi Linux, M3 맥에서도 KVM 하드웨어 가속 지원",
-    "content": "<div><ul><li>Asahi Linux 팀이 자체 커널에 패치를 적용해 <strong>M3 계열 전 기종에서 KVM으로 하드웨어 가속 가상 머신</strong>을 실행할 수 있게 됨</li><li>M5 계열 기기에서 <strong>리눅스 부팅 로고를 띄울 수 있는 초기 DeviceTree</strong>를 업스트림에 제출함</li><li>Linux 7.4에는 일부 M1 맥북에서 96kHz 오디오를 재생할 때 스피커 보호 프로그램이 비정상 종료되는 문제를 고친 패치가 반영됨</li><li>동영상 크기 조절과 색 공간 변환을 GPU 대신 <strong>전용 하드웨어 MSR</strong>에 맡길 수 있도록 Asahi의 VAAPI 래퍼에 MSR 드라이버를 연동함</li><li>트랙패드가 손바닥 접촉과 의도적인 클릭을 구별하는 정보를 </li></ul></div>…",
-    "createdAt": "2026-12-27T14:36:52.000+00:00",
-    "link": "https://news.hada.io/topic?id=39795&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "37단계와 38단계 SHA-512에서 표준 초깃값으로 첫 충돌 확인",
-    "content": "<div><ul><li>연구진이 SHA-512를 37단계와 38단계로 줄인 두 버전에서 각각 <strong>표준 초깃값으로 충돌을 처음 입증</strong>함</li><li>기존 연구에서 표준 초깃값으로 실제 충돌을 확인한 범위는 36단계까지였음</li><li>두 버전 모두에서 <strong>서로 다른 메시지가 같은 해시값을 내는 메시지 쌍</strong>을 실제로 확인함</li><li>39단계에서는 이론적 공격 복잡도를 낮췄지만, 실제 충돌은 표준 초깃값 대신 연구진이 정한 초깃값으로 확인함</li><li>이번 <a href=\"https://eprint.iacr.org/2026/3595\" target=\"_blank\" rel=\"noopener noreferrer\">연구</a>는 <strong>연산 단계를 줄인 SHA-512</strong>를 대상으로 하며, 전체 SHA-512의 충돌을 입증한 결과는 아님</li></ul><hr><h2>표준 초깃값으로 실제 충돌을 확인한 범위</h2><ul><li>SHA-512는 미국</li></ul></div>…",
-    "createdAt": "2026-12-27T14:33:52.000+00:00",
-    "link": "https://news.hada.io/topic?id=39794&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: ImageWorker – Python 없이 실행하는 로컬 AI 이미지·동영상 생성 도구",
-    "content": "<div><p>ComfyUI의 시작시 오래 걸리는 문제와 복잡한 노드 구성 없이 로컬 AI 이미지와 동영상 생성 모델을 간편하게 사용하고 싶어서 ImageWorker를 만들었습니다.</p><p>Rust + GPUI로 UI를 구현하고, stable-diffusion.cpp와 GGML CUDA를 추론 엔진으로 사용하는 Windows용 애플리케이션입니다. Python이나 PyTorch 실행 환경이 필요하지 않으며, 기존 ComfyUI 모델 폴더를 그대로 활용할 수 있습니다.</p><p><strong>주요 기능</strong></p><ul><li>이미지 생성 및 편집: FLUX.3, Qwen-Image 2.1, Z-Image, Anima, SDXL, Krea 2, MOSS-Image 등</li><li>동영상 생성: Wan 2.2, LTX 2.5, MiniM</li></ul></div>…",
-    "createdAt": "2026-12-27T14:31:15.000+00:00",
-    "link": "https://news.hada.io/topic?id=39793&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "kirinonakar",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "dav1d 1.6.0 - 1080p AV1 디코딩이 64스레드에서 약 40% 빨라짐",
-    "content": "<div><ul><li>VideoLAN이 <strong>처리할 작업이 있을 때만 스레드를 깨우도록</strong> 스케줄러를 개편한 AV1 소프트웨어 디코더 <a href=\"https://code.videolan.org/videolan/dav1d\" target=\"_blank\" rel=\"noopener noreferrer\">dav1d</a> 1.6.0 출시</li><li>1080p 영상으로 <a href=\"https://code.videolan.org/videolan/dav1d/-/merge_requests/2040\" target=\"_blank\" rel=\"noopener noreferrer\">새 스케줄러를 시험한 결과</a> <strong>64스레드에서 약 40%, 32스레드에서 약 12%</strong> 빨라졌으며 4스레드와 8스레드에서도 2~3% 향상</li><li>루프 필터 마스크 생성을 순차 처리에 가까운 엔트로피 디코딩 단계에서 병렬 처리가 가능한 복원 단계로 옮겨 다음 프레임을 더 일찍 처리할 수 있게 됨</li><li>프레임 디코딩 중 블록 정보를 저장하는 버퍼를 기존의 4분의 1로 줄이는 등 메모리 구조를 개선해 <strong>1080p에서 최대 메모리 사용</strong></li></ul></div>…",
-    "createdAt": "2026-12-27T13:38:14.000+00:00",
-    "link": "https://news.hada.io/topic?id=39791&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
+    "title": "TinyASR - 30메가 언어팩으로 웹/모바일에서 실시간 받아쓰기를 처리하는 음성 모델",
+    "content": "<div><ul><li>필요한 언어팩만 내려받고 <strong>메모리에서도 가중치를 4비트로 유지</strong>해 약 46MB의 메모리로 기기 안에서 음성을 텍스트로 변환</li><li>한국어, 영어, 일본어 등 언어와 표기 방식 75종을 38개 음성 인식 팩으로 제공하며 한국어 팩은 압축 기준 <strong>36MiB</strong></li><li>말하는 동안 현재 문장을 계속 갱신하고 녹음이 끝나면 전체 문맥을 반영해 <strong>한 번 더 인식</strong> 가능</li><li>문장부호와 단어별 타임스탬프를 붙이고 긴 녹취는 별도 소형 모델로 문단까지 자동 분리</li><li>함께 제공하는 언어 식별 모델 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">tinylid</code>는 음성 활동 감지기가 골라낸 발화 구간에서 78개 언어 판별</li><li>ARM과 x86-</li></ul></div>…",
+    "createdAt": "2026-12-28T00:10:01.000+00:00",
+    "link": "https://news.hada.io/topic?id=39826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
@@ -1438,17 +1449,6 @@
     "site": {
       "id": "18c5b49f-4443-463f-a5a5-a6288ba3c396",
       "name": "Articles on Smashing Magazine"
-    }
-  },
-  {
-    "title": "[Korean FE Article] 코드를 읽는 방법",
-    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!XVmj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!XVmj!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 424w, https://substackcdn.com/image/fetch/$s_!XVmj!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 848w, https://substackcdn.com/image/fetch/$s_!XVmj!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 1272w, https://substackcdn.com/image/fetch/$s_!XVmj!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!XVmj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!XVmj!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 424w, https://substackcdn.com/image/fetch/$s_!XVmj!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 848w, https://substackcdn.com/image/fetch/$s_!XVmj!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 1272w, https://substackcdn.com/image/fetch/$s_!XVmj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F385bfa5b-62d4-4331-8c8e-7689f029d6bd_1672x941.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p></p><blockquote><p>글 링크: <a href=\"https://imnotadevleoper.tistory.com/395\" target=\"_blank\" rel=\"noopener noreferrer\">https://imnotadevleoper.tistory.com/395</a></p></blockquote><h2>소개</h2><p>개발자는 코드를 작성하는 것만큼이나 많은 시간을 코드를 읽는 데 사용합니다. 하지만 우리는 코드를 잘 작성하는 방법에 비해, 코드를 잘 읽는 방법에 대해서는 상대적으로 적게 고민합니다. 이 글에서는 일반적인 글과 코드가 어떻게 다른지 살펴보고, 코드를 처음부터 끝까지 순서대로 읽는 방식이 왜 비효율적인지 설명합니다.</p><p>저자는 코드를 효과적으로 이해하기 위해 <strong>전체적인 구조를 먼저 파악하고, 중요한 실행 흐름을 추적한 뒤, 세부 구현을 살펴보는 단계적인 접근 방식</strong>을 제안합니다. 모든 코드를 완벽하게 이해하려 하기보다, 현재 목적에 맞춰 어디에 집중할지 판단하는 것이 중요하다고 강조합니다.</p><p>특히 AI가 코드를 빠르게 생성하는 시대에 코드를 읽고 이해하는 능력은 더욱 중요해지고 있습니다. 평소 코드 리뷰를 하거나 익숙하지 않은 코드베이스를 분석할 때 자신의 코드 읽기 방식을 돌아보고 싶은 개발자에게 추천하는 글입니다.</p><h2>팀원들의 의견</h2><blockquote><ol><li><p>코드 리뷰를 할 때 어느 정도까지 이해해야 충분히 이해했다고 판단하시나요?</p></li><li><p>AI가 생성한 코드가 정상적으로 동작하고 테스트도 통과한다면, 이때 내부 구현은 어느정도 선까지 이해해야 할까요?</p></li></ol></blockquote><p><strong>💬. 의견 1</strong></p><p>저는 이 변경이 왜 필요한지, 어떤 흐름으로 동작하는지, 기존 기능에 어떤 영향을 주는지를 설명할 수 있으면 어느 정도 이해했다고 생각하고 연결된 흐름까지는 보려고 하는것 같아요. 요즘엔 에이전트가 잘해주긴해서 변경과 관계없는 부분은 역할과 입출력을 이해하는 정도로 두고, 동작이 예상과 다르거나 영향이 큰 부분을 자세히 보려고 하는 편입니다.</p><p>테스트가 happy path만 검증하고 있어 통과하고 있지는 않은지 엣지 케이스에 대해서 테스트하고는 있는지 확인하는 것 같아요. 내부 구현도 어떤 조건에서 상태가 바뀌고, 예외가 생겼을 때 어떻게 처리되는지까지는 이해하고 넘어가려해요. 어디서 어떤 흐름으로 동작하고 있다라는건 확실하게 이해하려 합니다.</p><p><strong>💬. 의견 2</strong></p><p>글에서도 언급했지만, 이제 AI를 활용하면 코드가 정상적으로 동작하고 테스트를 통과하도록 만드는 것 자체는 크게 어려운 일이 아닌 것 같습니다. 테스트 코드도 잘 작성하고, 실제 구현에서도 종종 저보다 더 나은 코드를 만들어내는 것 같고요. 다만 글에서 크게 공감했던 기술적인 가치관을 바탕으로 무엇이 더 나은 선택인지 판단하는 일은 여전히 사람의 몫이라고 생각합니다.</p><p>그래서 최근에는 코드 리뷰에서도 구현의 세부적인 내용보다는 기술적인 선택의 근거나 방향성을 더 주의 깊게 살펴보게 되는 것 같습니다. 반면 코드가 실제로 어떻게 구현되었는지에 대한 맥락은 점점 블랙박스처럼 받아들이게 되는 면도 있고요. 과거의 기준으로 보면 이런 방식은 분명 좋지 않은 개발 습관으로 여겨졌을 것 같습니다. 사실 지금도 이 방향이 옳다고 확신하기는 어렵습니다. 그만큼 혼란스러운 시기인 것 같아요. 그럼에도 지금은 AI를 활용해 다양한 시도를 해보고, 그 결과를 검토하며, 무엇을 받아들이고 무엇을 경계해야 할지 스스로 판단하는 경험을 쌓아가는 과정이 필요한 시기라고 생각합니다.</p><h2>목차</h2><ul><li><p>코드가 다른 이유</p></li><li><p>사람들은 코드를 잘 읽지 못합니다</p></li><li><p>제가 코드를 읽는 방법</p></li><li><p>AI가 대신 해줄 수는 없을까요?</p></li></ul>",
-    "createdAt": "2026-11-11T00:30:36.000+00:00",
-    "link": "https://kofearticle.substack.com/p/korean-fe-article-5db",
-    "author": "",
-    "site": {
-      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
-      "name": "Korean FE article"
     }
   },
   {
