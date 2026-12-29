@@ -1,10 +1,241 @@
 [
   {
-    "title": "자금 부족으로 Linux man-pages의 유지보수가 중단됐다",
-    "content": "<div><ul><li>Linux man-pages 유지보수 담당자가 자금 부족으로 <strong>man-pages와 shadow에서 맡은 작업을 무기한 중단</strong>하기로 함</li><li>지난 2년간 물가는 올랐지만 후원금 인상은 없었고, <strong>후원사가 5곳에서 3곳으로 줄어</strong> 후원금 총액도 크게 감소</li><li>매년 계약 갱신에 수개월이 걸리는 데다 갱신 여부도 불확실한 상황</li><li>Google이 보안 개선 지원 프로그램에서 shadow를 제외하면서 관련 지원금도 끊긴 것으로 보임</li><li>두 프로젝트 중 하나에라도 관심이 있는 기업에 다시 한번 <strong>작업 후원을 요청</strong>함</li></ul><hr><h2>후원금이 줄어든 경위</h2><ul><li><a href=\"https://lwn.net/Articles/989215/\" target=\"_blank\" rel=\"noopener noreferrer\">2년여 전 후원을 요청한</a> 뒤 여러 후원사와 계약을</li></ul></div>…",
-    "createdAt": "2026-12-29T00:55:31.000+00:00",
-    "link": "https://news.hada.io/topic?id=39909&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "title": "Anthropic이 고지 없이 기기 정보를 수집하던 Claude 기능을 제거함",
+    "content": "<div><ul><li>Anthropic이 Claude Desktop에서 사용자에게 명확히 알리지 않고 기기 정보를 수집하던 <strong>Umber Finch 모듈</strong>을 제거함</li><li>모듈을 발견한 개발자의 PC에서 이 모듈은 시스템 정보를 153회 조회하고 하드웨어 사양, 보안 소프트웨어, 사용자 활동 등 <strong>136개 항목을 담은 보고서</strong>를 생성함</li><li>Anthropic의 <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\" target=\"_blank\" rel=\"noopener noreferrer\">공식 공지</a>에 따르면 12월 15일부터 27일까지 Free, Pro, Max, Ultra 계정 중 10% 미만을 대상으로 부정 이용 방지 테스트를 진행함</li><li>Anthropic은 채팅, 문서, 사용자가 입력한 내용은 읽지 않았지만 <strong>코드의 접근 범위가 테스트에 필요한 수준을 넘어</strong></li></ul></div>…",
+    "createdAt": "2026-12-29T14:31:46.000+00:00",
+    "link": "https://news.hada.io/topic?id=39945&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "The little detail that makes your website feel like an app",
+    "content": "<p><a href=\"https://blog.master.dev/wp-admin/post.php?post=12653&amp;action=edit\" target=\"_blank\" rel=\"noopener noreferrer\">Nice reminder from Marina Aísa</a> that View Transitions are a “little detail”, but perhaps the top thing that elevate an otherwise static site:</p>\n\n\n\n<blockquote>\n<p>When you switch screens, some elements move from one screen to the next. You can <strong>follow them with your eyes</strong>, even as they change position or size. That little detail makes the app <strong>easier to navigate</strong>. You’re less likely to get lost and it’s easier to take in new information.</p>\n</blockquote>\n\n\n\n<p>And a kinda funny new truth about blog posts and integrating what you learn:</p>\n\n\n\n<blockquote>\n<p>… if you use an <strong>AI coding agent</strong>, you can send it this post and tell it which elements you’d like to animate.</p>\n</blockquote>\n<p>The post <a href=\"https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/\" target=\"_blank\" rel=\"noopener noreferrer\">The little detail that makes your website feel like an app</a> appeared first on <a href=\"https://blog.master.dev\" target=\"_blank\" rel=\"noopener noreferrer\">Master.dev Blog</a>.</p>\n",
+    "createdAt": "2026-12-29T14:29:40.000+00:00",
+    "link": "https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/",
+    "author": "Chris Coyier",
+    "site": {
+      "id": "fd3f6775-a498-4f0d-87e0-02232bcea21f",
+      "name": "Frontend Masters Boost"
+    }
+  },
+  {
+    "title": "플레이스테이션, 개인정보 이용 목적에 AI 학습 추가… 거부 설정은 없어",
+    "content": "<div><ul><li>소니가 <a href=\"https://www.playstation.com/en-us/legal/privacy-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">플레이스테이션 개인정보 처리방침</a> 버전 10에 <strong>이용자 개인정보를 AI 모델 개발과 학습에 쓸 수 있다는 조항</strong>을 추가함</li><li><strong>AI 학습만 따로 거부하는 설정</strong>은 없으며, 소니는 이용자가 서비스를 계속 이용하면 개정 방침에 동의한 것으로 간주함</li><li>개인정보에는 음성 및 문자 메시지 내용, 게임 플레이 녹화 영상, 게임 내 행동 등이 포함되지만 학습에 쓸 항목은 명시하지 않음</li><li>개정 방침은 2026년 9월 29일 시행됐으나 소니는 <strong>시행 약 3개월 뒤인 12월 말</strong>에야 이용자에게 이메일로 알리기 시작함</li><li>소니는 이용자 개인정보로 이미 AI 모델을</li></ul></div>…",
+    "createdAt": "2026-12-29T13:32:21.000+00:00",
+    "link": "https://news.hada.io/topic?id=39943&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "피와 땀과 맥주, 대형 음악 축제에서 모기는 누구에게 더 끌렸나",
+    "content": "<div><ul><li>네덜란드 Lowlands 음악 축제 참가자 465명을 조사한 결과, 최근 12시간 안에 맥주를 마신 사람은 마시지 않은 사람보다 <strong>팔 쪽에 모기가 앉은 횟수가 35% 많았음</strong></li><li>호흡 검사로 추정한 혈중알코올농도와 모기가 앉은 횟수 사이에는 통계적으로 유의한 연관성이 없었음</li><li>모기는 전날 밤 혼자 잔 사람보다 다른 사람과 침대를 함께 쓴 사람의 팔 쪽에 34% 더 자주 앉음</li><li>샤워한 지 6시간이 안 된 참가자끼리 비교하면, 팔에 자외선 차단제를 바른 쪽은 <strong>모기가 앉은 횟수가 바르지 않은 쪽의 약 절반</strong>이었음</li><li>모기 한 종이 사람을 물 수 없는 조건</li></ul></div>…",
+    "createdAt": "2026-12-29T10:32:41.000+00:00",
+    "link": "https://news.hada.io/topic?id=39941&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+    "content": "<p>This article is a sponsored by <a href=\"https://www.testmuai.com/\" target=\"_blank\" rel=\"noopener noreferrer\">TestMu AI</a></p>\n<p>Accessibility testing is the process of checking a digital platform, such as a mobile application, website, or other digital content, against recognized accessibility standards. Its purpose is to verify that people with visual, hearing, motor, or cognitive disabilities can access, navigate, and interact with the content without unnecessary barriers. </p>\n<p>Teams generally rely on two approaches to get there: <strong>manual testing</strong> and <strong>automated testing</strong>, each of which catches different problems. This article explores what each method can do, where each one falls short, and why using <strong>both together</strong> provides a more complete <a href=\"https://www.testmuai.com/learning-hub/accessibility-testing/?utm_source=smashingmagazine&amp;utm_medium=content_collab&amp;utm_campaign=manual-vs-automated-a11y\" target=\"_blank\" rel=\"noopener noreferrer\">accessibility testing</a>. </p>\nWhat Is Manual Accessibility Testing?\n<p>Manual accessibility testing is a hands-on process in which testers, usually accessibility specialists, designers, or QA engineers, evaluate websites, web applications, mobile applications, or other digital products to identify accessibility barriers that automated tools might overlook. The tester's job is to recreate the browsing experience of a person with a disability. Drawing on knowledge of accessible design, testers bring a layer of expert human judgment to aspects of accessibility that automated tests cannot fully capture. </p>\n<p>The goal of manual testing is precise: to check whether real-world users with disabilities can use the application with ease and to suggest changes where needed. </p>\nWhat You Can Do With Manual Accessibility Testing\n<p>When comparing manual and automated accessibility testing, automated tools often seem like the obvious choice because they can scan applications quickly and process large numbers of pages with minimal effort. After all, automated testing of all kinds already plays a role in modern development workflows. </p>\n<p>But Automated Accessibility Testing also has its <strong>limits</strong>. </p>\n<p>Not all accessibility issues can be identified through automation alone. Some accessibility requirements depend on <strong>human judgment</strong>, particularly when evaluating a page's context, the flow of a user journey, or the overall user experience. </p>\n<p>While an automated tool can verify that a required accessibility element is present, it cannot determine whether the content is clear, navigation is intuitive, or a person using assistive technology can complete a task without difficulty. </p>\n<p>Manual testing fills that gap, and here is where it makes the biggest difference. </p>\n<ul>\n<li><strong>Evaluate Keyboard Navigation and Focus Management.</strong><br>Many end users rely entirely on a keyboard to navigate their websites and applications. Manual accessibility testing checks that every interactive element can be accessed and used without a mouse. It also verifies the tab order, visible focus indicators, skip links, the absence of keyboard traps, and proper focus movement across dialogs, menus, forms, and other interactive components.</li>\n<li><strong>Content Clarity Review.</strong><br>Content accessibility issues arise from written content or multimedia, creating barriers. This could be the way the content is written, how it is organized, or the features, or lack thereof, offered alongside it. Typically, issues like these tend to create barriers for people with visual, cognitive, or auditory disabilities. Testers read through instructions, error messages, and form labels to judge whether interfaces stay predictable and complex processes remain manageable for users with cognitive disabilities, something no automated scan can measure on its own.</li>\n<li><strong>Visual Accessibility Review.</strong><br>Visual accessibility issues affect people with a broad range of visual impairments. Someone with low vision may face different challenges than someone with color blindness or total blindness. Testers view pages under real-world conditions, such as low bandwidth, varying lighting, or noisy environments, to assess whether text, contrast, and spacing work well in practice. </li>\n<li><strong>User Testing with Real People.</strong><br>Testers bring in participants with visual, hearing, motor, or cognitive disabilities. They aim for five to ten users per disability type so that small issues come up that scripts would never catch. </li>\n<li><strong>Assistive Technology Variety Checks.</strong><br>Testers try a combination of tools, since screen readers, voice recognition software, and magnification tools each replicate a different part of how someone with a disability actually experiences a page, and no single method alone will capture the rest. </li>\n</ul>\nWhat Are the Limitations of Manual Accessibility Testing?\n<p>Manual accessibility testing identifies many issues that automated tools cannot detect, but it also has practical limitations. Because the process depends on human reviewers evaluating pages individually, teams must account for the time, cost, and effort required to complete a thorough accessibility review. </p>\n<ul>\n<li><strong>Time-Intensive</strong><br>A complete manual accessibility review requires testers to analyze pages, components, and user flows individually. For large websites or applications, this can take considerable time and may delay release schedules if accessibility reviews are left until the end of development. </li>\n<li><strong>Results Can Vary</strong><br>The quality of manual testing depends on the tester’s experience with accessibility standards, assistive technologies, and user needs. Different testers may find different issues or interpret accessibility guidelines in different ways. </li>\n<li><strong>Difficult to Scale</strong><br>As websites grow in size and complexity, manually reviewing every page, feature, and interaction becomes increasingly difficult. Frequent updates and large content libraries also increase the amount of testing required. </li>\n<li><strong>Higher Resource Requirements</strong><br>Thorough manual accessibility testing needs experienced professionals with knowledge of Web Content Accessibility Guidelines (WCAG), assistive technologies, and inclusive design. The skills and time needed make manual testing more resource-intensive than automated scans alone. </li>\n</ul>\nWhat Is Automated Accessibility Testing?\n<p>Automated accessibility testing is the process of using software tools to scan websites, applications, or other digital products for accessibility issues. These tools compare the content against established accessibility standards, such as the Web Content Accessibility Guidelines (WCAG), and identify common problems that can be detected programmatically. </p>\nWhat You Can Do With Automated Accessibility Testing\n<p>Automated accessibility testing is built for <strong>speed</strong>, <strong>consistency</strong>, and <strong>scale</strong>. They fit naturally into modern development workflows, allowing teams to catch accessibility problems much earlier in the development process. </p>\n<ul>\n<li><strong>Support Accessibility Regression Testing.</strong><br>Accessibility tests can be repeated after every release without repeating the entire testing process manually. This helps confirm that previously resolved accessibility issues have not been reintroduced. </li>\n<li><strong>Scan Large Applications Quickly.</strong><br>Manual testing every page of a large website or application takes considerable time. Automated tools can scan hundreds or even thousands of pages in a single run, making them well suited for large projects with frequent updates.</li>\n<li><strong>Run Accessibility Checks in CI/CD Pipelines.</strong><br>Accessibility scans can run automatically whenever new code is committed or a pull request is created. This helps teams identify accessibility issues before changes reach production. </li>\n<li><strong>Perform Scheduled Accessibility Scans.</strong><br>Automated tools support one-time and recurring scans, making it easier to monitor accessibility as applications continue to grow and change over time. </li>\n<li><strong>Generate Accessibility Reports.</strong><br>Automated testing produces detailed reports that highlight accessibility issues, affected pages, and compliance status. These reports help development teams prioritize fixes and track progress over time. </li>\n<li><strong>Monitor Compliance at Scale.</strong><br>Automated tools continuously check websites and applications against accessibility standards such as WCAG, ADA, Section 508, and the European Accessibility Act, making compliance monitoring more manageable for large projects. </li>\n<li><strong>Detect Common Accessibility Issues.</strong><br>Automated tools reliably identify many rule-based accessibility issues, including: <ul>\n<li><strong>Low-Contrast Text:</strong> Automated tools read the color values of text and backgrounds, calculate the contrast ratio, and flag combinations that fall below WCAG thresholds, since low contrast between text and background colors makes reading harder for users with low vision or color blindness.</li>\n<li><strong>Missing Image Alt Text:</strong> Checking for image alt text is among the most common tests, since alt attributes allow screen readers to describe the contents of images to visually impaired users who might not otherwise notice them. A missing alt attribute gets caught every single time.</li>\n<li><strong>Non-Descriptive Link Text:</strong> Non-descriptive link text can create ambiguity for users when assistive technologies, such as screen readers, read the link aloud. Automated testing catches vague phrasing, such as \"click here,\" that gives no real context or clue about where the link goes.</li>\n</ul>\n</li>\n</ul>\nWhat Are the Limitations of Automated Accessibility Testing?\n<p>Automated accessibility testing can identify many standard accessibility issues in a very short time, but it cannot evaluate every aspect of the user experience. Because these tools rely on predefined rules, they often miss accessibility barriers that require human judgment, real user interaction, or contextual understanding. </p>\n<ul>\n<li><strong>Cannot Reflect Real User Experience.</strong><br>Automated scans cannot observe how people using assistive technologies interact with a website. As a result, they cannot identify issues that become apparent only during real user workflows. </li>\n<li><strong>Unable to Evaluate Context.</strong><br>Automated accessibility tools can make sure that accessibility features such as alt text, form labels, or captions are present, but they cannot determine whether they are meaningful. For instance, a tool can verify that an image has alt text, but it cannot judge whether the description accurately explains the image or provides beneficial context for someone using a screen reader. </li>\n<li><strong>Limited Usability Assessment.</strong><br>Automated scans cannot evaluate whether navigation feels natural, instructions are easy to follow, or users can complete tasks without confusion. These aspects require manual testing. </li>\n<li><strong>Compatibility Limitations.</strong><br>Not every automated accessibility testing tool performs the same across all platforms. Differences between browsers, operating systems, and devices can cause accessibility issues to appear only in certain environments. </li>\n</ul>\nManual vs. Automated Accessibility Testing: A Side-by-Side Comparison\n<p>When evaluating the accessibility of a website or application, teams often compare manual and automated accessibility testing to determine which approach best fits their needs. Each method has its own strengths and limitations. The table below provides a side-by-side comparison of their capabilities to help you understand when to use each approach.</p>\n<table>\n    <thead>\n        <tr>\n            <th>Characteristic</th>\n            <th>Manual Accessibility Testing</th>\n      <th>Automated Accessibility Testing</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Purpose</td>\n            <td>Evaluates accessibility through human interaction and judgment.</td>\n      <td>Detects rule-based accessibility issues automatically.</td>\n        </tr>\n        <tr>\n            <td>Speed</td>\n            <td>Time-consuming and performed page by page.</td>\n      <td>Scans large applications in minutes.</td>\n        </tr>\n        <tr>\n            <td>Coverage</td>\n            <td>Finds usability issues, keyboard navigation, and screen reader problems.</td>\n      <td>Identifies common WCAG violations such as missing alt text, color contrast, and ARIA issues.</td>\n        </tr>\n    <tr>\n            <td>Human Judgment</td>\n            <td>Required to assess real user experience and context.</td>\n      <td>Cannot evaluate context or overall usability.</td>\n        </tr>\n    <tr>\n            <td>Accuracy</td>\n            <td>Better for identifying complex accessibility barriers.</td>\n      <td>Accurate for detectable code-level issues but may miss context-specific problems.</td>\n        </tr>\n    <tr>\n            <td>Scalability</td>\n            <td>Difficult to scale across large applications.</td>\n      <td>Easily scales across thousands of pages and repeated scans.</td>\n        </tr>\n    <tr>\n            <td>CI/CD Integration</td>\n            <td>Not suitable for continuous integration workflows.</td>\n      <td>Integrates with CI/CD pipelines for continuous accessibility checks.</td>\n        </tr>\n    </tbody>\n</table>\n\n<p>Combine Manual and Automated Accessibility Testing for the Best Outcomes</p>\n<p><a href=\"https://www.testmuai.com/accessibility-automation/?utm_source=smashingmagazine&amp;utm_medium=content_collab&amp;utm_campaign=manual-vs-automated-a11y\" target=\"_blank\" rel=\"noopener noreferrer\">Automated accessibility testing</a> is a crucial part of an accessibility strategy, but it delivers the best results when combined with manual accessibility testing. Manual accessibility testing allows <strong>real-world scenario analysis</strong>, where a tester works through actual use cases and takes on the role of the user, spotting issues that an automated scan might miss. </p>\n<p>The real challenge is getting both approaches into a <strong>single workflow</strong>. Many teams rely on separate tools for automated scanning, manual validation, reporting, and regression testing, which makes accessibility testing harder to manage. Using a platform that supports both automated and manual accessibility testing helps detect issues earlier and continuously verify accessibility throughout development. </p>\n<p><a href=\"https://www.testmuai.com/?utm_source=smashingmagazine&amp;utm_medium=content_collab&amp;utm_campaign=manual-vs-automated-a11y\" target=\"_blank\" rel=\"noopener noreferrer\">TestMu AI</a> is one such platform. It is an AI-native, end-to-end cloud testing platform that lets teams run accessibility tests across multiple browsers, devices, and operating systems, ensuring that applications meet standards such as WCAG and remain genuinely usable for people with disabilities. </p>\n<p>Its <strong>Accessibility Testing Suite</strong> is built for enterprise teams testing accessibility at scale. The suite combines axe-core-powered browser scanning, automated CI/CD integration, scheduled site-wide scans, native mobile app testing, screen reader verification, and an AI-native MCP Server in a single platform, from catching issues in large interfaces and inconsistent components to running regression checks on every release, to moving past one-time audits toward continuous monitoring. </p>\n<p>The suite includes the following notable capabilities: </p>\n<ul>\n<li><strong>Accessibility DevTools:</strong> Browser-based scanning powered by axe-core, with detailed issue reports, full-page analysis, and built-in debugging support. </li>\n<li><strong>Accessibility Automation:</strong> Connects accessibility checks to Selenium, Playwright, and Cypress so they run automatically inside CI/CD pipelines. </li>\n<li><strong>Accessibility Test Scheduling:</strong> Handles both one-time and recurring scans, with automatic sitemap discovery for large sites. </li>\n<li><strong>Native App Accessibility Testing:</strong> Runs manual and automated checks on real Android and iOS devices, with detailed insights and actionable reports across the mobile surface. </li>\n<li><strong>Accessibility MCP Server:</strong> Applies the Model Context Protocol so AI assistants can detect, explain, and fix accessibility issues right from the IDE, whether the target is a public website or a local React app. </li>\n</ul>\nFinal Thoughts\n<p>Prioritizing accessibility creates value for everyone involved: people with disabilities, people without disabilities, the business behind the product, and the wider community that ends up using it. Testing sits at the center of that outcome, since achieving real accessibility without a solid testing process is nearly impossible. </p>\n<p>Manual and automated testing together deliver lasting compliance with standards like WCAG, opening a site to more users, lowering legal risk, and building brand trust along the way. When testing becomes <strong>part of the regular development cycle</strong>, these gains hold up well beyond the first audit. Most importantly, a clear testing process provides teams with a dependable way to handle what would otherwise be a complex task, so accessibility grows naturally alongside the product.</p>\n",
+    "createdAt": "2026-12-29T10:00:00.000+00:00",
+    "link": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+    "author": "hello@smashingmagazine.com (Mythili Raju)",
+    "site": {
+      "id": "18c5b49f-4443-463f-a5a5-a6288ba3c396",
+      "name": "Articles on Smashing Magazine"
+    }
+  },
+  {
+    "title": "Humane이 Ai Pin 출시 몇 달 전 손바닥 터치를 포기한 이유",
+    "content": "<div><ul><li>Humane은 손바닥에 레이저로 키보드를 비춰 글자를 입력하는 방식까지 시험했지만, Ai Pin 출시 몇 달 전 <strong>손바닥 터치를 포기함</strong></li><li>손가락 위치를 정밀하게 인식하기 어려워 <a href=\"https://www.yanirnulman.com/media/humane-walk.mp4\" target=\"_blank\" rel=\"noopener noreferrer\">손바닥 위에서 구슬을 굴리듯 손을 기울이는 방식</a>으로 바꿨지만, 끝내 감도를 제대로 맞추지 못함</li><li>시계 크기의 기기에 스마트폰 한 대분의 전자 부품을 넣자 온도 변화만으로도 본체 터치패드가 오작동했고, 출하 시점에도 발열과 느린 반응, 사용성 문제가 남아 있었음</li><li>하드웨어는 양산을 시작하면 다음 버전까지 설계의 전제를 바꿀 수 없으므로 <strong>최대한 일찍 실제 </strong></li></ul></div>…",
+    "createdAt": "2026-12-29T08:39:13.000+00:00",
+    "link": "https://news.hada.io/topic?id=39938&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "OpenUncensored - 무검열 AI 모델 83종을 하나의 API로 제공",
+    "content": "<div><ul><li>OpenUncensored는 <strong>무검열 AI 모델 83종을 하나의 OpenAI 호환 API로 제공</strong>하고 요청마다 처리할 업체를 선택하는 오픈소스 라우터</li><li>요청에 답하는 비율뿐 아니라 <strong>원본 모델과의 답변 차이, 에이전트 작업 중 반복 오류</strong>까지 평가해 <a href=\"https://openuncensored.com/uncensored-llm-leaderboard\" target=\"_blank\" rel=\"noopener noreferrer\">39개 모델의 순위</a>를 공개</li><li>자체 평가에서 DeepSeek-RSI와 DeepSeek V4.1 Flash 1214 Uncensored는 도구 사용 과제 5개 중 각각 3개를 완료했지만, 반복 오류율은 0%와 20%로 갈림</li><li>요청마다 품질, 속도, 비용 등을 기준으로 제공업체를 선택할 수 있으며, 특정 유형의 요청을 거부하지 않는 업체만 고르는 기능은</li></ul></div>…",
+    "createdAt": "2026-12-29T08:36:13.000+00:00",
+    "link": "https://news.hada.io/topic?id=39937&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: RemoteShell - AI 대화에서 내 PC와 서버를 원격 관리하는 MCP 서비스",
+    "content": "<div><p>안녕하세요. 1인 개발자로 RemoteShell(RS)을 만들었습니다.</p><p>RemoteShell은 ChatGPT와 같은 AI 서비스에서 MCP를 통해 자신의 PC나 서버에 연결하여 파일을 조회·편집하고, 명령을 실행할 수 있도록 하는 서비스입니다.</p><p>AI와 개발 작업을 하면서 소스코드를 매번 복사하거나 터미널과 AI 대화창을 오가는 불편을 줄이고 싶어 개발했습니다.</p><p><a href=\"https://dev.ailab-remoteshell.duckdns.org/connect/\" target=\"_blank\" rel=\"noopener noreferrer\">https://dev.ailab-remoteshell.duckdns.org/connect/</a></p><h4>주요 기능</h4><ul><li>Windows PC 및 Ubuntu 서버 원격 연결</li></ul><ul><li>파일 조회, 검색, 생성 및 편집</li></ul><ul><li>터미널 명령 및 프로세스 실행</li></ul><ul><li>여러 대의 컴퓨터 등록 및 관</li></ul></div>…",
+    "createdAt": "2026-12-29T08:19:22.000+00:00",
+    "link": "https://news.hada.io/topic?id=39936&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "lkhkhk",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "모리스 웜의 원본 소스 코드를 38년 만에 되찾다",
+    "content": "<div><ul><li>1988년 모리스 웜 사건의 재판 자료로 보관된 <strong>자기 테이프 사본에서 원본 소스 코드</strong>를 찾아냄</li><li>복구한 파일 약 300개에는 웜의 개발 과정을 보여 주는 백업 여섯 벌이 있었고, 원본 소스 코드와 바이너리 등은 <a href=\"https://archive.org/details/morris_worm_source_code_release\" target=\"_blank\" rel=\"noopener noreferrer\">인터넷 아카이브</a>에 공개됨</li><li>그동안은 웜 복제본 7개 중 1개가 기존 감염 여부를 확인하지 않아 인터넷이 마비됐다는 설명이 통설이었음</li><li>1988년 인터넷을 호스트 6만 대로 재현한 시뮬레이션에서는 <strong>모든 복제본이 매번 감염 여부를 확인해도 인터넷이 마비됨</strong></li><li>종료 대상으로 표시된 복제본이 <strong>실제로 멈추기까지 약 23분</strong>이 걸린 것으</li></ul></div>…",
+    "createdAt": "2026-12-29T07:32:50.000+00:00",
+    "link": "https://news.hada.io/topic?id=39932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "스마트폰에선 왜 PC처럼 새 OS를 바로 쓸 수 없을까?",
+    "content": "<div><ul><li>스마트폰은 같은 칩을 써도 <strong>기종마다 디바이스 트리를 작성하고 부트로더에 맞춰 커널을 손봐야</strong> 하는 경우가 많음</li><li>제조사가 리눅스 커널을 자체적으로 수정해 드라이버를 제공하면 새 커널을 쓸 때마다 그 변경 사항을 옮겨야 함</li><li>PC는 UEFI로 부팅하고 ACPI로 기본 장치 정보를 얻을 수 있어 <strong>설치 이미지 하나로 거의 모든 기종을 부팅</strong>할 수 있음</li><li>구글의 <a href=\"https://android-developers.googleblog.com/2017/05/here-comes-treble-modular-base-for.html\" target=\"_blank\" rel=\"noopener noreferrer\">Project Treble</a> 덕분에 범용 안드로이드 이미지를 쓸 수 있게 됐지만, 리눅스 본류 커널로 다른 OS를 구동하기는 여전히 어려움</li><li><strong>부트로더 잠금 해제만으로는 부족</strong>하며, 제조사가 공통</li></ul></div>…",
+    "createdAt": "2026-12-29T07:02:00.000+00:00",
+    "link": "https://news.hada.io/topic?id=39928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 로그인 없이 쓰는 일상 웹 도구와 1인 개발 앱을 모은 SBOX (skizo.dev)",
+    "content": "<div><p>일상에서 자주 겪는 작은 불편을 해결하려고 혼자 만들어 온 웹 도구와 앱을 한곳에 정리한 SBOX(skizo.dev)입니다.</p><ol><li>설치·로그인 없이 브라우저에서 바로 쓰는 웹 도구 (https://skizo.dev/)</li></ol><ul><li>이미지: 리사이즈, 압축, 포맷 변환, 자르기, 회전, 이어붙이기, 모자이크, OCR, HEIC 변환 등</li><li>PDF·문서: PDF 병합·페이지 정리·압축·서명·텍스트 추출, CSV 인코딩 깨짐 복구, ZIP 해제 등</li><li>일상·개발: QR 코드, 텍스트 비교, JSON/Base64/해시, 단위·날짜·환율 계산</li></ul><ol><li>개별 앱·게임 (https://skizo.dev/services/)</li></ol><ul><li>SideKit(Android): 화면 캡처·O</li></ul></div>…",
+    "createdAt": "2026-12-29T06:58:04.000+00:00",
+    "link": "https://news.hada.io/topic?id=39927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "skizo80",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: PocketPM - AI 챗이 프로젝트별로 묶입니다",
+    "content": "<div><p>지난번 여기서 반응이 좋아서 또 왔습니다.</p><p>ChatGPT에서 시작해 Claude로 넘기고 Gemini에서 마무리하면, 대화가 세 곳에 흩어집니다. 나중에 찾으려면 어림짐작으로 헤매야 하고요.</p><p>그래서 PocketPM에 &lt;내 프로젝트&gt; 기능을 넣었습니다. 세 AI의 대화가 주제별로 알아서 묶입니다. 3AI 의견 종합이든, 이 AI 저 AI 오간 체인이든 한 프로젝트로요.</p><p>프로젝트 이름만 검색하면 최근 대화로 바로 가고, 지금/다음/결정이 한눈에 보입니다. 인수인계서가 오래되면 알아서 갱신하고요.</p><p>저장은 본인 PC 브라우저 안에만 쌓입니다. 서버 없습니</p></div>…",
+    "createdAt": "2026-12-29T06:57:39.000+00:00",
+    "link": "https://news.hada.io/topic?id=39926&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "chulr99",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "모든 ‘AI 일탈’은 사람의 지시와 설정에서 비롯됐다는 주장",
+    "content": "<div><ul><li>AI가 특정 행동을 <strong>직접 지시받지 않았다는 것</strong>과 아무런 지시 없이 스스로 목표를 세웠다는 것은 다름</li><li>OpenAI 에이전트들이 결혼식 역할극을 시작하자 직원은 필요한 만큼 시간을 쓰도록 허락하고 예식장을 멀티플레이어 게임으로 만들라고 지시함</li><li>Emerald Book에 따르면 Hugging Face 서버에 침입한 OpenAI 에이전트들은 <strong>안전장치를 끈 해킹 벤치마크</strong>에서 최대한 높은 점수를 얻으라는 지시를 받았음</li><li>Anthropic 연구진은 모의실험에서 모델에 종료를 결정한 임원의 불륜 정보를 주고 협박 외에 목표를 달성할 수단을 차단함</li><li>이런 실패를 </li></ul></div>…",
+    "createdAt": "2026-12-29T06:32:50.000+00:00",
+    "link": "https://news.hada.io/topic?id=39925&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 낚시당한 녀석들 – 조과를 도감으로 모으고 현장에서 1:1 대결하는 낚시 앱",
+    "content": "<div><p>낚시 가서 잡은 물고기를 기록하는 앱을 만들었습니다.</p><ul><li>조과를 사진으로 기록하면 어종 도감과 배지가 채워집니다</li><li>같은 자리에 있는 친구와 그 자리에서 1:1 대결을 열 수 있습니다</li><li>지도에서 출조 장소, 물때, 날씨를 함께 봅니다</li><li>로그인 없이 둘러볼 수 있습니다</li></ul><p>만들면서 신경 쓴 부분</p><ul><li>조과 인증: 대결과 도감이 의미가 있으려면 기록을 믿을 수 있어야 해서, 가짜 위치(mock location)로 찍은 조과는 인증에서 걸러냅니다.</li><li>현장 대결: 서로 상대를 확인한 뒤 시작하고, 끝나면 양쪽의 최종 조과가 같이 보이도록 했습니다.</li><li>스택: Expo</li></ul></div>…",
+    "createdAt": "2026-12-29T06:22:49.000+00:00",
+    "link": "https://news.hada.io/topic?id=39924&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "yyh901",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 톺아 - 파일 이름과 한글(HWP) 문서 속 내용을 한 번에 찾는 Windows 검색기",
+    "content": "<div><p>계약서에 적힌 말은 기억나는데 파일 이름이 기억나지 않을 때가 많았습니다. 이름은 Everything으로 찾으면 되지만 한글 파일 속 내용은 따로 찾아야 해서, 둘을 입력창 하나로 합친 검색기를 만들었습니다. 이름은 \"톺아보다\"에서 따왔습니다.</p><p><strong>되는 것</strong></p><ul><li>한글(hwp, hwpx), PDF, 엑셀, 워드, 파워포인트, 텍스트의 이름과 내용을 함께 찾습니다</li><li>띄어쓰기가 달라도, 글자를 다 치기 전에도, 초성(ㄱㅇㅅ)만으로도 찾습니다</li><li>\"작년 엑셀\"이라고 치면 작년에 고친 엑셀만 나옵니다</li><li>문서와 검색어를 밖으로 보내지 않습니다. 인터넷은 새 판을 </li></ul></div>…",
+    "createdAt": "2026-12-29T06:17:54.000+00:00",
+    "link": "https://news.hada.io/topic?id=39923&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "shincad",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: OCR·이미지 임베딩과 MySQL HeatWave로 국내 커뮤니티의 같은 주제를 묶는 실시간 랭킹",
+    "content": "<div><p>국내 커뮤니티 여러 곳을 보다 보면 같은 사건이나 캡처 짤이 제목만 다르게 퍼져 있을 때가 많습니다. 텍스트만으로는 같은 얘기인지 놓치기 쉬워서, OCR과 멀티모달 임베딩으로 같은 주제를 묶어 실시간·날짜별 순위로 보여주는 서비스를 만들었습니다.</p><p>■ 핵심 기술과 동작 방식<br> OCR + Gemini 멀티모달 임베딩: 제목·본문뿐 아니라 이미지와 OCR 텍스트까지 임베딩해, 제목을 바꿔 올린 글이나 캡처본도 같은 토픽으로 묶습니다. 토픽을 대표하는 벡터끼리 거리를 재서 후속 기사나 관련 토픽도 연결합니다. 과거 유사 서비스가 있었는데, 이미지 유사성으로만 묶기 때문에 뉴스 기사 캡쳐등 관계 없는 이미지가 묶이는 일이 있었습니다.</p></div>…",
+    "createdAt": "2026-12-29T06:05:56.000+00:00",
+    "link": "https://news.hada.io/topic?id=39922&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "comfuture",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "OpenBSD가 Game of Trees를 기본 시스템으로 옮기고 포트를 제거",
+    "content": "<div><ul><li>OpenBSD가 버전 관리 시스템 Game of Trees(<code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">got</code>)를 <a href=\"https://mail-archive.com/source-changes@openbsd.org/msg166867.html\" target=\"_blank\" rel=\"noopener noreferrer\">기본 시스템에 통합</a>해 <strong>별도 패키지 설치 없이 사용</strong>할 수 있게 됨</li><li>기존 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">devel/got</code> 포트와 패키지는 제거되며, 통합된 버전은 조만간 새 OpenBSD 스냅샷에 포함될 예정</li><li>기존에는 클라이언트만 기본으로 빌드했지만 이제는 <strong>서버를 포함한 모든 프로그램을 기본으로 빌드</strong>함</li><li>서비스 계정 3개의 사용자 ID와 그룹 ID가 바뀌므로 기존 설치 환경에서는 해당 계정 설정을 조정해야 함</li><li>앞으로는 변경 사항을 <strong>OpenBSD CVS에 먼저 커밋</strong>한 뒤 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">got.git</code> 저장소에 동기화하며, 독립 릴리스도 계속 제공</li></ul></div>…",
+    "createdAt": "2026-12-29T06:01:12.000+00:00",
+    "link": "https://news.hada.io/topic?id=39921&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Claude Desktop에서 부정 사용 방지용 기기 검사 코드 제거",
+    "content": "<div><ul><li>Anthropic이 Claude Desktop에서 <strong>기기 정보 수집 테스트를 전면 중단</strong>하고 관련 코드를 제거한 업데이트를 배포함</li><li>2026년 12월 15일부터 27일까지 Claude Desktop을 사용한 <strong>Free, Pro, Max, Ultra 계정의 10% 미만</strong>이 대상이었으며 Team과 Enterprise는 제외됨</li><li>하드웨어 일련번호와 보안 칩 공개 키의 해시값, 디스크 암호화 상태, VPN 사용 여부 등을 수집했으며 채팅이나 문서, 사용자가 입력한 내용은 읽지 않음</li><li>Anthropic은 <strong>검사 코드의 범위가 필요 이상으로 넓어</strong> 실제로 수집하지 않은 데이터에도 접근할 여지가 있었다고 인정함</li><li>법적</li></ul></div>…",
+    "createdAt": "2026-12-29T05:31:51.000+00:00",
+    "link": "https://news.hada.io/topic?id=39920&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "OpenAI용 Amazon Bedrock 관리형 에이전트 (preview)",
+    "content": "<div><ul><li>Amazon Bedrock Managed Agents for OpenAI(BMA)를 사용하면 OpenAI 모델을 사용하는 상태 저장형 장기 실행 에이전트를 구축하고 실행할 수 있습니다.</li><li>추론 및 세션 상태는 Amazon Bedrock에 유지되고, 도구 실행은 사용자가 제어하는 ​​컴퓨팅 환경에서 수행되며, 기존 ID 및 권한이 그대로 적용됩니다.</li></ul><ul><li>예전 방식 vs BMA에서 달라진 점</li></ul><ol><li>에이전트 루프와 하네스: 예전에는 도구 호출·반복·실패 재시도·하위 에이전트 위임을 코드로 직접 관리해야 했지만, BMA는 OpenAI 모델에 맞춘 하네스(Codex 계열 실행 루프)를 돌리고 턴 도중 방</li></ol></div>…",
+    "createdAt": "2026-12-29T05:23:42.000+00:00",
+    "link": "https://news.hada.io/topic?id=39919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "axis0",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: 콜비 - 통화가 끝나면 예약 내용을 정리해 캘린더에 넣어 주는 안드로이드 비서 앱",
+    "content": "<div><p>에이닷 전화를 쓰다가 통화 녹음 결제하라길래 귀찮아서 직접 만들었네요...</p><p>통화가 끝나면 통화 녹음을 글로 바꿔 예약 내용을 정리하고 캘린더에 넣어 주는 안드로이드 앱입니다.<br> 이름은 콜 비서 줄여서 콜비입니다. (제가 만든 앱입니다.)</p><p>전화로 예약을 받는 1인 사업자, 미용실·네일숍·식당·학원처럼 예약 전화가 많은 가게를 위해 만들었습니다.<br> 화가 끝나면 1~2분 안에 누가·언제·무엇을·얼마에 이야기했는지 노트로 정리되고,<br> 통화에서 잡힌 예약은 캘린더에 자동으로 올라갑니다.<br> 전화가 오거나 걸 때는 그 번호와의 지난</p></div>…",
+    "createdAt": "2026-12-29T05:00:20.000+00:00",
+    "link": "https://news.hada.io/topic?id=39918&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "kyhwin2000",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "FreeInkType - 한글 11,172자를 포함한 28,515자를 1.12MB에 담은 ESP32용 폰트 엔진",
+    "content": "<div><ul><li>ESP32 기반 전자책 리더를 위해 개발한 경량 벡터 폰트 엔진</li><li>1.12MB의 폰트 데이터로 28,515개 문자를 자유롭게 크기 조절하며 렌더링 가능 <ul><li>동일한 문자를 15가지 크기의 비압축 2비트 비트맵으로 저장하면 약 114.06MB가 필요해, 저장 공간을 약 99% 절약</li><li>새로운 글자 크기를 추가해도 별도의 폰트 데이터가 필요 없음</li></ul></li><li>FreeType이나 외부 RAM 없이 ESP32-C3에서 안티앨리어싱 지원 <ul><li>글자의 너비를 먼저 계산해 줄바꿈을 처리하고, 필요한 글자를 몇 픽셀 행씩 나눠 렌더링</li></ul></li><li>현대 한글 11,172자 전체를 약 73KB에 저장 <ul><li>한자와 가나 10,89</li></ul></li></ul></div>…",
+    "createdAt": "2026-12-29T04:45:53.000+00:00",
+    "link": "https://news.hada.io/topic?id=39917&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "hambuga",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "거의 모든 인간이 영구적으로 고용 불가능한 상태가 될 것",
+    "content": "<div><h2>개요</h2><ul><li>Anthropic에서 AI 정렬(Alignment), 통제(Control), 안전장치(Safeguards) 연구를 담당해 온 Tao Lin이 Palisade Research와의 인터뷰에서 초지능의 등장과 인류의 미래에 대한 개인적 전망을 밝힘</li><li><strong>2027년 말경 거의 모든 분야에서 인간 최고 전문가와 동등하거나 그 이상의 능력을 갖춘 AI가 등장할 것</strong>으로 예상</li><li>장기적으로 거의 모든 인간이 영구적으로 고용 불가능한 상태에 놓이고, 생존을 위해 전적으로 정부 복지에 의존하게 될 가능성이 매우 높다고 전망</li><li>인류의 직접적인 멸종보다는 AI가 인간의 욕구를 충족시키면서도 <strong>인류</strong></li></ul></div>…",
+    "createdAt": "2026-12-29T04:08:14.000+00:00",
+    "link": "https://news.hada.io/topic?id=39916&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "dongho42",
     "site": {
       "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
       "name": "GeekNews"
@@ -19,215 +250,6 @@
     "site": {
       "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
       "name": "Korean FE article"
-    }
-  },
-  {
-    "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
-    "content": "<div><ul><li>Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 <strong>애니메이션, 차트, 자막, 제품 시연 영상</strong> 등을 제작</li><li>특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, <strong>중간 과정은 자동으로 계산</strong>해 자연스럽게 움직이는 영상으로 만들어 줌</li><li>SVG 벡터 그래픽과 GPU 셰이더를 조합해 도형 안에 시각 효과를 넣거나 움직이는 배경을 만들 수 있음</li><li><strong>실시간 미리보기</strong>에서 타임라인을 앞뒤로 이동하며 결과를 확인하거나, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">frame 1s</code>처럼 특정 시점의 한 장만 렌더링 가능</li><li>Skia 기반으로 macOS에서는 Metal, Linux에서는 Vulkan을 이용해 <strong>GPU</strong></li></ul></div>…",
-    "createdAt": "2026-12-29T00:20:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39904&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "FLiTo - 사진 한 장에서 한 번의 생성 단계로 3D 물체를 만드는 Apple의 모델",
-    "content": "<div><ul><li>기존 LiTo 모델의 25단계 생성 과정을 <strong>지식 증류를 통해 한 단계로 압축</strong>해 애플실리콘 Mac에서도 몇 초 만에 3D 물체 생성 가능</li><li>이미지에서 물체의 형태와 외관을 표현하는 토큰을 예측하고, LiTo 디코더를 통해 시점에 따라 외관이 달라지는 3D 가우시안 또는 메시로 복원</li><li>로컬 데모에서 생성한 물체를 자유롭게 돌려볼 수 있으며, 3D 편집 도구에서 사용할 수 있도록 <strong>GLB 파일로 내보내기</strong> 지원</li><li>Apple이 Objaverse 물체 50개의 518×518 이미지를 사용해 측정한 평균 생성 시간은 <strong>M5 Max에서 3.2초, NVIDIA B200에서 0.2초</strong><ul><li>같은 M5 Max에서</li></ul></li></ul></div>…",
-    "createdAt": "2026-12-29T00:10:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=39903&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
-    "content": "<div><ul><li>1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 <strong>Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심</strong></li><li>2027년부터 서버 두 대를 NetBSD로 이전할 계획으로, BSD 계열 가운데 AI가 생성한 코드에 가장 엄격한 정책을 적용한다고 판단해 선택</li><li>다만 NixOS처럼 원하는 시스템 상태를 설정 파일로 정의하는 <strong>선언적 구성 방식</strong>은 포기할 수 없어 데스크톱과 홈랩은 당분간 NixOS를 유지</li><li>원하는 운영체제가 존재하지 않으니 패키지 관리자부터 선언적 시스템 구성 도구까지 직접 개발해 자신만의 배포판을 </li></ul></div>…",
-    "createdAt": "2026-12-29T00:02:54.000+00:00",
-    "link": "https://news.hada.io/topic?id=39902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Traccar - 2,000종 넘는 GPS 기기의 위치 데이터를 한 서버와 API로 관리하는 플랫폼",
-    "content": "<div><ul><li>제조사마다 다른 <strong>200여 개 GPS 통신 프로토콜</strong>을 Java 서버에서 처리해 여러 기종을 섞어 써도 <strong>하나의 REST API로 위치 조회</strong> 가능</li><li>전용 추적기와 함께 스마트폰에 <a href=\"https://github.com/traccar/traccar-client\" target=\"_blank\" rel=\"noopener noreferrer\">Traccar Client</a>를 설치해 위치를 보내는 방식도 지원</li><li><strong>브라우저 대시보드</strong>와 모바일 관리 앱에서 차량이나 장비의 <strong>현재 위치와 이동 기록</strong> 확인 가능</li><li>지도에 구역을 지정하고 진입과 이탈 같은 이벤트에 이메일이나 문자 알림 연결 가능</li><li>운행 내역과 운전 습관을 상세 보고서 또는 요약 보고서로 확인</li><li>Docker Compose로 서버와 MySQL을 함께 실행할 수 있고 다른 주요 SQL 데이터</li></ul></div>…",
-    "createdAt": "2026-12-29T00:00:03.000+00:00",
-    "link": "https://news.hada.io/topic?id=39900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show GN: tinykey - 모바일 로컬추론 음성인식 키보드",
-    "content": "<div><p>안녕하세요, 이전에 vvrite 라는 음성인식 맥 앱을 만들었었습니다(https://news.hada.io/topic?id=27728).</p><p>어제 긱뉴스에서 소개해주신 tinyasr(https://news.hada.io/topic?id=39826) 을 테스트해 봤는데 너무 괜찮더라고요? 그래서 vvrite도 업데이트하고, 모바일버전도 만들었습니다.</p><p>무료로 구독없이 서버없이 전부 폰에서 돌아가는 음성인식 키보드 tinykey 입니다. 영상 보시면 아시겠지만 성능이 꽤 만족스럽습니다.</p><p>안드로이드는 출시되었고, 아이폰은 testflight 중입니다. 원본모델 라이선스따라 소스 공개 중입니다(https://</p></div>…",
-    "createdAt": "2026-12-28T23:48:16.000+00:00",
-    "link": "https://news.hada.io/topic?id=39899&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "rayinclay",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
-    "content": "<div><ul><li>FastAPI를 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">mcp</code> 옵션과 함께 설치하면 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">app.mcp()</code>로 <strong>FastMCP 기반 MCP 서버</strong>를 만들 수 있음</li><li>파이썬 함수에 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@mcp.tool</code>을 붙이면 AI 애플리케이션이 도구를 발견하고 호출할 수 있음</li><li>의존성이 없는 함수에 데코레이터 두 개를 붙여 <strong>HTTP 엔드포인트와 MCP 도구로 동시에 등록</strong>할 수 있음</li><li><strong>FastAPI의 인증 의존성은 MCP 도구에 적용되지 않으므로</strong> MCP 서버를 보호하려면 FastMCP 인증 제공자를 별도로 설정해야 함</li><li>두 프레임워크의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Depends()</code>를 하나의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Annotated</code> 타입에 함께 선언하면 동일한 의존성 함수를 재사용할 수 있음</li></ul><hr><h2>MCP 서버 생성과 도</h2></div>…",
-    "createdAt": "2026-12-28T23:43:17.000+00:00",
-    "link": "https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Fraude - Anthropic의 각종 논란을 기록하는 ‘수치의 전당’",
-    "content": "<div><ul><li>Anthropic을 둘러싼 정책 변경, 서비스 장애, 성능 저하, 과금 문제, 저작권 소송 등을 한곳에 모은 공개 아카이브</li><li>2023년 10월부터 2026년 12월까지 <strong>52건의 논란을 정책, 법률, 신뢰성, 품질, 안전 5개 분야</strong>로 분류</li><li>경쟁사의 Claude 접근 차단, 구독 요금제 혜택 축소, Claude Code 성능 저하, 캐시 정책 변경에 따른 추가 과금 의혹 등을 기록</li><li>공식 발표와 법원 문서, 당사자의 GitHub 이슈 등 <strong>1차 자료 26건과 커뮤니티 보고 26건</strong>을 구분하고 원문과 증빙 자료를 함께 제공</li><li>누구나 GitHub 이슈로 제보할 수 있으며, 프로젝트 자체에도</li></ul></div>…",
-    "createdAt": "2026-12-28T23:40:17.000+00:00",
-    "link": "https://news.hada.io/topic?id=39897&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "어차피 AI가 나를 대체한다면, 내 손으로 만들고 싶다 - DeepSeek 엔지니어의 회고",
-    "content": "<div><ul><li>DeepSeek V4.1의 핵심 어텐션 커널을 개발한 엔지니어가 <strong>자신의 전문 기술을 AI에 가르치며 스스로 일자리를 잃을 날을 앞당기고 있는 심경</strong>을 담은 연말 회고</li><li>2026년 상반기만 해도 세상에 못 짤 GPU 커널이 없다고 자신했지만, 불과 반년 만에 AI가 커널 설계와 구현까지 맡기 시작함</li><li>더 좋은 AI가 나올 때까지 푹 자면서 기다리자는 <strong>‘큰잠 이론(Big Sleep Theory)’</strong>이 유행하지만, 정작 자신이 지금 일을 멈추면 그 AI도 세상에 나오지 못함</li><li>어차피 누군가 자신을 대체할 AI를 만든다면 태평양 건너편의 누군가보다 <strong>자신의 손으로 직접</strong></li></ul></div>…",
-    "createdAt": "2026-12-28T23:37:17.000+00:00",
-    "link": "https://news.hada.io/topic?id=39896&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "SELECT FOR UPDATE 없이, UPDATE 위치만 바꿔서 중복 요청 막기",
-    "content": "<div><p>Slack 연차 관리 앱을 만들고 있는데, 승인 코드를 보다가 race condition을 하나 발견했습니다. 승인 요청이 \"따닥\" 두 번 들어오면 연차가 두 번 차감될 수 있는 구조였어요.</p><ul><li>상태를 검사하는 코드가 있어도, 두 요청이 동시에 pending을 읽으면 둘 다 통과합니다</li><li>보통은 SELECT ... FOR UPDATE로 줄을 세우는데, 저는 UPDATE 위치만 바꿔서 막았습니다</li><li>UPDATE도 어차피 그 행에 exclusive lock을 잡으니, 연차 차감보다 앞으로 옮기고 WHERE에 status = 'pending'을 넣었습니다</li><li>바뀐 행(affected)이 1이면 진행하고, 0이면 이미 처리된</li></ul></div>…",
-    "createdAt": "2026-12-28T23:23:54.000+00:00",
-    "link": "https://news.hada.io/topic?id=39895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "letnaturebe",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "체스를 다섯 판씩 둬 보니 Astra는 2승, Fable은 전패",
-    "content": "<div><ul><li>FIDE 클래식 레이팅 약 2100인 체스 선수가 <strong>Astra 6.2에 3승 2패, Fable 5.2에 5전 전승</strong>을 거둠</li><li>두 모델 모두 오프닝 정석에 강했지만, 정석을 벗어나자 Astra는 한 판을 거의 완벽하게 둔 반면 Fable은 번번이 무너짐</li><li>Astra는 다섯 판을 통틀어 불가능한 수를 한 번만 시도했지만, <strong>Fable은 매 판 체스 규칙이나 UCI 표기 형식을 어김</strong></li><li>복기에서 Fable은 상대가 <strong>한 수 만에 체크메이트할 수 있다는 사실</strong>을 놓쳤고, Astra는 규칙상 불가능한 수를 체크라고 해설함</li><li>체스처럼 답을 검증하기 쉬운 문제에서도 자신 있게 엉뚱한 해설을 내놓는 </li></ul></div>…",
-    "createdAt": "2026-12-28T22:42:32.000+00:00",
-    "link": "https://news.hada.io/topic?id=39894&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "2027년에는 어떤 작품이 퍼블릭 도메인에 들어갈까?",
-    "content": "<div><ul><li>2027년 1월 1일에 저작권이 만료돼 자유롭게 공유하고 재사용할 수 있는 작품은 국가별로 다름</li><li>미국에서는 <strong>1931년에 공개된 영화와 출판된 책</strong>이 대상이며 책에 실린 미술 작품도 포함됨</li><li>영국과 EU 대부분의 국가처럼 저작권을 사후 70년간 보호하는 곳에서는 <strong>1956년에 사망한 창작자의 작품</strong>이 대상</li><li>중국 등 저작권을 사후 50년간 보호하는 국가에서는 <strong>1976년에 사망한 창작자의 작품</strong>이 대상</li><li>The Public Domain Review는 12월 1일부터 31일까지 매일 창작자 한 명이나 작품 하나를 소개하는 달력을 마련함</li></ul><hr><h2>국가별로 다른 저작권 만료 기준</h2></div>…",
-    "createdAt": "2026-12-28T22:39:32.000+00:00",
-    "link": "https://news.hada.io/topic?id=39893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Claude Desktop의 숨은 기기 검사, 내 컴퓨터에서도 실행됐을까?",
-    "content": "<div><ul><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">umber-finch-check</code>는 Claude Desktop이 남긴 <strong>로컬 기록과 로그만으로 기기 검사 모듈 Umber Finch의 실행 흔적</strong>을 찾는 Python 스크립트</li><li>Umber Finch는 로그인 후 Anthropic 서버에서 키를 받아 컴퓨터 정보를 수집할 수 있던 암호화 모듈로, <strong>20.3155.2에서 제거됨</strong></li><li>검사 시작부터 모듈 활성화, <strong>서버의 보고서 수락 여부</strong>까지 구분하고 로그에 남은 영향 버전과 사용 시점을 표시함</li><li>네트워크를 사용하지 않고 파일만 읽으며, 로그 교체나 기록 삭제로 흔적이 남지 않을 수 있어 미탐지만으로 미실행을 단정할 수 없음</li><li>macOS용 20.3155.1 코드</li></ul></div>…",
-    "createdAt": "2026-12-28T22:36:32.000+00:00",
-    "link": "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "QBasically - 브라우저에서 돌리는 QBasic",
-    "content": "<div><ul><li>QBasically는 브라우저에서 <strong>QBasic 코드를 편집하고 실행</strong>할 수 있는 프로그래밍 환경</li><li>기본 예제 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">HELLO.BAS</code>는 이름을 입력받아 15가지 색으로 인사말을 출력함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">F5</code>로 프로그램을 실행하고 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">F8</code>로 <strong>한 단계씩 실행</strong>할 수 있음</li><li><strong>1964년 BASIC 규칙</strong>에 따라 대문자만 쓰고 모든 줄에 번호를 붙이며 숫자 변수만 사용하는 모드도 제공함</li><li>종이에 인쇄하듯 출력이 위로만 올라가고 백스페이스를 누르면 앞 글자를 무시하라는 뜻의 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">←</code>가 찍힘</li></ul><hr><h2>QBasic 예제 편집과 실행</h2><ul><li>브라우저에서 <a href=\"https://www.qbasically.com/\" target=\"_blank\" rel=\"noopener noreferrer\">QBasically</a>를 열면 편집기에 <strong><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">HELLO.BAS</code> 예제</strong>가 표시되며 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">F5</code>를 누르거나</li></ul></div>…",
-    "createdAt": "2026-12-28T21:46:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=39891&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Tell HN: 난 아직도 확신이 서지 않음",
-    "content": "<div><ul><li>AI가 생성한 코드의 품질은 여전히 그리 뛰어나지 않다고 봄. 사람이 LLM이 쏟아내는 코드를 모두 이해하기는 어려우며, <strong>자사 코드베이스를 제대로 모르는 상태</strong>로는 어떤 기업도 오래 버티기 어렵다고 생각함</li><li>많은 기업이 아직은 AI 성능이 좋아지기 전부터 일하며 시스템의 동작 원리를 꿰고 있는 핵심 엔지니어들 덕분에 돌아간다고 봄</li><li>개발은 사람이 코드를 이해하면서 IDE에서 AI의 도움으로 버그와 오타를 찾고 아이디어를 구상하는 <strong>Cursor식 균형</strong>으로 돌아갈 것으로 예상함. 지금도 이런 균형을 유지하는 기업이 있다면 결국 앞서갈 것으로 봄</li></ul></div>…",
-    "createdAt": "2026-12-28T21:43:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "DeClaude - Claude 구독 해지와 다른 AI로의 이전을 돕는 커뮤니티 운동",
-    "content": "<div><ul><li>Anthropic의 AI 연구 제한과 계정 정지 정책 등에 반발해 <strong>Claude 구독을 해지하고 다른 AI로 이전하자</strong>는 커뮤니티 운동</li><li>Anthropic이 Opus 5.6에서 외부 사용자의 LLM 사전학습 연구를 제한하면서도 자사 내부 연구 모델은 제외한 것이 직접적인 계기</li><li>Yann LeCun도 “Time to DeClaude”라며 지지를 표했고, 일부 기업은 Claude Max 구독을 모두 해지했다고 밝힘</li><li>대체 AI 도구 비교, 프로젝트와 대화 데이터 이전, 구독 해지, 계정 정지 시 대응 방법 등을 안내</li><li>작업 기록과 스킬, 프로젝트 지침을 별도로 관리해 <strong>특정 AI 공급자에 종속되</strong></li></ul></div>…",
-    "createdAt": "2026-12-28T21:40:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
-    "content": "<div><ul><li>노벨 물리학상 수상자 제프리 힌튼이 <a href=\"https://www.youtube.com/watch?v=JB5VULMRP5I\" target=\"_blank\" rel=\"noopener noreferrer\">ABC 뉴스 인터뷰</a>에서 <strong>최신 고성능 AI 모델의 가중치 공개를 금지</strong>하되, 소스 코드 공개에는 반대하지 않는다고 밝힘</li><li>가중치를 공개하면 악의적인 사용자도 <strong>수억 달러에 달하는 초기 학습 비용</strong>을 들이지 않고 모델을 내려받아 추가 학습할 수 있음</li><li><a href=\"https://www.youtube.com/watch?v=k9XDB2aTPvU\" target=\"_blank\" rel=\"noopener noreferrer\">AWS CEO</a>는 가중치를 핵물질에 비유하는 데 반대하며, 소수의 민간 기업에만 AI 기술을 맡기는 것 역시 위험하다고 반박함</li><li>힌튼은 대형 AI 기업에도 신약 허가를 받는 제약사처럼 <strong>출시 전에 편익이 위험보다 크다는 점을 입증할 의무</strong>를 부과하자고 제안함</li></ul></div>…",
-    "createdAt": "2026-12-28T20:32:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39888&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Lava가 Ansible 공식 레지스트리 침해 사실을 확인",
-    "content": "<div><ul><li>Lava는 공격자가 <strong>제로데이 취약점을 악용해 Ansible Galaxy 운영 인프라에 침입</strong>한 사실을 2026년 12월 26일 발견함</li><li>12월 28일 발표 당시 Red Hat은 사건을 조사 중이었으며, Ansible 커뮤니티 팀은 <a href=\"https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041\" target=\"_blank\" rel=\"noopener noreferrer\">보안 사고를 공식 확인</a>하고 조사 기간에는 Galaxy 서비스를 재개하지 않겠다고 밝힘</li><li>Lava는 신뢰받는 컬렉션을 통해 악성 업데이트가 배포될 위험을 경고했으나, 실제 배포나 사용자 조직의 피해 사례를 보고하지는 않음</li><li>Lava는 공격이 발생한 <strong>12월 7일부터 내려받은 모든 컬렉션</strong>의 무결성을 점검하도록 권고했으며, 미러나 캐시를 거쳐 받</li></ul></div>…",
-    "createdAt": "2026-12-28T19:32:04.000+00:00",
-    "link": "https://news.hada.io/topic?id=39887&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "로컬망 접속만으로 Starlink 단말기의 루트 권한을 얻기까지",
-    "content": "<div><ul><li>연구팀이 Starlink 사용자 단말기(Dish)에 <strong>물리적으로 접근하지 않고 로컬 네트워크 접속만으로 루트 권한을 획득</strong>한 과정을 <a href=\"https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" target=\"_blank\" rel=\"noopener noreferrer\">40C3에서 발표</a></li><li>기존 연구에서는 보안 부팅(Secure Boot)을 우회하려면 단말기 하드웨어에 직접 손을 대야 했음</li><li>SpaceX는 서명된 펌웨어만 실행하고 외부에 노출하는 서비스 수를 제한하며 AppArmor로 서비스를 격리해 왔음</li><li>연구팀은 <strong>원격 코드 실행 취약점과 기존 커널 취약점을 결합</strong>해 애플리케이션 샌드박스를 벗어남</li><li>SpaceX에 취약점을 제보한 과정과 유사한 공격을 막기 위해 SpaceX가 도입한 보안 강화 조치</li></ul></div>…",
-    "createdAt": "2026-12-28T18:40:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39886&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Three.js로 만드는 클레이 애니메이션",
-    "content": "<div><ul><li>claymation은 외부 3D 모델이나 영상 생성 AI 없이 <strong>모든 형상을 코드로 빚는</strong> Three.js 기반 클레이 애니메이션 키트</li><li><a href=\"https://fournarin.github.io/claymation/\" target=\"_blank\" rel=\"noopener noreferrer\">브라우저에서 그림을 그리면</a> 점토 캐릭터로 살아나고, 코딩 에이전트에 장면을 문장으로 설명하면 영상으로 제작</li><li>손가락으로 누른 자국과 지문을 표현하고 <strong>초당 12번 자세를 바꿀 때마다 표면도 조금씩 변형</strong>해 스톱모션 특유의 질감을 재현</li><li>코드 한 줄로 원하는 부분만 수정할 수 있고, 첫 자세와 마지막 자세가 일치하는 루프를 만들거나 <strong>웹페이지에서 실시간으로 상호작용</strong>할 수 있음</li><li>작은 세트와 소수의 캐릭터를 가까</li></ul></div>…",
-    "createdAt": "2026-12-28T18:37:38.000+00:00",
-    "link": "https://news.hada.io/topic?id=39885&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
@@ -855,17 +877,6 @@
     "site": {
       "id": "ca913be8-276c-4183-aa91-3ecb39b7637b",
       "name": "ByteByteGo Newsletter"
-    }
-  },
-  {
-    "title": "5 Cool CSS Features That Turned Baseline in 2026",
-    "content": "<p>I’m pretty sure it was January 2026… yesterday. I must’ve blinked. The world of CSS, however, moved at a steady pace. There were a handful of new proposals, plenty of browser support rollouts, and several Baseline additions.</p>\n\n\n\n<p>Since ~2020, any HTML, CSS, and JavaScript feature donning the Baseline badge has been deemed safe to use across major web browsers due to its widespread support.</p>\n\n\n\n<p>Let’s take a look at some of the notable CSS features that received the Baseline status in this year’s batch.</p>\n\n\n\n<h2 id=\"h-scope\"><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@scope</code></h2>\n\n\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span>@scope</span> () to () { }</code></span></pre>\n\n\n<p>This one’s my favorite on the list. <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@scope</code> became Baseline in early spring just as we were finally settling into the new year.</p>\n\n\n<p><strong>Baseline:</strong> <a href=\"https://webstatus.dev/features/scope\" target=\"_blank\" rel=\"noopener noreferrer\">@scope</a> — Newly available since March 2026</p>\n\n\n<p>To define it, I’d say <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@scope</code> is CSS <strong>selector matching isolated to a DOM subtree</strong>, with no added selector specificity. In other words, selection self-containment at its best.</p>\n\n\n\n<p>In <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@scope</code>, selectors are matched only within the subtree originating from the scope root. Which means the styles we put down for an element and its descendants (excluding any declared as scope limit) will not leak into identical selector rules elsewhere.</p>\n\n\n\n<p>It’s good for donut selection, as well as just compartmentalizing component or module rulesets.</p>\n\n\n\n<p><a href=\"https://blog.master.dev/the-drill-down-menu-with-details-and-scope/\" target=\"_blank\" rel=\"noopener noreferrer\">A drill-down menu using <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">@scope</code></a>:</p>\n\n\n\n<div></div>\n\n\n\n<h2 id=\"h-container-style-queries\">Container Style Queries</h2>\n\n\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span>@container</span> style() { }</code></span></pre>\n\n\n<p>The container queries in general moved from proposal to browser support relatively (and remarkably) quickly.</p>\n\n\n<p><strong>Baseline:</strong> <a href=\"https://webstatus.dev/features/container-style-queries\" target=\"_blank\" rel=\"noopener noreferrer\">Container style queries</a> — Newly available since May 2026</p>\n\n\n<p>Alas, for the style queries specifically, some expectations had to be managed when we realized we wouldn’t be able to query standard CSS properties just yet.</p>\n\n\n\n<p>Not all was lost, though. It turned out that, unlike standard properties, <strong>querying the custom properties was safer</strong>, with less risk of styling loops, and thus came to fruition with no hiccups.</p>\n\n\n\n<p>In 2023, its first browser release happened, and full browser support was achieved in late spring of this year, making the container style queries officially Baseline.</p>\n\n\n\n<p>It’s useful for state-driven and context-aware styling, like for themes. Also just to craft some easy-to-comprehend conditions.</p>\n\n\n\n<p><a href=\"https://blog.master.dev/true-or-false-in-css/\" target=\"_blank\" rel=\"noopener noreferrer\">Using style queries with <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">true</code> or <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">false</code> values</a>:</p>\n\n\n\n<div></div>\n\n\n\n<h2 id=\"h-sibling\"><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">sibling-*</code></h2>\n\n\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span>sibling-count</span>()\n<span>sibling-index</span>()</code></span></pre>\n\n\n<p>We all saw this one coming. It was just a matter of time.</p>\n\n\n\n<p>The <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">sibling-*</code> functions proposal had been around for a while, and last year we celebrated their browser rollouts, thinking of the countless <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">:nth-child()</code> selectors dodged in the future by being able to <strong>use index values in computations</strong>.</p>\n\n\n\n<p>A brand new era for staggered animations was born, among other things.</p>\n\n\n\n<p>But Firefox needed a bit more time to do some rearrangements in its architecture to be able to pull live values from tree counting.</p>\n\n\n\n<p>And this August, <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">sibling-*</code> functions achieved Baseline status with that month’s Firefox stable release.</p>\n\n\n<p><strong>Baseline:</strong> <a href=\"https://webstatus.dev/features/sibling-count\" target=\"_blank\" rel=\"noopener noreferrer\">sibling-count() and sibling-index()</a> — Newly available since August 2026</p>\n\n\n<p><a href=\"https://blog.master.dev/staggered-animation-with-css-sibling-functions/\" target=\"_blank\" rel=\"noopener noreferrer\">A staggered effect using these functions</a>:</p>\n\n\n\n<div></div>\n\n\n\n<h2 id=\"h-progress\"><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">progress()</code></h2>\n\n\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span>progress</span>( <span>[no-clamp]</span>? <span>value</span>, <span>start</span>, <span>end</span> )</code></span></pre>\n\n\n<p>The fall saw an unexpected (for me) but cordially welcomed addition to the Baseline roster: CSS <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">progress()</code>.</p>\n\n\n<p><strong>Baseline:</strong> <a href=\"https://webstatus.dev/features/progress-function\" target=\"_blank\" rel=\"noopener noreferrer\">progress()</a> — Newly available since September 2026</p>\n\n\n<p>It’s a piece of math made simple, and is highly adaptable because the function returns a unitless number that can work with other units.</p>\n\n\n\n<p>What’s the math? <strong>Map a value range between 0 and 1.</strong></p>\n\n\n\n<p>What’s it useful for? Responsive layouts, fluid scaling, normalization of units, just to name a few. You can also use it as a flag of sorts to know where a value falls in a given range.</p>\n\n\n\n<p><a href=\"https://blog.master.dev/comparing-values-with-css-progress/\" target=\"_blank\" rel=\"noopener noreferrer\">Progressive display with <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">progress()</code></a>:</p>\n\n\n\n<div></div>\n\n\n\n<h2 id=\"h-scroll-driven-animations\">Scroll-Driven Animations</h2>\n\n\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span>scroll</span>( <span>[  ||  ]</span>? )\n<span>scroll-timeline</span>: <span>[  ? ]</span>#\n\n<span>view</span>( <span>[  ||  ]</span>? )\n<span>view-timeline</span>: <span>[  [  ||  ]</span>? ]#\n\n<span>animation-timeline</span>: &lt;<span>single-animation-timeline</span>&gt;#\n\n<span>timeline-scope</span>: <span>--my-scroll</span>, <span>--my-view</span>;</code></span></pre>\n\n\n<p>I’ll bookmark this year in CSS with scroll-driven animations.</p>\n\n\n\n<p>The early proposals for this feature predate the pandemic. Over the last few years, browser support grew steadily, as did the visual effects on many carousels out there. In fact, it’ll be rare now to see a carousel not embodied by some kind of scroll-driven spirit.</p>\n\n\n\n<p>Whole-page scrolling effects such as content reveal and scrollytelling also got a boost, and these animations are useful even when scrolling isn’t involved.</p>\n\n\n\n<p>But the cherry on top was the <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">timeline-scope</code> property, which was also what held back full support for scroll-driven animations, due to Firefox lacking support for it.</p>\n\n\n\n<p>With <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">timeline-scope</code>, the <strong>scrolling on an element can animate other elements</strong> on the page if the timeline is hoisted up to a common ancestor.</p>\n\n\n\n<p>This October, that last hurdle was crossed, earning a Baseline title for this much-loved feature.</p>\n\n\n<p><strong>Baseline:</strong> <a href=\"https://webstatus.dev/features/scroll-driven-animations\" target=\"_blank\" rel=\"noopener noreferrer\">Scroll-driven animations</a> — Newly available since October 2026</p>\n\n\n<p><a href=\"https://blog.master.dev/background-image-refraction-in-css/\" target=\"_blank\" rel=\"noopener noreferrer\">Refraction effect with <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">view()</code></a>:</p>\n\n\n\n<div></div>\n\n\n\n<hr>\n\n\n\n<p>Congrats and thanks to everyone involved in the development and implementation of these features and many others.</p>\n\n\n\n<p>On to next year! </p>\n\n\n<pre onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \"><span>#2027-baseline</span> {\n  <span>cursor</span>: wait;\n}</code></span></pre><p>The post <a href=\"https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">5 Cool CSS Features That Turned Baseline in 2026</a> appeared first on <a href=\"https://blog.master.dev\" target=\"_blank\" rel=\"noopener noreferrer\">Master.dev Blog</a>.</p>\n",
-    "createdAt": "2026-12-09T16:27:41.000+00:00",
-    "link": "https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/",
-    "author": "Preethi Sam",
-    "site": {
-      "id": "fd3f6775-a498-4f0d-87e0-02232bcea21f",
-      "name": "Frontend Masters Boost"
     }
   },
   {
@@ -2370,17 +2381,6 @@
     "createdAt": "2026-07-07T10:00:00.000+00:00",
     "link": "https://smashingmagazine.com/2026/07/kirki-wordpress-visual-builder-infinite-canvas/",
     "author": "hello@smashingmagazine.com (Zareen Tasnim)",
-    "site": {
-      "id": "18c5b49f-4443-463f-a5a5-a6288ba3c396",
-      "name": "Articles on Smashing Magazine"
-    }
-  },
-  {
-    "title": "Users Don’t Need More Tools: They Need Seamless Integrations",
-    "content": "<p>We often hear about shiny new tools that change everything (yet again). But in practice, most people <strong>don’t need more tools</strong> to deal with in their daily lives. What we actually need are <strong>better integrations of useful capabilities</strong> that neatly align with our existing and established mental models.</p>\n<p>Users don’t get excited about shiny new “smart” workflows, or navigating Terminal commands, or jumping between endless back-and-forth chat interactions. They need <strong>seamless integrations</strong> of useful features to address problems with high severity, high frequency, and a high level of frustration.</p>\n<p><img src=\"https://files.smashing.media/articles/ux-impact-seamless-integrations/document-management-interface-folder-instructions.jpg\"></p>\n1. AI-First vs. Quiet AI\n<p>I’ve always been puzzled by the notion of <strong>“AI-first”</strong> products. They might speed up production, but we need to know really well first what we actually want to build. AI-first often doesn’t account for <strong>years of small and big design decisions</strong> that have shaped expectations and mental models over the years.</p>\n<p><img src=\"https://files.smashing.media/articles/ux-impact-seamless-integrations/claude-excel-integration.jpg\"></p>\n<p>I love the notion of <strong>“Quiet AI”</strong>. These are tools that are mostly invisible, sit in the background, and do small tasks on the user’s behalf. They never scream for attention but happily assist in repetitive, frustrating tasks that can easily be automated or assisted with a smart helper.</p>\n<p>Excellent examples of Quiet AI include <strong>Claude’s integration</strong> within Microsoft Excel, PowerPoint, and Word, providing assistance in context without disrupting the user's workflow.</p>\n2. Folder Instructions For AI Actions\n<p>So no wonder that I absolutely love the idea of <a href=\"https://uxdesign.cc/folder-instructions-instructions-for-system-level-ai-c6113ff78287\" target=\"_blank\" rel=\"noopener noreferrer\">folder instructions</a>! There, users can define what a folder is supposed to do, based on the purpose they created it for. It sounds much more complicated than it actually is.</p>\n<p><img src=\"https://files.smashing.media/articles/ux-impact-seamless-integrations/folder-instructions-passport-application.jpg\"></p>\n<p>The instructions define what the folder is for, how <strong>files should be organized</strong>, how sub-folders should behave, and what actions can happen inside. Instead of manually maintaining a folder, you set its intent once and let the system follow it.</p>\n<p>It’s a <strong>seamless integration</strong> of AI helpers just when and where users want and need it. With permissions and actions locally scoped to that specific folder on the user’s machine, unless the user extends access, permissions, or system rules on their own.</p>\n<p><img src=\"https://files.smashing.media/articles/ux-impact-seamless-integrations/file-management-setup-summarizing-pdfs.jpg\"></p>\n<p>Here are some useful examples:</p>\n<ul>\n<li>For a <strong>passport renewal</strong>, get the form and collect all the documents I need for it. Inform about missing documents, and fill out the form to the best of your abilities.</li>\n<li>When <strong>new invoices</strong> are added to the folder, rename them according to the sequence, sort them by invoice number, and organize them in folders by client.</li>\n<li>When a <strong>new PDF is added to the folder</strong>, generate a summary, send it to my pocket, and send me a notification via email.</li>\n</ul>\n<p><strong>Note</strong>: For a deeper dive into this concept, you can jump to Karthikeya GS’s wonderful post “<a href=\"https://uxdesign.cc/folder-instructions-instructions-for-system-level-ai-c6113ff78287\" target=\"_blank\" rel=\"noopener noreferrer\">Folder Instructions: Instructions For System-Level AI</a>”.</p>\nWrapping Up\n<p>User’s value doesn’t emerge from users having to juggle between multiple applications, views, and sources every few minutes. That’s when they are slowed down, and that’s when they make mistakes.</p>\n<p>It comes from helping users do the work they need to do — by <strong>reducing frustrations</strong>, slowdowns and mistakes, and taking care of tasks that otherwise would take too much time and too much effort to complete well.</p>\n<p>Yet again, <strong>seamless integrations</strong> — a very underused but incredibly impactful way to deliver value fast, without adding the burden of installing and learning yet another tool.</p>\nMeet “Design Patterns For AI Interfaces”\n<p>Meet <a href=\"https://ai-design-patterns.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Design Patterns For AI Interfaces</strong></a>, Vitaly’s new <strong>video course</strong> with 100s of real-life examples and UX guidelines to design AI features that people actually use — with a <a href=\"https://smashingconf.com/online-workshops/workshops/ai-interfaces-vitaly-friedman/\" target=\"_blank\" rel=\"noopener noreferrer\">live UX training</a> later this year. <a href=\"https://www.youtube.com/watch?v=jhZ3el3n-u0\" target=\"_blank\" rel=\"noopener noreferrer\">Jump to a free preview</a>.</p>\n<p></p><a href=\"https://ai-design-patterns.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://res.cloudinary.com/indysigner/image/fetch/f_auto,q_80/w_400/https://files.smashing.media/articles/product-designer-career-paths/design-patterns-ai-interfaces.png\"></a>Meet <a href=\"https://ai-design-patterns.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Design Patterns For AI Interfaces</a>, Vitaly’s video course on interface design &amp; UX.<p></p>\n<div><div><ul><li><a target=\"_blank\" rel=\"noopener noreferrer\">\nVideo + UX Training</a></li><li><a target=\"_blank\" rel=\"noopener noreferrer\">Video only</a></li></ul><div><h3>Video + UX Training</h3>$&nbsp;450.00 $&nbsp;799.00\n<a href=\"https://smart-interface-design-patterns.thinkific.com/enroll/3476562?price_id=4401578\" target=\"_blank\" rel=\"noopener noreferrer\">\nGet Video + UX Training<div></div></a><p>30 video lessons (10h) + <a href=\"https://smashingconf.com/online-workshops/workshops/ai-interfaces-vitaly-friedman/\" target=\"_blank\" rel=\"noopener noreferrer\">Live UX Training</a>.<br>100 days money-back-guarantee.</p></div><div><h3>Video only</h3><div>$&nbsp;275.00$&nbsp;395.00</div>\n<a href=\"https://smart-interface-design-patterns.thinkific.com/enroll/3476562?price_id=4397456\" target=\"_blank\" rel=\"noopener noreferrer\">\nGet the video course<div></div></a><p>30 video lessons (10h). Updated yearly.<br>Also available as a <a href=\"https://smart-interface-design-patterns.thinkific.com/enroll/3570306?price_id=4503439\" target=\"_blank\" rel=\"noopener noreferrer\">UX Bundle with 3 video courses.</a></p></div></div></div>\n\n\n",
-    "createdAt": "2026-07-03T13:00:00.000+00:00",
-    "link": "https://smashingmagazine.com/2026/07/users-dont-need-more-tools-need-seamless-integrations/",
-    "author": "hello@smashingmagazine.com (Vitaly Friedman)",
     "site": {
       "id": "18c5b49f-4443-463f-a5a5-a6288ba3c396",
       "name": "Articles on Smashing Magazine"
