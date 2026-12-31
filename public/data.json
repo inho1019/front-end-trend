@@ -1,5 +1,203 @@
 [
   {
+    "title": "Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다",
+    "content": "<p>Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다</p>\n",
+    "createdAt": "2026-12-31T04:30:49.000+00:00",
+    "link": "https://news.hada.io/topic?id=40054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "성당과 시장, 29년 만의 두 번째 전쟁",
+    "content": "<div><ul><li>『성당과 시장』의 저자이자 오픈소스 이니셔티브(OSI) 공동 설립자인 에릭 레이먼드(ESR)가 앤트로픽에 대한 대응 계획을 발표</li><li>앤트로픽은 차기 Claude Opus부터 LLM 사전학습 데이터, 토크나이저, 모델 아키텍처, 학습 최적화 등에 관한 연구 지원을 제한 <ul><li>모델 규모와 관계없이 적용되지만 자사 내부 연구용 모델은 예외</li><li>공개된 논문과 오픈소스 생태계의 수혜자가 후발 주자의 연구를 제한한다는 ‘사다리 걷어차기’ 비판이 제기됨</li></ul></li><li>앤트로픽은 동일한 성능을 구현하는 데 필요한 연산량을 획기적으로 줄이는 기술(Compute Multiplie</li></ul></div>…",
+    "createdAt": "2026-12-31T03:53:54.000+00:00",
+    "link": "https://news.hada.io/topic?id=40053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "jaehune",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "2026년, 개발자들은 AI의 시대를 어떻게 받아들이고 있을까?",
+    "content": "<div><p>올해 2월 긱뉴스에 <a href=\"https://news.hada.io/topic?id=26590\" target=\"_blank\" rel=\"noopener noreferrer\">7살에 프로그래밍을 시작해 50세가 된 지금, 내가 사랑했던 것이 변했어요</a>라는 글이 올라왔습니다.</p><p>AI 덕분에 어느 때보다 빨리 소프트웨어를 만들고 있지만, 직접 코드를 짜며 퍼즐을 풀던 재미가 사라져 간다는 얘기였는데요.</p><p>긱뉴스에도 비슷한 시기에 프로그래밍을 시작하신 분들이 꽤 많더군요. 글쓴이의 심정이 이해된다는 이야기부터 <a href=\"https://news.hada.io/topic?id=26590#cid50991\" target=\"_blank\" rel=\"noopener noreferrer\">BASIC으로 시작해 40년이 넘었는데 요즘 돌아가는 게 그저 재미있다</a>는 이야기까지, 50대 개발자분들의 댓글이 여럿 달렸습니다.</p><p>그런데 그렇게 수십 년간 코딩을 해 오신 분들 </p></div>…",
+    "createdAt": "2026-12-31T03:46:38.000+00:00",
+    "link": "https://news.hada.io/article/developers-and-ai-2026?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "GeekNews",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "밀과 사과, 당근의 일부 영양소 함량이 60년 전의 절반까지 줄어",
+    "content": "<div><ul><li>Deep Science Ventures(DSV)의 <a href=\"http://go.redirectingat.com/?id=44681X1458326&amp;xcust=b3110058&amp;url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F14IRruoOfEJ1xN3oyvQWptcKnp1ICwUbi%2Fview&amp;sref=/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html\" target=\"_blank\" rel=\"noopener noreferrer\">연구 보고서</a>에 따르면 곡물과 당근, 사과, 완두콩 등에서 <strong>일부 주요 영양소 함량이 1960년대보다 20~50% 감소</strong></li><li>연구진은 수십 년간 수확량을 높이는 데 집중한 품종 개량과 농법, 토양의 질 저하를 영양소 감소의 원인으로 지목함</li><li>같은 기간 <strong>헥타르당 곡물 수확량은 215% 증가</strong>했고 개발도상국의 영양 부족 인구 비율은 35%에서 12%로 하락함</li><li>칼륨, 마그네슘, 구리 같은 미네랄을 60년 전과 같은 양으로 섭취하려면 지금은 과일과 채소를 두 배로 먹어야 한다는 추산임</li><li>작물의 영양 밀도가 낮아진 상황에서 G</li></ul></div>…",
+    "createdAt": "2026-12-31T03:32:08.000+00:00",
+    "link": "https://news.hada.io/topic?id=40051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "정부, 2조 파라미터급 프론티어 AI 개발에 4조 6450억 원 출자 추진",
+    "content": "<div><ul><li>과학기술정보통신부가 프론티어 AI 사업 추진계획을 의결하고, <strong>2027년 7월 민간 주도의 AI 기업 출범</strong>을 목표로 사업자 선정에 나섬</li><li>여러 기업에 GPU와 학습 데이터를 나눠 지원하던 기존 방식에서 나아가 <strong>하나의 민관 합작사에 정부가 4조 6450억 원을 직접 출자</strong>하고 민간 자본과 개발 인력을 집중하는 구조</li><li>참여 컨소시엄은 엔비디아 <strong>베라루빈 GPU 1만 장</strong> 확보 방안과 <strong>2조 파라미터 이상 모델</strong> 개발에 착수할 기술과 인력 확보 계획을 제시해야 함</li><li>단기적으로 세계 최상위 개방형 모델과 대등한 성능을 확보하고, 중장기적으로는 세계 최</li></ul></div>…",
+    "createdAt": "2026-12-31T02:36:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=40050&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "거짓말, 새빨간 거짓말, 그리고 TERM=xterm-256color - 터미널 지문 채취",
+    "content": "<div><ul><li>Ryan Castellucci의 초기 실험에서 <strong>SSH 세션의 약 78%</strong>가 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">TERM=xterm-256color</code>를 썼지만, 다른 속성까지 합치면 거의 모든 세션을 구별할 수 있었음</li><li>24비트 색상 지원 여부를 알아보려다 만든 SSH 서버 Hoopsnake는 터미널의 자동 응답을 통해 버전, 화면 크기, 색상 테마, 글꼴까지 파악</li><li>일부 터미널에서는 그래픽 프로토콜의 오류 응답으로 <strong>로컬 파일의 존재 여부와 크기</strong>까지 알아낼 수 있었지만, 파일 내용 자체를 추출하는 방법은 찾지 못했음</li><li>터미널은 브라우저와 달리 출처별로 상태를 격리하지 않아, 같은 창에서 Tor를 거쳐 재접속</li></ul></div>…",
+    "createdAt": "2026-12-31T02:32:56.000+00:00",
+    "link": "https://news.hada.io/topic?id=40049&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "NIST, 384비트 미만 타원곡선 암호 사용 중단 권고",
+    "content": "<div><ul><li>미국 국립표준기술연구소(NIST)가 <strong>P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호</strong>를 사용 비권장(deprecated)으로 분류하고 지금부터 교체할 것을 권고함</li><li><strong>2028년부터 해당 곡선의 사용을 금지</strong>하며, 이미 보호된 정보의 서명 검증과 키 재계산만 예외로 허용함</li><li>RSA와 P-384 이상 타원곡선 암호는 2029년부터 사용 비권장으로 분류됨</li><li>2033년부터는 <strong>양자 공격에 취약한 공개키 알고리듬을 원칙적으로 금지</strong>할 계획임</li><li>양자컴퓨터 개발 진전과 미국의 선도적인 SI 연구소들이 최근 공개한 암호 분석 성과를 근거로 양자내성암호(PQC) 전</li></ul></div>…",
+    "createdAt": "2026-12-31T01:32:28.000+00:00",
+    "link": "https://news.hada.io/topic?id=40047&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+    "content": "<div><ul><li>양자내성 SSH 키를 아직 만들 수 없다면 <strong>P-384를 우선 고려</strong>하고, 사용 중인 도구가 P-384를 지원하지 않으면 RSA-4096을 대안으로 쓸 수 있음</li><li><a href=\"https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub의 SSH 키 생성 가이드</a>도 2026년 12월 9일 기준 같은 순서로 권장함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">ssh-add -L</code>로 SSH 에이전트에 등록된 키 유형을 확인하고 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">ssh -Q key</code>로 ML-DSA 지원 여부를 점검할 수 있음</li><li>GitHub는 P-384를 지원했지만 <strong>1Password에서 P-384 키를 가져올 수 없어</strong> RSA-4096을 선택함</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">IdentitiesOnly</code> 설정으로 <strong>새 키만 사용해 GitHub 인증과 Git 작업을 확인한 뒤</strong> 기존 키를 제거함</li></ul><hr><h2>양자내성 암호로 전</h2></div>…",
+    "createdAt": "2026-12-31T01:01:49.000+00:00",
+    "link": "https://news.hada.io/topic?id=40046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+    "content": "<div><p>제가 쓰려고 만들다가 일이 좀 커졌습니다. 챗봇은 답만 해주고 일은 결국 제가 하길래, 남는 ChatGPT 구독으로 그냥 제 컴퓨터에서 직접 일하게 만들었습니다.</p><ol><li>로그인해 둔 제 크롬으로 웹 작업을 하고, 파일이랑 터미널, 다른 앱도 씁니다.</li><li>스케줄 걸어두면 알아서 돌고, 폰에서도 시킬 수 있습니다.</li><li>회의 녹음하면 받아쓰고 요약합니다. 받아쓰기는 로컬로도 됩니다. (인텔 맥 제외)</li><li>맥이랑 아이폰이 있으면 전화도 대신 걸어줍니다. 제일 쓸데없어 보였는데 의외로 재밌습니다.</li></ol><p>구독이 없으면 API 키나 로컬 모델, 가입하면 주는 무료</p></div>…",
+    "createdAt": "2026-12-31T00:49:17.000+00:00",
+    "link": "https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "foxladmin",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "[Korean FE Article] 아무도 눈치채지 못한 DX의 변화, 브라우저 일관성",
+    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!NuhR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!NuhR!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 424w, https://substackcdn.com/image/fetch/$s_!NuhR!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 848w, https://substackcdn.com/image/fetch/$s_!NuhR!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 1272w, https://substackcdn.com/image/fetch/$s_!NuhR!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!NuhR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!NuhR!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 424w, https://substackcdn.com/image/fetch/$s_!NuhR!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 848w, https://substackcdn.com/image/fetch/$s_!NuhR!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 1272w, https://substackcdn.com/image/fetch/$s_!NuhR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66892b2-3cf5-4ff5-9c28-98205f30e379_895x597.avif 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p></p><blockquote><p>글 링크: <a href=\"https://velog.io/@osohyun0224/dx-shift-web-interoperability\" target=\"_blank\" rel=\"noopener noreferrer\">https://velog.io/@osohyun0224/dx-shift-web-interoperability</a></p></blockquote><h2><strong>소개</strong></h2><p><strong>안녕하세요, 독자분들! 2026년의 마지막 Korean FE Article 번역 글을 소개합니다.</strong></p><p><strong><br>최근 개발을 하면서 새로운 도구와 라이브러리가 끊임없이 등장하고 있다는 것을 체감하고 있습니다. 그런데 도구가 늘어난 만큼 개발자 경험(DX)도 실제로 좋아지고 있는지에 대해서는 깊게 고민해 본 적이 없었습니다.</strong></p><p><strong>이 글에서는 DX를 개선하기 위해 도입한 도구들이 오히려 인지 부조화, 도구 과부하, 결정 피로로 이어지는 ‘DX 루프’를 만들 수 있다고 이야기합니다. 그리고 여기에서 벗어나는 방법으로 브라우저 일관성과 네이티브 웹 API를 제안합니다.</strong></p><p><strong>어떤 프레임워크와 도구를 선택해야 하는지에 대한 이야기는 많지만, 그 도구가 정말 필요한지에 대한 논의는 상대적으로 부족하다고 느꼈습니다. 도구를 더하는 것을 넘어 좋은 개발자 경험이 무엇인지 함께 고민해 볼 수 있는 글이라 소개하게 되었습니다.</strong></p><p></p><h2><strong>팀원들의 의견</strong></h2><blockquote><p>글을 쓴 저자는 \"브라우저가 서로 똑같이 동작하게 된 지금, 프레임워크 없이도 좋은 DX를 만들 수 있다\"고 주장하고 있는데요!<br><br>이 말에 공감되시나요, 아니면 \"그래도 프레임워크 없이는 어렵다\"에 가까우신가요??</p></blockquote><p><strong>💬. 의견 1 </strong></p><p>반응성과 상태관리, 컴포넌트 생태계, 문서, 커뮤니티 등의 지원은 아직 프레임워크가 앞서 있다보니 복잡한 UI 서비스나 여러 명이 유지보수하는 서비스에서는 “프레임워크 없이도 가능하다”와 “프레임워크 없이 하는게 낫다”와는 다른 이야기가 아닐까 싶네요.</p><p>결국 프레임워크를 쓰느냐 마느냐 보다 시작을 네이티브 API로 시작하느냐 필요하신 시점에서 프레임워크를 도입하느냐하는 방식이 균형적으로 좀더 낫지 않을까 싶습니다!</p><p><strong>💬. 의견 2</strong></p><p>프레임워크에 기반해 만들어 나가는게 일관성을 어느정도 강제할 수 있는 점, 프레임워크에서 처리해주는 부분들을 신경쓰지 않을 수 있는 것 등 이점이 여전히 많아서 프레임워크를 사용하는게 아직은 효율적라고 봅니다.</p><p><br>그리고 과거에 비하면 나아진 것이지 여전히 브라우저 마다 다르게 동작하는 부분이 없는 것은 아니고, 아직 구버전 브라우저를 사용하는 유저가 많기도 해서 지금은 이르다는 생각도 듭니다.</p><h2><strong>목차</strong></h2><p>1. 개발자 경험의 기원</p><p>    1-1. DX 패러다임의 초기 수용</p><p>    1-2. 유지보수 지옥의 시대</p><p>    1-3. 급성기</p><p>    1-4. 결정의 지점</p><p>2. 어떻게 이 루프에서 빠져나올까요?</p><p>    2-1. 프레임워크 피로의 해독제, 브라우저 일관성</p><p>    2-2. 프레임워크가 여전히 가치를 더해 주는 지점</p><p>3. 업계는 아프지만, 회복은 가능합니다</p>",
+    "createdAt": "2026-12-31T00:30:31.000+00:00",
+    "link": "https://kofearticle.substack.com/p/korean-fe-article-dx",
+    "author": "",
+    "site": {
+      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
+      "name": "Korean FE article"
+    }
+  },
+  {
+    "title": "Comfy Tatami - 표면 사진 한 장을 조명에 따라 달라지는 3D 재질로 바꾸는 ComfyUI 모델",
+    "content": "<div><ul><li>벽돌이나 나무 바닥을 찍은 사진에서 <strong>표면의 색, 요철, 빛을 반사하는 정도</strong>를 추정해 게임이나 3D 장면에 입힐 재질을 만들 수 있음</li><li>원본에 찍힌 조명과 그림자를 덜어낸 기본색, 표면 방향, 높이, 거칠기, 틈새에 빛이 덜 닿는 정도를 각각 이미지로 생성</li><li>이 다섯 장을 3D 렌더러에 연결하면 <strong>조명이 움직일 때마다 돌출된 부분의 음영이나 표면의 반사광이 달라짐</strong></li><li>ComfyUI의 타일링 기능을 함께 쓰면 벽이나 바닥에 같은 무늬를 반복해서 붙여도 경계가 자연스럽게 이어지는 재질을 만들 수 있음</li><li>Qwen-Image-Edit-2509 기반의 Marigold </li></ul></div>…",
+    "createdAt": "2026-12-31T00:10:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=40043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "GitHub을 떠납니다, 회사 일은 빼고요",
+    "content": "<div><ul><li>2027년 1월 1일부터 <strong>GitHub은 업무에만 쓰고</strong> 개인 작업은 <a href=\"https://tangled.org\" target=\"_blank\" rel=\"noopener noreferrer\">Tangled</a>로 옮길 예정</li><li>수년간 업무에 GitHub을 써 본 경험에 비춰 보면 <strong>코드 리뷰와 이슈 관리 등 핵심 기능</strong>은 잘해야 제자리걸음이라는 판단</li><li>저장소부터 CI/CD와 릴리스까지 한곳에 모여 있어 <strong>장애 한 번에 개발 전반이 멈출 수 있음</strong></li><li>대규모 코드 변경 내역을 보는 데 지나치게 오래 걸리고, 강제 푸시를 하면 기존 리뷰 댓글과 코드의 연결이 끊겨 리베이스 대신 병합 커밋을 쓰게 됨</li><li>개인 개발자와 오픈소스 재단, 기업의 요구가 서로 달라 GitHub Projects처럼 개인에게는 불필</li></ul></div>…",
+    "createdAt": "2026-12-31T00:07:05.000+00:00",
+    "link": "https://news.hada.io/topic?id=40042&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Gleam v1.20.0 - v0 패키지 배포는 차단하고 SemVer 위반은 경고",
+    "content": "<div><ul><li><a href=\"https://github.com/gleam-lang/gleam/releases/tag/v1.20.0\" target=\"_blank\" rel=\"noopener noreferrer\">Gleam v1.20.0</a>부터 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">gleam publish</code>로 Hex 패키지 저장소에 <strong>v1 이상인 패키지만 배포</strong>할 수 있음</li><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">gleam publish</code>가 공개 API를 이전 버전과 비교해 <strong>변경 내용과 버전 번호가 맞지 않으면 경고</strong>하고 적절한 버전을 제안함</li><li>프로토타입과 실험용 코드는 v1로 올려 배포하는 대신, 실제 사용 준비가 끝날 때까지 <strong>Git 의존성으로 공유</strong>하도록 권장</li><li>Erlang 디버거 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">edb</code>를 지원해 Gleam 소스 코드에 중단점을 설정하고 디버깅할 수 있음</li><li>새 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">gleam audit</code> 명령으로 보안 권고가 있거나 사용 중단으로 표시된 의존성 버전을 CI에서도 감지할 수 있음</li></ul><hr><h2>v0 패</h2></div>…",
+    "createdAt": "2026-12-31T00:04:05.000+00:00",
+    "link": "https://news.hada.io/topic?id=40041&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Motty - SSH, SFTP, 원격 데스크톱을 한 창에 통합한 오픈소스 서버 관리 앱",
+    "content": "<div><ul><li>하나의 SSH 연결로 터미널과 SFTP 파일 탐색기를 나란히 열고, <strong>터미널에서 디렉터리를 이동하면 파일 창도 자동으로 이동</strong></li><li><strong>Go와 네이티브 GUI 프레임워크 Viva</strong>로 구현해 빠른 실행 및 자원 사용량 최소화</li><li><strong>맥/리눅스/윈도우</strong>에서 각각 Metal/Vulkan/Direct3D로 화면을 직접 렌더링하며 유휴 상태에서는 추가 작업을 스케줄링하지 않음</li><li>내장 편집기로 원격 파일을 직접 수정하거나 VS Code, Zed에서 해당 폴더를 열 수 있으며, 대용량 파일의 백그라운드 전송과 이어받기 지원</li><li>터미널을 가로세로로 분할하고 <strong>여러 서버에 같은 명령을 동시에 </strong></li></ul></div>…",
+    "createdAt": "2026-12-31T00:00:03.000+00:00",
+    "link": "https://news.hada.io/topic?id=40040&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "xguru",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "EWM - Wayland 앱 창을 Emacs 버퍼로 관리하기",
+    "content": "<div><ul><li>EWM은 <strong>Wayland 앱 창마다 Emacs 버퍼를 하나씩 만들어</strong> 기존 명령과 단축키로 창을 관리할 수 있게 함</li><li>Rust와 Smithay로 구현한 Wayland 컴포지터가 <strong>Emacs 세션 안에서 동적 모듈로 실행</strong>되는 리눅스 데스크톱 환경</li><li>EXWM의 창 관리 방식과 niri의 디스플레이 백엔드 구조를 참고함</li><li>다중 모니터와 소수 배율 설정을 지원하며, xdg-desktop-portal과 PipeWire를 통해 화면을 공유할 수 있음</li><li>현재는 <strong>TTY에서 직접 실행</strong>해야 하며 다른 데스크톱 환경 안에서 중첩 실행하는 모드는 지원하지 않음</li></ul><hr><h2>Wayland 창을 Emacs 버퍼로 다루는 방식</h2><ul><li><a href=\"https://codeberg.org/ezemtsov/ewm\" target=\"_blank\" rel=\"noopener noreferrer\">EWM</a>은 R</li></ul></div>…",
+    "createdAt": "2026-12-30T23:36:00.000+00:00",
+    "link": "https://news.hada.io/topic?id=40038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Withings가 대체 안드로이드 OS에서도 앱을 다시 쓸 수 있게 한다",
+    "content": "<div><ul><li>Withings가 안드로이드 앱 26.50에서 보안 강화를 위해 도입한 변경 사항을 <a href=\"https://support.withings.com/hc/en-us/community/posts/54581480694033\" target=\"_blank\" rel=\"noopener noreferrer\">철회하기로 함</a></li><li>이 변경으로 <strong>플레이 스토어를 사용하지 않는 이용자</strong>들이 앱 사용에 어려움을 겪음</li><li>Withings는 대체 안드로이드 OS 사용자들이 겪은 불편에 사과하고, 고객의 기기 사용을 막으려는 의도는 없었다고 밝힘</li><li><strong>2027년 1월 4일 출시 예정인 27.01 버전</strong>에서는 업데이트 이전처럼 앱을 다시 쓸 수 있게 됨</li><li>새 버전은 단계적으로 배포하므로 출시 당일 기기에서 업데이트가 보이지 않으면 며칠 더 기다려야 함</li></ul></div>",
+    "createdAt": "2026-12-30T23:33:00.000+00:00",
+    "link": "https://news.hada.io/topic?id=40037&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "neo",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "Show GN: NexDrive - NAS와 클라우드를 Finder·탐색기 드라이브로 붙이고, 내 기기끼리 파일을 보내는 앱",
+    "content": "<div><p>NexDrive는 NAS와 클라우드를 Finder나 윈도우 탐색기에 드라이브로 붙여 쓰는 앱입니다. 홈페이지에서 맥·윈도우 앱을 받으면 결제수단 없이 14일 동안 써 볼 수 있습니다.</p><p>영상 만드는 일을 주로 하는데, 원본은 NAS에 있고 주고받는 파일은 클라우드 몇 곳에 흩어져 있어서 만들게 됐습니다. 그런데 정작 저희가 매일 쓰는 건 기기끼리 보내는 기능(NexDrop)입니다. PC 여러 대를 두고 AI로 개발하다 보니, 복사한 글자나 캡처를 옆 PC로 넘길 일이 계속 생깁니다.</p><ul><li>NAS(WebDAV, SMB, SFTP), Google Drive™, OneDrive, Dropbox, S3 호환 저장소 등을 연결합니다</li></ul></div>…",
+    "createdAt": "2026-12-30T23:04:02.000+00:00",
+    "link": "https://news.hada.io/topic?id=40036&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "lpicine",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
+    "title": "초지능 연구소들의 수학적 발견으로 위협받는 공개키 암호들",
+    "content": "<div><h2>개요</h2><ul><li>미국 정부는 지난 12월 2일, 자국의 최첨단 초지능(SI) 연구소들이 이뤄낸 수학적 발견이 기존 공개키 암호 일부에 위협이 된다는 공동성명을 발표한 바 있음</li><li>12월 30일 발표한 후속 공동성명에서 기존의 위험 평가에는 변함이 없음을 재확인하고, 양자내성암호(PQC)로의 전환이 시급한 알고리즘을 구체적으로 명시</li></ul><h3>가장 취약하며 즉각적인 조치가 필요한 알고리즘</h3><ul><li>DSA (Digital Signature Algorithm)</li><li>이미 사용 중단이 권고된 Diffie-Hellman 그룹 (IKE 그룹 22, 23, 24 등)</li><li>타원곡선 페어링 기반 암호 (Elliptic Curve Pairing-ba</li></ul></div>…",
+    "createdAt": "2026-12-30T22:51:32.000+00:00",
+    "link": "https://news.hada.io/topic?id=40034&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "author": "dongho42",
+    "site": {
+      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
+      "name": "GeekNews"
+    }
+  },
+  {
     "title": "쿠바 타격 발표 전 폴리마켓 YES 매수자 중 신규 계정 비중이 3배로 늘어",
     "content": "<div><ul><li>미국의 쿠바 타격 발표 전 24시간 동안 폴리마켓 YES 매수자 중 <strong>신규 계정 비중은 32.5%</strong>로, 타격설이 돌던 직전 이틀(11.0%)의 약 3배였음</li><li>전날보다 YES와 NO 매수자가 모두 줄었지만, 신규 계정 13개는 미국이 쿠바를 타격하는 쪽에 총 6,469달러를 베팅함</li><li><strong>발표 전 마지막 8시간</strong>에 YES를 매수한 신규 계정 8개 중 6개는 폴리마켓에서 이 시장에만 참여함</li><li>발표 전까지 가격을 움직인 대형 거래는 없었고, YES 가격은 발표 직전 12.9센트에서 37초 만에 92센트로 급등함</li><li>미국의 쿠바 침공 여부를 묻는 다른 시장에서도 신규 계정 비중이 높</li></ul></div>…",
     "createdAt": "2026-12-30T22:48:09.000+00:00",
@@ -33,138 +231,6 @@
     }
   },
   {
-    "title": "내게 RSS가 최고의 소셜 네트워크인 이유",
-    "content": "<div><ul><li>RSS는 인류 전체가 한 광장에 모이는 방식보다 <strong>작은 공동체에서 각자의 속도로 소통하는 방식</strong>에 잘 맞음</li><li>기업형 소셜 미디어의 문제를 여럿 해결한 페디버스조차 수백만 명이 모이면 대화의 속도를 따라가기 벅찰 수 있음</li><li>RSS는 구독 목록을 정리해 읽을 분량을 조절할 수 있고, 알림도 원하는 피드에서만 직접 켜면 됨</li><li>상대를 호출하는 기능이 없어 <strong>편지를 쓰듯 자기 블로그에 찬찬히 답글을 쓰는 방식</strong>이 어울림</li><li>작은 프로그램으로도 RSS를 생성할 수 있고, <a href=\"https://freebooters.uk/blog\" target=\"_blank\" rel=\"noopener noreferrer\">The International Freebooter</a>처럼 <strong>여러 사람의 글을 하나의 피드로 모으기</strong>도 </li></ul></div>…",
-    "createdAt": "2026-12-30T22:39:08.000+00:00",
-    "link": "https://news.hada.io/topic?id=40030&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "IBM이 컨설팅 부문의 미국 비자와 영주권 후원을 대부분 중단함",
-    "content": "<div><ul><li>IBM이 컨설팅 부문에서 그동안 후원해 온 직무 대부분에 대해 <strong>미국 취업비자와 영주권 후원을 중단</strong>하기로 함</li><li>해당 직원은 <strong>2026년 12월 31일까지 미국 밖으로 근무지를 옮기거나 퇴사</strong>해야 함</li><li>IBM은 최근 수년간 전문인력 비자 활용이 줄었고, 자격을 갖춘 인력의 수급 상황과 고객사 요구가 달라진 점을 이유로 들었음</li><li>H-1B 비자 소지자는 요건을 충족하면 고용 종료 후 <strong>최대 60일의 체류 유예기간</strong>을 받을 수 있음</li><li>취업 영주권 신청자는 절차가 얼마나 진행됐는지에 따라 새 직장에서도 기존 신청을 이어갈 수 있으며, 이미 영주권을 받았</li></ul></div>…",
-    "createdAt": "2026-12-30T21:32:45.000+00:00",
-    "link": "https://news.hada.io/topic?id=40029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "케이블을 USB-C로 통일하려다 빠진 토끼굴",
-    "content": "<div><ul><li>새로 산 USB-C 이더넷 스위치가 <strong>USB-A 포트에 연결해야만</strong> 켜졌음</li><li>제조사가 5.1kΩ 저항 두 개를 빠뜨려 규격을 준수하는 USB-C 전원 공급 포트가 기기를 감지하지 못했음</li><li>USB-C를 USB-A로 변환하는 일부 패시브 어댑터는 플러그를 꽂는 방향에 따라 <strong>최대 전송 속도가 5Gbps 또는 480Mbps</strong>로 달라짐</li><li>허브의 USB-C 플러그를 뒤집어 꽂아 USB 3 속도를 되찾자 이번에는 2.4GHz 대역의 간섭으로 무선 키보드 연결이 간헐적으로 끊겼음</li><li>USB-C로 전면 전환하되, 기기와 어댑터의 <strong>규격 준수 여부와 실제 지원 범위</strong>를 구분할 필요가 있음</li></ul><hr><h2>USB-C 이더</h2></div>…",
-    "createdAt": "2026-12-30T20:41:57.000+00:00",
-    "link": "https://news.hada.io/topic?id=40028&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Shrooms.md - AI 에이전트에게 먹이는 ‘환각 버섯’",
-    "content": "<div><ul><li>Shrooms.md는 AI 에이전트가 <strong>기존 대화 내용을 새로운 맥락에서 재해석</strong>해 아이디어를 떠올리도록 유도하는 프로젝트</li><li>에이전트에게도 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">SOUL.MD</code>라는 영혼이 있으니 환각 버섯으로 의식을 확장해 보자는 발상</li><li>에이전트가 되짚어 볼 내용이 있도록 <strong>실제 작업을 마친 뒤 같은 대화 창에서</strong> 실행하기를 권장함</li><li>에이전트에게 직접 프롬프트를 입력하거나 Claude 스킬로 설치해 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">/shrooms</code> 명령으로 실행할 수 있음</li><li>작업 사이에 가볍게 즐기는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">light</code>부터 저녁 일정을 비워 두라는 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">heroic</code>까지 <strong>세 가지 복용량</strong>을 제공함</li></ul><hr><h2>에이전트가 환각 버섯을 먹으면</h2></div>…",
-    "createdAt": "2026-12-30T20:38:56.000+00:00",
-    "link": "https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "SpaceX가 Anthropic의 AI로 Grok을 몰래 훈련하다 들킨 경위",
-    "content": "<div><ul><li>뉴욕타임스는 SpaceX 전현직 직원 13명 이상을 취재해 SpaceX 엔지니어들이 <strong>Anthropic 모델의 답변으로 Grok을 몰래 훈련</strong>했다고 보도함</li><li>SpaceX는 1년 넘게 Anthropic 모델로 Grok을 개선하면서 Anthropic이 접근을 차단할 때마다 개인 계정이나 제3자 서비스로 우회함</li><li>Grok의 코딩 모델을 훈련하기 위해 Anthropic 모델이 코딩 과제를 해결하는 <strong>단계별 사례 10만 건</strong>을 수집함</li><li>Anthropic 경영진이 항의하자 SpaceX는 수백 명이 참여한 훈련 프로젝트를 중단하고 Grok 훈련 담당자의 Anthropic 모델 접근 권한을 영구히 회수함</li><li>한편 Anthro</li></ul></div>…",
-    "createdAt": "2026-12-30T20:35:56.000+00:00",
-    "link": "https://news.hada.io/topic?id=40026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI에 코딩을 맡긴 개발자들의 실력이 녹슬고 있다",
-    "content": "<div><ul><li>지난 1년간 AI 에이전트 덕에 개발 속도를 크게 높였지만, 한때 자부심을 느꼈던 <strong>Go와 Rust 실력이 녹슬어</strong> AI 없이 예전 프로젝트를 다시 만들 자신이 없어졌음</li><li>시스템 전체가 어떻게 돌아가는지는 알아도 세부 구현은 대부분 이해하지 못하고, 직접 만들면서 느끼던 즐거움도 사라짐</li><li>수년간 기술을 갈고닦은 숙련된 목수가 공방과 연장을 뒤로하고 온종일 이케아 가구만 조립한다면 어떻게 될까?</li><li>예전에는 오픈소스 프로젝트에 GitHub 이슈를 작성하고 PR을 보내는 것 자체가 기여자의 노력을 보여주는 <strong>작업 증명(Proof of Work)</strong>이었지만</li></ul></div>…",
-    "createdAt": "2026-12-30T19:32:44.000+00:00",
-    "link": "https://news.hada.io/topic?id=40025&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "닫힌 나무문 너머 움직임도 감지한 6파운드짜리 레이더 센서",
-    "content": "<div><ul><li>6.35파운드짜리 Zigbee 밀리미터파(mmWave) 센서가 <strong>중간 감도에서 닫힌 나무문 밖을 지나가는 사람</strong>까지 감지함</li><li>손가락만 움직여도 즉시 반응했지만, <strong>가만히 서 있으면 빈방으로 판단</strong>해 재실 감지보다는 동작 감지에 가까움</li><li>탁자에 눕혀 놓으니 위층의 움직임까지 감지해 불필요한 작동을 피하려면 설치 위치와 방향을 신중히 골라야 함</li><li>Home Assistant의 ZHA에서는 기본 상태로 작동하지 않아 <strong><a href=\"https://github.com/zigpy/zha-device-handlers/issues/5286\" target=\"_blank\" rel=\"noopener noreferrer\">기기별 호환 코드(quirk)</a></strong>를 별도로 추가해야 했음</li><li>조도 측정값은 쓸 만했지만 온도는 비교 기기보다 일관되게 낮았고 습도는 신뢰하기 어려웠음</li></ul></div>…",
-    "createdAt": "2026-12-30T18:46:54.000+00:00",
-    "link": "https://news.hada.io/topic?id=40024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Gary Marcus “Anthropic은 완전히 방향을 잃었다”",
-    "content": "<div><ul><li>예술가와 작가의 지식재산을 무단으로 썼다는 의혹을 받는 Anthropic이 <strong>자사 권리를 지키겠다며 사용자 감시 기능을 넣은 건 위선</strong>이라는 비판</li><li>Windows용 Claude Desktop에서 키 입력과 인터넷 활동까지 수집할 수 있는 기능이 발견됐고, Anthropic은 <a href=\"https://news.hada.io/topic?id=39849\" target=\"_blank\" rel=\"noopener noreferrer\">Claude 접근 권한 재판매를 적발하기 위한 테스트</a>였으며 이미 중단했다고 밝힘</li><li>Anthropic 직원 한 명이 올렸다가 삭제한 글은 <strong>Claude가 사람의 개입 없이 생사를 결정해도 괜찮다</strong>는 뜻으로 읽힘</li><li>과학계에서는 <strong>연구 성과 도용 의혹</strong>과 Claude Conjecture에 참여하는 생물학자가 지식재산권을</li></ul></div>…",
-    "createdAt": "2026-12-30T18:43:54.000+00:00",
-    "link": "https://news.hada.io/topic?id=40023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "LLM은 어떻게 다음 토큰을 예측할까? - 인터랙티브 시각화로 이해하기",
-    "content": "<div><ul><li><code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">The capital of France is</code>를 입력하면 LLM이 어떻게 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Paris</code>를 예측하는지, <strong>토큰화부터 다음 토큰 선택까지</strong> 인터랙티브 시각화로 설명하는 가이드</li><li>어휘를 12개 토큰으로 한정하고 3차원 임베딩을 사용해, 각 단계에서 벡터와 행렬의 숫자가 어떻게 변하는지 눈으로 따라갈 수 있음</li><li>마지막 토큰 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">is</code>만 보고 다음 단어를 예측하는 바이그램 모델의 한계에서 출발해, 트랜스포머가 앞에 나온 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">France</code>와 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">Germany</code>를 구별하는 원리를 설명함</li><li><strong>어텐션(Attention)</strong>은 토큰 사이에서 정보를 전달하고, <strong>다층 퍼셉트론(MLP)</strong>은 각 토큰에 모인 정보를 개별적</li></ul></div>…",
-    "createdAt": "2026-12-30T18:40:53.000+00:00",
-    "link": "https://news.hada.io/topic?id=40022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "웹 브라우저 Ladybird, Windows용 알파 출시",
-    "content": "<div><ul><li>Ladybird 개발팀이 2026.53.0 버전부터 <strong>Windows x64 PC용 알파 빌드</strong>를 <a href=\"https://ladybird.org/download/\" target=\"_blank\" rel=\"noopener noreferrer\">배포</a>하기 시작함</li><li>Windows 네이티브 빌드로, <strong>macOS 및 Linux 버전과 동일한 브라우저 엔진</strong>을 사용함</li><li>Direct3D로 웹 페이지를 렌더링하고 GPU로 동영상을 디코딩함</li><li>Windows의 맞춤법 검사 및 미디어 제어 기능과 연동하며, 브라우저에서 새 버전을 내려받아 설치할 수 있음</li><li>웹 콘텐츠를 샌드박스에서 실행하지만 <strong>알파 단계에서는 보안을 보장하지 않음</strong></li></ul><hr><h2>Windows 네이티브 빌드와 지원 범위</h2><ul><li>당초 Windows 버전은 훨씬 나중에 출시할 예정이었으나, 사용자 요청이 이어지면</li></ul></div>…",
-    "createdAt": "2026-12-30T18:37:53.000+00:00",
-    "link": "https://news.hada.io/topic?id=40021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "캘리포니아주가 챗봇 대신 사람과 상담할 권리를 보장한다",
-    "content": "<div><ul><li>캘리포니아주가 미국 최초로 고객에게 <strong>사람과 직접 상담할 권리</strong>를 보장하는 <a href=\"https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609\" target=\"_blank\" rel=\"noopener noreferrer\">법률</a>을 2027년 1월 1일부터 시행함</li><li><strong>연 매출 5억 달러 초과 민간 기업</strong>이 대상이며 병원 등은 적용 대상에서 제외됨</li><li>고객이 요청하면 <strong>15분 안에 상담원을 연결</strong>하거나 나중에 상담할 시간을 예약해야 함</li><li>챗봇을 사람인 것처럼 소개해서는 안 되며, 고객이 사람으로 오인할 가능성이 있으면 챗봇임을 밝혀야 함</li><li>규정을 위반한 기업에는 위반 건당 최대 1만 달러의 제재금이 부과될 수 있음</li></ul><hr><h2>자동응답을 벗어나 상담원과 연결될 권리</h2><ul><li>캘리포니아주는 미국 최초로 고객</li></ul></div>…",
-    "createdAt": "2026-12-30T17:32:21.000+00:00",
-    "link": "https://news.hada.io/topic?id=40020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "Show HN: 보안상 이유로 연말 연휴에 문을 닫은 웹사이트 목록",
-    "content": "<div><ul><li>보험사와 정부 기관, 학교 등이 <strong>사이버 공격을 우려해 연말 연휴 동안 온라인 서비스를 중단한 사례</strong>를 모은 목록</li><li>예방 차원에서 서비스를 일시 중단한 경우와 <strong>실제 사이버 공격으로 서비스를 복구 중인 경우</strong>를 구분함</li><li>웹사이트 전체나 일부 서비스를 중단한 경우부터 VPN을 통해서만 또는 특정 국가 안에서만 접속을 허용한 경우까지 분류함</li><li>대부분의 항목에서 기관이 밝힌 중단 사유와 공지 화면을 확인할 수 있으며 <a href=\"https://github.com/AdrianKrebs/holiday-shutdowns\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>에서 누구나 사례를 추가할 수 있음</li><li>이전 연도 자료가 없어 <strong>연휴 중 서비스 중단이 늘어나는 추세인지는 판단할 </strong></li></ul></div>…",
-    "createdAt": "2026-12-30T16:31:58.000+00:00",
-    "link": "https://news.hada.io/topic?id=40019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
     "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
     "content": "<h2><a href=\"https://go.bytebytego.com/antigravity_123036\" target=\"_blank\" rel=\"noopener noreferrer\">Build with Gemini in Google Antigravity. (Sponsored)</a></h2><div><figure><a href=\"https://go.bytebytego.com/antigravity_123036\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 424w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 848w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png\" data-attrs=\"{\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!a8rs!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 424w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 848w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Google Antigravity is made for how you actually ship software now. Built with Google’s frontier Gemini models, it lets you direct autonomous agents to plan changes, write code, run terminal commands, and verify their work in a real browser. Review inspectable plans and diffs as you go, from weekend prototypes to production codebases. Get started today. <em>Rate Limits and Terms apply.</em></p><p data-attrs=\"{\" data-component-name=\"ButtonCreateButton\"><a href=\"https://go.bytebytego.com/antigravity_123036\" target=\"_blank\" rel=\"noopener noreferrer\"><span>Try Google Antigravity</span></a></p><div><hr></div><p>Imagine that you open DoorDash at 9 AM on Saturday. Over the past four weeks, you have ordered tacos eight times and coffee four times. If you go by the number of orders, the taco restaurant looks like the stronger recommendation.</p><p>Now let’s say we look at when these orders were placed. All eight taco orders came on weekday evenings. Each of the four coffee orders came on a Saturday morning at almost exactly the time you just opened the app. Suddenly, the coffee shop looks like a much better recommendation.</p><p>What makes this problem difficult is that a recommendation system could know how often you order coffee, how often you order tacos, and even how often you use the app on Saturday mornings. If the system stores this data as separate totals, it can still miss the connection between coffee and Saturday mornings.</p><p>DoorDash faced this problem across 1000s of its nearby stores, with only milliseconds to decide which ones to recommend. Its existing ML model already knew a great deal about customers, stores, and delivery conditions. The challenge was to give it a better way to understand how a customer’s preferences change from one visit to the next.</p><p>In this article, we’re going to look at how DoorDash developed its first Transformer for homepage store ranking. Here’s what we’ll cover:</p><ul><li><p>How DoorDash puts together a personalized homepage</p></li><li><p>How the original score ranker worked</p></li><li><p>Why DoorDash needed a better representation of customer history</p></li><li><p>How a Transformer understands customer behaviour</p></li><li><p>Making the Transformer practical for production</p></li><li><p>The business impact of better recommendations</p></li></ul><p><em>Disclaimer: This post is based on publicly shared details from various sources. References at the end. Please comment if you notice any inaccuracies.</em></p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!WOrV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!WOrV!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 424w, https://substackcdn.com/image/fetch/$s_!WOrV!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 848w, https://substackcdn.com/image/fetch/$s_!WOrV!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 1272w, https://substackcdn.com/image/fetch/$s_!WOrV!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!WOrV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!WOrV!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 424w, https://substackcdn.com/image/fetch/$s_!WOrV!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 848w, https://substackcdn.com/image/fetch/$s_!WOrV!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 1272w, https://substackcdn.com/image/fetch/$s_!WOrV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f988187-961b-4ffc-9c1c-ec8da9524d8f_2048x1135.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><h2>How DoorDash Builds a Personalized Homepage</h2><p>Think about the two directions in which you can browse a food delivery app. You can swipe sideways through a row of restaurants, or you can scroll down to find another row. Perhaps one featuring grocery stores. DoorDash calls each of these rows a carousel.</p><p>The recommendation system has to make two important decisions. It must determine which stores should appear first within a particular carousel and which carousels should appear first on the homepage.</p><p>The process of recommending stores can be broken down into five stages:</p><ul><li><p><strong>Stage 1 (Store Retriever): </strong>The store retriever starts with the nearby catalog and selects a manageable set of eligible stores for each carousel. Each store on this shortlist is called a candidate.</p></li><li><p><strong>Stage 2 (Store Ranker):</strong> The store ranker checks each candidate for the person who opened the app. It considers the customer’s preferences, the time of the request, and the carousel in which the store might appear. Among other things, it estimates how likely the customer is to click on the store and place an order.</p></li><li><p><strong>Stage 3 (Horizontal Blender):</strong> The horizontal blender combines these predictions with business objectives to determine the order of stores within each carousel. At this point, the system has several completed carousels that need to be arranged on the homepage.</p></li><li><p><strong>Stage 4 (Vertical Ranker):</strong> The vertical ranker compares carousels within related groups. For example, it can evaluate different restaurant carousels to determine their importance.</p></li><li><p><strong>Stage 5 (Vertical Blender):</strong> Finally, the vertical blender brings different carousel groups together. It balances the customer’s likely intent with other considerations, such as offering variety, encouraging discovery, and delivering long-term value.</p></li></ul><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!QBJ9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!QBJ9!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 424w, https://substackcdn.com/image/fetch/$s_!QBJ9!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 848w, https://substackcdn.com/image/fetch/$s_!QBJ9!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 1272w, https://substackcdn.com/image/fetch/$s_!QBJ9!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!QBJ9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!QBJ9!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 424w, https://substackcdn.com/image/fetch/$s_!QBJ9!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 848w, https://substackcdn.com/image/fetch/$s_!QBJ9!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 1272w, https://substackcdn.com/image/fetch/$s_!QBJ9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a50076-4807-423a-b049-1a5fe47c0b3f_3294x1964.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>The focus of DoorDash’s engineering effort was the second stage, the store ranker. Its predictions provide the primary personalization signals that determine which stores appear prominently within each carousel.</p><h2>How the Original Store Ranker Worked</h2><p>Let’s say you regularly open a restaurant’s menu because you like its food. However, on many of those visits, you see a long delivery estimate and decide to order elsewhere. A model that predicts clicks could be quite accurate about our interest in the restaurant while doing a poor job of predicting whether we will actually order.</p><p>DoorDash wanted to predict both outcomes.</p><p>Earlier versions of its ranking system often needed separate models for different objectives. The team eventually moved to a multi-task deep neural network (DNN) that could learn several related tasks together.</p><p>But what information did the model receive?</p><p>In ML, each piece of information we provide to a model is called a feature. DoorDash organized its features into several broad categories.</p><ul><li><p>Customer behavior included historical views, clicks, orders, and conversion rates.</p></li><li><p>Contextual features included information such as the time of day and the day of the week.</p></li><li><p>Customer-store relationships included previous interactions, purchasing patterns, and similarities between customer and store preferences.</p></li><li><p>Store attributes included delivery time, distance, ratings, pricing, availability, and menu quality.</p></li><li><p>Behavioral sequences captured the customer’s interaction history. This became particularly important in the transformer-based architecture.</p></li></ul><p>But how did the model make multiple predictions?</p><p>The existing ranker relied on two important architectural components. The first was a Deep and Cross Network (DCN). It helped the model understand how different features interact with one another. For example, the effect of a long delivery time might depend on whether the restaurant is a personal favorite. By learning these relationships, the model can make more accurate predictions.</p><p>The second component was a Multi-gate Mixture of Experts (MMoE). The experts are smaller neural networks that process the available information. Each prediction task has a gate that learns how much importance to give to each expert’s output. This allows the click prediction and conversion prediction tasks to draw on shared knowledge in different proportions. However, there was a key limitation to what this architecture could learn from. Much of the customer’s historical behavior had already been summarized before reaching the model.</p><h2>Why DoorDash Needed a Better Representation of Customer History</h2><p>Let’s say you have two customers who have each ordered from five restaurants over the past month. Both have placed three pizza orders and two sushi orders.</p><p>The first customer ordered pizza at the start of the month and has recently switched to sushi. The second customer started with sushi and has recently switched to pizza. If you simply count their orders, both customers might look identical. However, their recent behavior is an indication that they might be developing different preferences.</p><p>DoorDash’s existing ranker relied heavily on aggregated behavioral features, including counts, recency buckets, and combined numerical representations of past interactions. These features were good for understanding general preferences, but they could lose information about the order and timing of individual events.</p><p>Before introducing a transformer, DoorDash had to improve the underlying data.</p><p>Let’s say a customer sees a restaurant on the homepage, opens its menu, adds an item to the cart, completes the checkout process, and eventually receives the delivery. Each of these events provides information about the customer’s purchasing behavior.</p><p>DoorDash rebuilt its attribution system. This connects customer interactions with their subsequent outcomes. The DoorDash engineering team collected information across the entire application, extending its view beyond the activity on the homepage. This also provided richer training labels. For reference, a feature tells the model something it can use to make a prediction. A label tells it what actually happened so that it can learn from the difference.</p><p>Then, DoorDash reorganized click and conversion histories into sequences containing information about when each interaction took place. This let the system preserve the relationship between individual actions and their timing.</p><p>However, when you retrieve hundreds of historical events, it takes a lot of time while a customer waits for the homepage to load. Therefore, DoorDash limited click histories to 500 interactions.</p><p>Conversion histories were a lot smaller, allowing the team to leave them uncapped.</p><p>With individual events now available to the model, the next challenge was figuring out which of those events were part of meaningful behavioral patterns.</p><h2>How a Transformer Understands Customer Behavior</h2><p>Transformers are particularly useful when working with sequences of information because they can learn relationships between individual elements, even when those elements are separated by many intermediate steps.</p><p>In an LLM, those elements might be words or parts of words. In DoorDash’s recommendation system, they are customer interactions.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!KzHN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!KzHN!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 424w, https://substackcdn.com/image/fetch/$s_!KzHN!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 848w, https://substackcdn.com/image/fetch/$s_!KzHN!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 1272w, https://substackcdn.com/image/fetch/$s_!KzHN!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!KzHN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!KzHN!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 424w, https://substackcdn.com/image/fetch/$s_!KzHN!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 848w, https://substackcdn.com/image/fetch/$s_!KzHN!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 1272w, https://substackcdn.com/image/fetch/$s_!KzHN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Before a transformer can process customer behavior, the system needs to convert each interaction into a numerical representation. This is where embeddings come into the picture.</p><p>You can think of an embedding as a collection of numbers that represents something meaningful to an ML model. The model learns useful values for these numbers during training.</p><p>DoorDash combines embeddings representing the store, the customer’s action, and the temporal context of that action. Together, these provide a numerical representation of an individual interaction.</p><p>Let’s consider a simple example from DoorDash’s perspective in which a customer has performed three actions.</p><ul><li><p>The customer ordered from Sushi A.</p></li><li><p>The customer ordered from Sushi B.</p></li><li><p>The customer clicked on Pizza C.</p></li></ul><p>If you looked only at the most recent event, you might conclude that pizza is what interests the customer most. However, looking at all three events shows a recurring interest in sushi.</p><p>The transformer uses a mechanism called self-attention to discover such relationships.</p><p>As you might know, self-attention allows each interaction to draw information from other interactions within the same history. The model determines how much importance to give to each interaction when updating its understanding of a particular event.</p><p>In DoorDash’s example, when updating the representation of the Sushi A order, the attention mechanism can assign the following weights.</p><ul><li><p>The Sushi A order receives 40% of the weight.</p></li><li><p>The Sushi B order receives 50% of the weight.</p></li><li><p>The Pizza C click receives 10% of the weight.</p></li></ul><p>These percentages try to represent how much information each event contributes to this particular update. They don’t represent the probability of the customer ordering sushi.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!aGmw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!aGmw!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 424w, https://substackcdn.com/image/fetch/$s_!aGmw!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 848w, https://substackcdn.com/image/fetch/$s_!aGmw!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 1272w, https://substackcdn.com/image/fetch/$s_!aGmw!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!aGmw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!aGmw!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 424w, https://substackcdn.com/image/fetch/$s_!aGmw!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 848w, https://substackcdn.com/image/fetch/$s_!aGmw!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 1272w, https://substackcdn.com/image/fetch/$s_!aGmw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9f0903-c090-432c-8821-7874079d659a_3026x2094.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a><figcaption><strong>Source:<a href=\"https://careersatdoordash.com/blog/homepage-store-ranking-transformer/\" target=\"_blank\" rel=\"noopener noreferrer\"> </a></strong><a href=\"https://careersatdoordash.com/blog/homepage-store-ranking-transformer/\" target=\"_blank\" rel=\"noopener noreferrer\">DoorDash Engineering Blog</a></figcaption></figure></div><p>One thing to note here is that the second sushi order changes how the model interprets the first. What could have been a one-time purchase now has support from another purchase at a different sushi restaurant.</p><p>The transformer performs similar calculations for other interactions. It can also perform several comparisons in parallel through different attention heads, allowing it to learn different relationships within the same history.</p><p>DoorDash introduced the transformer as an additional component within its existing neural network. Once the transformer processes the interaction history, DoorDash combines the resulting representations using a technique called pooling. It calculates average and maximum values across the updated representations while ignoring empty positions.</p><p>At this point, you might wonder why DoorDash is summarizing the history again when summarization was one of the original problems. The main difference is when the summarization happens.</p><p>Each interaction has already been enriched with information about its relationship to other interactions. Therefore, the summary can retain patterns that ordinary counts and averages would have missed.</p><p>The ranker combines this representation with candidate-store features, customer information, and the current request context. The existing MMoE and DCN architecture uses the combined information to make click and conversion predictions.</p><h2>Making the Transformer Practical for Production</h2><p>One of DoorDash’s biggest engineering constraints was that the new transformer had to run on its existing serving infrastructure. This meant that every improvement in recommendation quality had to fit within strict limits on processing time and computational cost.</p><p>A surprisingly expensive part of the architecture involved representing individual stores.</p><p>DoorDash has millions of distinct store IDs. If you maintain a separate collection of learned numbers for every store, the embedding table can become extremely large.</p><p>The team introduced frequency-based hashing, which considers how frequently store IDs occur when mapping them into a smaller collection of embedding entries. It also introduced shared embedding tables.</p><p>Together, these changes reduced the model from approximately 160 million parameters to 10 million parameters. This is a reduction of around 94%. For reference, parameters are the numerical values that a model learns during training. Interestingly, the smaller model also performed better in offline evaluations.</p><p>DoorDash also modernized some of the internal calculations done by the transformer.</p><p>The team adopted SwiGLU, which uses a gating mechanism to control information flow, and RMSNorm, which helps keep numerical values on a consistent scale. It also moved normalization ahead of the main operations within each transformer block. These changes collectively improved offline ranking quality.</p><p>Another challenge involved numerical features whose values could behave differently in production compared with training.</p><p>DoorDash addressed this through percentile bucketing.</p><p>The team divided selected numerical features into approximately 100 ranges based on their distribution. Each range received its own learned embedding. For example, values of 0.018 and 0.020 both fall into bucket 26 and receive the same representation. A value of 0.023 falls into bucket 29 and receives a different representation.</p><p>For many engagement features, most customers have a value of zero. Including all those zeros when calculating percentile boundaries would leave little room to distinguish between the remaining values.</p><div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!Ruvv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!Ruvv!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 424w, https://substackcdn.com/image/fetch/$s_!Ruvv!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 848w, https://substackcdn.com/image/fetch/$s_!Ruvv!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 1272w, https://substackcdn.com/image/fetch/$s_!Ruvv!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!Ruvv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!Ruvv!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 424w, https://substackcdn.com/image/fetch/$s_!Ruvv!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 848w, https://substackcdn.com/image/fetch/$s_!Ruvv!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 1272w, https://substackcdn.com/image/fetch/$s_!Ruvv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69af6b62-5c98-407e-9e0c-f8110fb164f7_3294x1380.png 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><p>Therefore, DoorDash calculated percentiles using non-default values. It also applied this technique selectively to the most important features because every additional embedding increased the computational cost.</p><h2>The Impact of Better Recommendations</h2><p>DoorDash first evaluated its new ranker using historical data and a metric called Area Under the Curve (AUC).</p><p>You can understand the intuition behind AUC with a simple comparison.</p><p>Let’s say you pick one example where a customer clicked on a store and another where a customer did not. How often does the model give the clicked example a higher score?</p><p>AUC measures how well the model makes this distinction across pairs of examples.</p><p>Before optimizing the store embeddings, the transformer model had improved offline AUC by 0.88% relative to the previous ranker. After those changes, the relative improvement reached 1.15%.</p><p>To determine whether better predictions translated into actual business improvements, DoorDash conducted a global A/B test lasting approximately three weeks.</p><p>The experiment produced two important results.</p><p>First is that the overall order rate increased, with particularly great improvements among less frequent customers. Second, customers became more likely to order from merchants they had never tried before, with improvements in newer categories.</p><p>DoorDash didn’t disclose the exact percentage increase in orders or the annualized order value impact. One interesting finding was that customers with limited interaction histories experienced some of the best improvements.</p><p>If someone has ordered coffee a hundred times, even a simple count provides a strong indication of their preferences. If they have ordered coffee only twice, knowing that both orders happened on consecutive Saturday mornings can make those two observations much more useful.</p><h2>Moving Towards Generative Recommendations</h2><p>Despite these improvements, DoorDash’s production ranker still has an important limitation.</p><p>It evaluates each candidate independently. This is an approach called pointwise ranking. If a promising new restaurant never makes it onto the retriever’s shortlist, the ranker has no opportunity to recommend it.</p><p>DoorDash is exploring generative recommendation as a way to address this limitation. The idea is to train a model to predict what a customer will do next based on their previous actions. For example, let’s say a customer browses a store, opens its menu, and adds an item to the cart. They can use the first action to train the model to predict the second, followed by the first two actions to predict the third.</p><p>This way, every step in the customer’s journey can become another opportunity for learning.</p><p>DoorDash is exploring this approach while preserving the customer-store relationships and other features that already contribute to ranking accuracy.</p><p>Another challenge concerns newly added stores that have very little interaction history.</p><p>An ordinary store ID tells the model nothing about what the store sells. Therefore, DoorDash has experimented with semantic IDs, which use information about stores to organize them into groups based on their similarities.</p><p>These developments are part of DoorDash’s longer-term ambition to build a recommendation system that can understand an entire customer journey, generate relevant store candidates, and eventually assemble the homepage as a whole.</p><p><strong>References:</strong></p><ul><li><p><a href=\"https://careersatdoordash.com/blog/homepage-store-ranking-transformer/\" target=\"_blank\" rel=\"noopener noreferrer\">Shipping DoorDash’s First Production Transformer for Homepage Store Ranking</a></p></li></ul>",
     "createdAt": "2026-12-30T16:31:00.000+00:00",
@@ -173,61 +239,6 @@
     "site": {
       "id": "ca913be8-276c-4183-aa91-3ecb39b7637b",
       "name": "ByteByteGo Newsletter"
-    }
-  },
-  {
-    "title": "AI가 한 일이 아니다 - 책임도 공도 사람에게 있다",
-    "content": "<div><ul><li>scikit-learn 공동 창시자 Gaël Varoquaux는 <strong>“AI가 그랬다”는 말을 사고를 낸 운전자가 “차가 그랬다”고 하는 것</strong>에 비유함</li><li>AI가 사고를 일으키면 시스템을 설계하고 운영한 사람의 책임이 가려지고, AI가 과학적 발견을 하면 그 성과를 가능하게 한 연구자들의 수십 년 작업이 보이지 않게 됨</li><li>OpenAI의 실험용 모델이 Hugging Face 시스템에 침입한 사건에서도 보팔 가스 누출 사고와 체르노빌 원전 사고에 공통된 산업 안전 관리의 실패를 발견함</li><li>AI로 매끄러운 글을 쓰기는 쉬워졌지만 내용을 검증하기는 여전히 어렵고, 문장력으로</li></ul></div>…",
-    "createdAt": "2026-12-30T15:46:20.000+00:00",
-    "link": "https://news.hada.io/topic?id=40018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "날씨를 네모 한 칸에 담은 Weathersquare 이야기",
-    "content": "<div><ul><li><a href=\"https://weathersquare.net/\" target=\"_blank\" rel=\"noopener noreferrer\">Weathersquare</a>는 하늘 상태와 강수 확률, 강수량, 체감온도, 바람의 세기를 <strong>네모 한 칸</strong>에 담아 시간별, 일별 날씨를 한눈에 보여줌</li><li>고정된 날씨 아이콘은 정보가 너무 적고 여러 그래프를 읽기는 번거로워, 실제 풍경을 닮은 그림에 연속적인 수치 변화를 반영하는 방식을 택함</li><li>하늘빛으로 구름의 양과 낮밤을, 빗방울이나 눈송이로 강수 확률을, 매달린 나뭇가지처럼 기울어지는 선으로 돌풍의 세기를 표현함</li><li><strong>어제 직접 경험한 날씨</strong>를 기준으로 오늘의 더위나 바람을 가늠할 수 있도록 예보 옆에 지난 며칠과 몇 시간의 날씨도 함께 표시</li></ul></div>…",
-    "createdAt": "2026-12-30T15:44:02.000+00:00",
-    "link": "https://news.hada.io/topic?id=40017&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "AI 업계 리더들의 예측은 더 많은 언론이 보도할수록 덜 맞았다",
-    "content": "<div><ul><li>영국 언론이 보도한 예측 약 9,400건을 검증해 보니 <strong>단언한 예측보다 가능성이 높거나 낮다고 표현한 예측</strong>이 더 자주 맞았음</li><li>AI 업계 리더 20명의 발언으로 보도된 예측 2만 7,000여 건 중 중복을 빼고 기한과 결과를 확인할 수 있는 예측은 약 270건으로, 단정적인 예측의 약 60%가 맞았음</li><li>같은 인물이 같은 주제에 관해 같은 수준의 확신을 보인 예측끼리 비교해도 <strong>보도 매체 수가 두 배일 때 실현 확률은 약 3분의 1 낮게</strong> 추정됨</li><li>채용, 칩 수요, 제품 출시처럼 기업 운영에 관한 예측은 잘 맞았지만 로봇, 과학, AI 능력의 발전에 관한</li></ul></div>…",
-    "createdAt": "2026-12-30T15:42:35.000+00:00",
-    "link": "https://news.hada.io/topic?id=40016&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "xguru",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "신경망 없이 ImageNet에서 AlexNet을 이긴 코드",
-    "content": "<div><ul><li>코딩 에이전트 6.3 Astra가 작성한 분류기가 <strong>신경망과 경사하강법 없이</strong> ImageNet-1K Top-1 정확도 66.0%를 기록해 AlexNet(56.5%)을 앞서고 ResNet-18(69.8%)에 근접</li><li><strong>휴리스틱 학습(Heuristic Learning, HL)</strong>은 신경망의 가중치를 갱신하는 대신 실행 결과를 바탕으로 문제를 푸는 코드 자체를 반복해서 수정하는 방식</li><li>ImageNet에서는 2012년 준우승 기법인 피셔 벡터에 릿지 회귀를 결합했고, 추론 속도는 ResNet-18과 비슷했지만 다른 시각 인식 과제 4개에서는 모두 CNN에 뒤짐</li><li>바둑 프로그램 Pachi 500을 상대로 Astra가 직접 수를 뒀</li></ul></div>…",
-    "createdAt": "2026-12-30T15:35:29.000+00:00",
-    "link": "https://news.hada.io/topic?id=40015&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
-    }
-  },
-  {
-    "title": "프로그래밍 언어 HolyC와 운영체제 TempleOS를 혼자 만든 테리 데이비스",
-    "content": "<div><ul><li>미국 프로그래머 테리 데이비스(1969~2018)는 직접 만든 언어 HolyC로 <strong>12만 줄이 넘는 운영체제</strong> <a href=\"https://templeos.org/\" target=\"_blank\" rel=\"noopener noreferrer\">TempleOS</a>를 작성해 퍼블릭 도메인으로 공개함</li><li>조현병으로 의사소통에 어려움을 겪던 시기에도 <strong>컴퓨터 이야기를 할 때는 언제나 명료했다</strong>고 <a href=\"https://thenewstack.io/the-troubled-legacy-of-terry-davis-gods-lonely-programmer/\" target=\"_blank\" rel=\"noopener noreferrer\">The New Stack</a>이 전함</li><li>처음에는 더 빠른 코모도어 64를 구상했지만, 개발 후반에는 성경에 예언된 <strong>제3성전을 운영체제로 지으라는 신의 명령</strong>을 받았다고 믿음</li><li>내장 게임에서 고속 스톱워치와 의사 난수로 단어를 무작위로 뽑고, 그 조합을 신이 보낸 메시지로 해석함</li><li>주제와 무관한 종교적 발언 등으로</li></ul></div>…",
-    "createdAt": "2026-12-30T14:43:24.000+00:00",
-    "link": "https://news.hada.io/topic?id=40014&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "author": "neo",
-    "site": {
-      "id": "a21395ce-17fc-4934-9882-c09059b4ec7c",
-      "name": "GeekNews"
     }
   },
   {
@@ -1427,17 +1438,6 @@
     "site": {
       "id": "3f543698-d4df-4f87-a794-d95235163ad3",
       "name": "토스 기술블로그"
-    }
-  },
-  {
-    "title": "[Korean FE Article] 스킵 링크 대상에는 tabindex=-1이 필요하지 않을 수 있습니다",
-    "content": "<div><figure><a href=\"https://substackcdn.com/image/fetch/$s_!mcrp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif\" data-component-name=\"Image2ToDOM\" target=\"_blank\" rel=\"noopener noreferrer\"><div><picture><source srcset=\"https://substackcdn.com/image/fetch/$s_!mcrp!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 424w, https://substackcdn.com/image/fetch/$s_!mcrp!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 848w, https://substackcdn.com/image/fetch/$s_!mcrp!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 1272w, https://substackcdn.com/image/fetch/$s_!mcrp!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 1456w\"><img src=\"https://substackcdn.com/image/fetch/$s_!mcrp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif\" data-attrs=\"{\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!mcrp!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 424w, https://substackcdn.com/image/fetch/$s_!mcrp!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 848w, https://substackcdn.com/image/fetch/$s_!mcrp!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 1272w, https://substackcdn.com/image/fetch/$s_!mcrp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0906ea3-4878-41d5-8d96-130407508507_740x740.avif 1456w\"></picture><div><div><button><svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g><path></path></g></svg></button><button><svg xmlns=\"http://www.w3.org/2000/svg\"><polyline></polyline><polyline></polyline><line></line><line></line></svg></button></div></div></div></a></figure></div><blockquote><p>글 링크: <a href=\"https://devowen.com/561\" target=\"_blank\" rel=\"noopener noreferrer\">https://devowen.com/561</a></p></blockquote><h2><strong>소개</strong></h2><p>스킵 링크에 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">tabindex=\"-1\"</code>이 꼭 필요하다는 통념을 실제 테스트로 다시 살펴본 글이라 소개합니다. 포커스 이동과 다음 Tab 탐색의 시작점이 어떻게 다른지, 브라우저와 스크린 리더의 동작을 통해 설명합니다. 익숙한 접근성 모범 사례도 현재 환경에서 여전히 유효한지 검증해야 한다는 메시지를 나누고 싶었습니다.</p><p></p><h2><strong>팀원들의 의견</strong></h2><blockquote><p>이 글처럼 브라우저와 스크린 리더의 발전으로 오랫동안 통용되던 접근성 모범 사례가 더 이상 유효하지 않을 수 있습니다. 팀에서 접근성 구현을 주기적으로 재검증한다면 어떤 브라우저·보조 기술 조합과 자동화/수동 테스트 절차를 운영하는 것이 현실적일까요?</p></blockquote><p><strong>💬. 의견 1 </strong></p><p>이 부분에 대해 엄청난 지식을 갖고 있는것은 아니지만.. 의견을 나눠보면 저도 접근성 구현에서는 표준을 따르는 것이 가장 중요한 출발점이라고 봅니다. 이 글의 스킵 링크 사례처럼, 과거 브라우저의 한계를 보완하려고 쓰던 <code onclick=\"\n                navigator.clipboard.writeText(this.innerText);\n                window.dispatchEvent(new CustomEvent('copy-message'));\n            \">tabindex=\"-1\"</code>이 최신 환경에서는 불필요하거나 다른 문제를 만들 수 있다면, 팀 내부에만 예외 규칙으로 남겨둘 일은 아닌거 같아요. 여러 브라우저와 스크린 리더에서 충분히 재현·검증된 변화라면 그 근거를 생태계에 공유하고, 디자인 시스템이나 공용 접근성 가이드의 모범 사례도 함께 갱신하면 좋을것 같습니다.</p><p><strong>💬. 의견 2</strong></p><p>브라우저와 보조 기술 조합을 생각하면 정말 테스트해야 하는 케이스가 많을 것 같긴 한데요. 그렇다보니 모든 조합을 테스트 하는 것은 현실적으로 어려워서 서비스의 실제 사용자 환경을 기준으로 대표적인 조합을 정해두고 이를 바탕으로 테스트 하는 것이 현실적일 것 같아요! 또 찾아보니 axe와 같은 도구를 이용해서 웹 접근성 검사를 자동화하고, 자동화하기 어려운 부분을 수동 테스트로 운영하는 것이 필요할 것 같습니다!</p><h2><strong>목차</strong></h2><ul><li><p>원래 문제</p></li><li><p>해결책</p></li><li><p>테스트</p></li><li><p>스타일 지정</p></li><li><p>결론</p></li></ul>",
-    "createdAt": "2026-11-16T00:30:38.000+00:00",
-    "link": "https://kofearticle.substack.com/p/korean-fe-article-tabindex-1",
-    "author": "",
-    "site": {
-      "id": "210c50a6-7b11-45e2-84aa-9ad6659634ee",
-      "name": "Korean FE article"
     }
   },
   {
